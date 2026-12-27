@@ -28,5 +28,19 @@
 
 ---
 
-## 3. Firebase அல்லது தனிப்பயன் Domain-க்கு மாறும்போது
+## 3. Bing Webmaster Tools இணைப்பது (2 நிமிடங்கள்)
+1. [https://www.bing.com/webmasters](https://www.bing.com/webmasters) திறந்து உங்கள் தள முகவரியை (`https://edpackiaraj.github.io/Tamil-grammar/`) சேர்க்கவும் *(அல்லது Google Search Console-இல் இருந்து ஒரே கிளிக்கில் Import செய்யலாம்!)*.
+2. **HTML Meta Tag** முறையைத் தேர்ந்தெடுத்தால் கிடைக்கும் குறியீட்டை `index.html`-இல் உள்ள `BING_WEBMASTER_VERIFICATION_CODE` இடத்தில் மாற்றவும்.
+3. Sitemap முகவரி: `https://edpackiaraj.github.io/Tamil-grammar/sitemap.xml`
+
+---
+
+## 4. Yandex Webmaster இணைப்பது (2 நிமிடங்கள்)
+1. [https://webmaster.yandex.com](https://webmaster.yandex.com) திறந்து உங்கள் தள முகவரியைச் சேர்க்கவும்.
+2. **Meta tag** சரிபார்ப்புக் குறியீட்டை `index.html`-இல் உள்ள `YANDEX_WEBMASTER_VERIFICATION_CODE` இடத்தில் மாற்றவும்.
+3. Sitemap முகவரி: `https://edpackiaraj.github.io/Tamil-grammar/sitemap.xml`
+
+---
+
+## 5. Firebase அல்லது தனிப்பயன் Domain-க்கு மாறும்போது
 - `site-config.js`, `sitemap.xml`, `robots.txt` மற்றும் `<link rel="canonical">` ஆகியவற்றில் உள்ள `https://edpackiaraj.github.io/Tamil-grammar` முகவரியை உங்கள் புதிய முகவரிக்கு மாற்றினால் போதும்.
