@@ -1,0 +1,328 @@
+/* TNPSC தமிழ் ஊடாடும் தேர்வு & மதிப்பாய்வு — பாணிகள் */
+
+.exam-shell {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+}
+
+@media (min-width: 860px) {
+  .exam-shell.has-palette {
+    grid-template-columns: 1fr 280px;
+    align-items: start;
+  }
+}
+
+.exam-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+}
+
+.exam-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.timer-badge {
+  font-weight: 700;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.timer-badge.warning {
+  background: var(--accent);
+}
+
+.font-btn {
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.font-btn:hover {
+  border-color: var(--primary);
+}
+
+.mode-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.mode-pill {
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.mode-pill.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+.question-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.question-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.q-badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.question-text {
+  font-size: 1.15em;
+  font-weight: 700;
+  white-space: pre-line;
+  margin-bottom: 1.15rem;
+  line-height: 1.75;
+}
+
+.options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.option-btn {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  width: 100%;
+  text-align: left;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius);
+  border: 2px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+  font-family: var(--font-sans);
+  font-size: 1em;
+  line-height: 1.6;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: var(--primary);
+}
+
+.option-btn.selected {
+  border-color: var(--primary);
+  background: rgba(26, 82, 118, 0.1);
+}
+
+[data-theme="dark"] .option-btn.selected {
+  background: rgba(56, 189, 248, 0.15);
+}
+
+.option-btn.correct {
+  border-color: #15803d;
+  background: rgba(21, 128, 61, 0.12);
+}
+
+.option-btn.wrong {
+  border-color: #b91c1c;
+  background: rgba(185, 28, 28, 0.12);
+}
+
+.opt-letter {
+  font-weight: 700;
+  min-width: 2rem;
+  color: var(--primary);
+}
+
+.question-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.palette-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  position: sticky;
+  top: 84px;
+}
+
+.palette-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.45rem;
+  margin: 0.75rem 0 1rem;
+}
+
+.palette-btn {
+  padding: 0.45rem 0.25rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.palette-btn.current {
+  outline: 2px solid var(--primary);
+}
+
+.palette-btn.answered {
+  background: #15803d;
+  color: #fff;
+  border-color: #15803d;
+}
+
+.palette-btn.marked {
+  background: #d97706;
+  color: #fff;
+  border-color: #d97706;
+}
+
+.palette-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+/* ---------- Post-Exam Review ---------- */
+.score-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.9rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.score-stat {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  text-align: center;
+}
+
+.score-stat .val {
+  display: block;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--primary);
+  font-family: var(--font-serif);
+}
+
+.score-stat .lbl {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.diagnostics-box {
+  background: var(--surface);
+  border-left: 4px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.review-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.review-card.status-correct {
+  border-left: 5px solid #15803d;
+}
+
+.review-card.status-wrong {
+  border-left: 5px solid #b91c1c;
+}
+
+.review-card.status-skipped {
+  border-left: 5px solid #64748b;
+}
+
+.proof-box {
+  margin-top: 0.9rem;
+  padding: 0.9rem 1rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.proof-box p {
+  margin-bottom: 0.45rem;
+}
+
+.proof-box p:last-child {
+  margin-bottom: 0;
+}
+
+.status-pill {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.status-pill.ok { background: rgba(21,128,61,0.15); color: #15803d; }
+.status-pill.bad { background: rgba(185,28,28,0.15); color: #b91c1c; }
+.status-pill.skip { background: rgba(100,116,139,0.18); color: #475569; }
+[data-theme="dark"] .status-pill.ok { color: #4ade80; }
+[data-theme="dark"] .status-pill.bad { color: #f87171; }
+[data-theme="dark"] .status-pill.skip { color: #cbd5e1; }
