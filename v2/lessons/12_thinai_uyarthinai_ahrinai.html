@@ -4,151 +4,201 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>பாடம் 12: திணை (உயர்திணையும் அஃறிணையும்) (v2) | தமிழ் இலக்கணம்</title>
-<meta name="description" content="திணை (உயர்திணையும் அஃறிணையும்) — 8-படி எளிய கற்றல், நிலைக்கேற்ற விளக்கம், மூல நூல் ஒப்பீடு மற்றும் ஊடாடும் பயிற்சி.">
+<meta name="description" content="உயர்திணை, அஃறிணை வேறுபாட்டைக் கூடைப் பிரிப்பு விளையாட்டு, விலங்கு–மனித விதிவிலக்கு ஆய்வு, தொல்காப்பியம்-நன்னூல் ஒப்பீடு &amp; வினாடிவினா மூலம் பயிலுங்கள்.">
 <meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../lesson-v2.css">
+<style>
+  :root{--uyar:#0f766e;--uyar-soft:#ccfbf1;--ahri:#7c3aed;--ahri-soft:#ede9fe}
+  [data-theme="dark"]{--uyar:#5eead4;--uyar-soft:#103a37;--ahri:#c4b5fd;--ahri-soft:#2a1d4d}
+  .basket-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:.85rem;margin-top:.75rem}
+  .basket{border:2px dashed var(--border-strong);border-radius:14px;padding:1rem;background:var(--bg);min-height:110px}
+  .basket.uyar{border-color:var(--uyar);background:color-mix(in srgb,var(--uyar-soft) 35%,var(--bg))}
+  .basket.ahri{border-color:var(--ahri);background:color-mix(in srgb,var(--ahri-soft) 35%,var(--bg))}
+  .basket h3{margin:0 0 .5rem;font-size:1.05rem}
+  .basket-tags{display:flex;flex-wrap:wrap;gap:.35rem}
+  .b-tag{display:inline-block;padding:.2rem .65rem;border-radius:999px;font-size:.86rem;font-weight:700;background:var(--surface);border:1px solid var(--border)}
+  .cls-item{border:1px solid var(--border);border-radius:10px;padding:.75rem 1rem;margin-bottom:.55rem;background:var(--bg);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+  .cls-item.done{border-color:var(--success);background:color-mix(in srgb,var(--success-soft) 40%,var(--bg))}
+  .cls-btns{display:flex;gap:.4rem;flex-wrap:wrap}
+  .cls-btn{font-family:inherit;font-size:.85rem;font-weight:700;padding:.28rem .85rem;border-radius:999px;border:1.5px solid var(--border-strong);background:var(--surface);color:var(--text);cursor:pointer}
+  .cls-btn.ok{background:var(--success-soft);border-color:var(--success);color:var(--success)}
+  .cls-btn.bad{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .story-box{background:var(--uyar-soft);border-left:4px solid var(--uyar);border-radius:10px;padding:.9rem 1.05rem;margin:.75rem 0;line-height:1.75}
+</style>
 </head>
 <body data-learner-level="school">
 <a href="#main-content" class="skip-link">முக்கிய உள்ளடக்கத்திற்குச் செல்</a>
+<header class="site-header"><div class="header-inner">
+  <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
+  <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
+  <nav class="main-nav" id="main-nav"><ul>
+    <li><a href="../index.html">முகப்பு</a></li><li><a href="../learn.html" class="active">பாடங்கள்</a></li>
+    <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li><li><a href="../ask-doubt.html">சந்தேகம்</a></li>
+    <li><a href="../tnpsc-tamil.html">TNPSC</a></li><li><a href="../glossary.html">அகராதி</a></li>
+    <li><a href="../sources.html">மூல நூல்கள்</a></li><li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
+  </ul></nav>
+  <div class="header-actions"><button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button></div>
+</div></header>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-    <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
-    <nav class="main-nav" id="main-nav" aria-label="முக்கிய வழிசெலுத்தல்">
-      <ul>
-        <li><a href="../index.html">முகப்பு</a></li>
-        <li><a href="../learn.html" class="active">பாடங்கள்</a></li>
-        <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li>
-        <li><a href="../ask-doubt.html">சந்தேகம்</a></li>
-        <li><a href="../tnpsc-tamil.html">TNPSC</a></li>
-        <li><a href="../glossary.html">அகராதி</a></li>
-        <li><a href="../sources.html">மூல நூல்கள்</a></li>
-        <li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button>
+<main id="main-content" class="container mt-2 mb-2"><div class="v2-wrap">
+  <nav class="breadcrumb"><a href="../index.html">முகப்பு</a> › <a href="../learn.html">பாடங்கள்</a> › <a href="../learn.html?category=primary">அடிப்படை (வகுப்பு 3–5)</a> › <span>பாடம் 12 (v2)</span></nav>
+
+  <header class="v2-hero" style="border-left-color:var(--uyar);">
+    <div class="card-top"><span class="chip num">பாடம் 12 · v2 ஊடாடும் பாடம்</span><span class="chip">வகுப்பு 3–5 &amp; இரண்டாம் மொழி</span><span class="chip gold">சுமார் 15 நிமிடம்</span></div>
+    <h1>இரண்டு கூடைகளில் உலகம் — உயர்திணையும் அஃறிணையும்!</h1>
+    <p><strong>இன்று நீங்கள் கற்பவை:</strong> ‘திணை’ என்ற சொற்பொருளைப் புரிந்து, பகுத்தறிவுள்ள <strong>உயர்திணை</strong> மற்றும் பிற உயிருள்ள/உயிரற்ற <strong>அஃறிணை</strong> சொற்களைத் துல்லியமாகப் பிரித்தறிதல்.</p>
+    <div class="story-box">
+      <strong>கதைப் புதிர் <em>(கற்பனை)</em>:</strong> இளமாறன் இரண்டு கூடைகளில் படங்களைப் போட்டான்: கூடை 1 (<em>அம்மா, அப்பா, தங்கை, ஆசிரியர்</em>); கூடை 2 (<em>பசு, கிளி, மாமரம், பந்து, மேசை</em>). தங்கை கேட்டாள்: <em>“பசுவும் கிளியும் உயிரோடுதானே இருக்கின்றன! ஏன் அவற்றைக் கூடை 2-ல் போட்டாய்?”</em>
     </div>
+    <div style="display:flex; gap:.6rem; flex-wrap:wrap;">
+      <button type="button" class="btn btn-outline btn-small" data-complete-lesson="12">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
+      <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
+    </div>
+  </header>
+
+  <div class="level-tabs" role="tablist">
+    <span class="lbl">உங்கள் நிலை:</span>
+    <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
+    <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; மேல்நிலை</button>
+    <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; உரை ஒப்பீடு</button>
   </div>
-</header>
 
-<main id="main-content" class="container mt-2 mb-2">
-  <div class="v2-wrap">
-    <nav class="breadcrumb" aria-label="வழித்தடம்">
-      <a href="../index.html">முகப்பு</a> ›
-      <a href="../learn.html">பாடங்கள்</a> ›
-      <a href="../learn.html?category=sol">சொல்லிலக்கணம்</a> ›
-      <span>பாடம் 12 (v2)</span>
-    </nav>
-
-    <header class="v2-hero">
-      <div class="card-top">
-        <span class="chip num">பாடம் 12 · v2</span>
-        <span class="chip">சொல்லிலக்கணம்</span>
-      </div>
-      <h1>திணை (உயர்திணையும் அஃறிணையும்)</h1>
-      <p style="color:var(--text-muted); font-size:0.92rem; margin-bottom:0.5rem;"><strong>கற்றல் நிலை:</strong> நிலை 1 (வகுப்பு 3–5) &amp; நிலை 5 (இரண்டாம் மொழிக் கற்போர்)</p>
-      <div class="step-check-row"><a href="#step-1" class="step-dot">படி 1</a><a href="#step-2" class="step-dot">படி 2</a><a href="#step-3" class="step-dot">படி 3</a><a href="#step-4" class="step-dot">படி 4</a><a href="#step-5" class="step-dot">படி 5</a><a href="#step-6" class="step-dot">படி 6</a><a href="#step-7" class="step-dot">படி 7</a><a href="#step-8" class="step-dot">படி 8</a></div>
-      <div style="margin-top:1rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-        <button type="button" class="btn btn-outline btn-small" data-complete-lesson="12">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
-        <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
-      </div>
-    </header>
-
-    <div class="level-tabs" role="tablist" aria-label="கற்போர் நிலை">
-      <span class="lbl">உங்கள் நிலை:</span>
-      <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
-      <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; போட்டித் தேர்வு</button>
-      <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; நூல் ஒப்பீடு</button>
+  <!-- 1. நேரடி கூடைப் பிரிப்பு விளையாட்டு -->
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">1. கூடைப் பிரிப்பு விளையாட்டு (சரியான கூடையில் போடுங்கள்!)</h2>
+      <span class="chip success" id="cls-score">சரி: 0 / 10</span>
     </div>
-
-    <p class="v2-meta-note">குறிப்பு: கீழே உள்ள கதை மற்றும் எடுத்துக்காட்டுகள் கற்பித்தல் நோக்கத்திற்கான கற்பனை எடுத்துக்காட்டுகள்; இவை இலக்கிய மேற்கோள்கள் அல்ல. விதிகள் மட்டுமே மூல நூல்களின் அடிப்படையில் அமைந்துள்ளன.</p>
-
-    <section class="v2-card v2-puzzle" id="step-1">
-<h2>படி 1: ஆர்வமூட்டும் சூழல் (கதை / விளையாட்டு)</h2>
-<blockquote>இளமாறன் இரண்டு கூடைகளில் படங்களைப் போட்டான்: கூடை 1 (<em>அம்மா, அப்பா, தங்கை, ஆசிரியர்</em>); கூடை 2 (<em>பசு, கிளி, மாமரம், பந்து, மேசை</em>). தங்கை கேட்டாள்: <em>&quot;பசுவும் கிளியும் உயிரோடுதானே இருக்கின்றன! ஏன் அவற்றைக் கூடை 2-ல் போட்டாய்?&quot;</em></blockquote>
-</section>
-<section class="v2-card" id="step-2">
-<h2>படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல் <em>(கற்பனை)</em></h2>
-<ul><li><strong>கூடை 1:</strong> <em>மருத்துவர் பார்த்தார், சிறுமி பாடினாள், அண்ணன் சொன்னான், மாணவர்கள் சென்றனர்.</em></li><li><strong>கூடை 2:</strong> <em>பசு மேய்ந்தது, குயில் கூவியது, மரம் நிழல் தந்தது, கல் கிடந்தது.</em></li></ul>
-</section>
-<section class="v2-card" id="step-3">
-<h2>படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</h2>
-<ul><li>கூடை 1: சிந்தித்துப் பேசும் மக்கள். கூடை 2: மக்கள் அல்லாத பிற உயிரினங்கள் &amp; உயிரற்ற பொருள்கள்.</li></ul>
-</section>
-<section class="v2-card" id="step-4">
-<h2>படி 4: வழிகாட்டும் வினாக்கள்</h2>
-<ol><li><em>&quot;குயில் கதை சொன்னான்&quot;</em> என்று சொல்ல முடியுமா?</li><li>சிந்தித்துப் பேசும் ஆற்றல் (பகுத்தறிவு) யாருக்கு உள்ளது?</li><li>உயிரற்ற கல்லும் உயிருள்ள பசுவும் ஏன் ஒரே கூடைக்குள் வருகின்றன?</li></ol>
-<details class="v2-details"><summary>சிந்திக்க உதவிக்குறிப்பு</summary><p style="margin:0;">மேலே உள்ள எடுத்துக்காட்டுகளை மீண்டும் ஒப்பிட்டு, உங்கள் சொந்தச் சொற்களில் விதியை அடுத்த படியில் எழுதிச் சரிபார்க்கவும்.</p></details>
-</section>
-<section class="v2-card v2-rule" id="step-5">
-<h2>படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</h2>
-
-          <div style="margin-bottom:0.85rem;">
-            <label for="self-rule-12" style="font-weight:700; font-size:0.93rem;">முதலில் உங்கள் சொந்தச் சொற்களில் விதியை எழுதிப் பாருங்கள்:</label>
-            <textarea id="self-rule-12" class="self-rule-box" rows="2" data-self-rule="12" placeholder="இந்தப் பாடத்தின் முக்கிய விதியை ஒரு வரியில் எழுதுங்கள்…"></textarea>
-            <div style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap; margin-top:0.45rem;">
-              <button type="button" class="btn btn-primary btn-small" data-save-rule="12">என் விதியைச் சேமி</button>
-              <span data-rule-fb="12" style="font-size:0.86rem; font-weight:700;"></span>
-            </div>
-          </div><details class="v2-details" open><summary>மூல விதியைச் சரிபார்க்க</summary><blockquote><strong>கருத்தின் சாரம்:</strong> மக்களைக் குறிப்பது <strong>உயர்திணை</strong>. மக்கள் அல்லாத பிற உயிருள்ள விலங்கு–பறவை–மரம் மற்றும் உயிரற்ற பொருள்களைக் குறிப்பது <strong>அஃறிணை</strong>.</blockquote></details>
-</section>
-<section class="v2-card" id="step-6">
-<h2>படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல் <em>(கற்பனை)</em></h2>
-<ol><li><em>&quot;தாத்தா தோட்டத்திற்குச் சென்றார்&quot;</em> (உயர்திணை).</li><li><em>&quot;மயில் ஆடியது&quot;</em> (அஃறிணை).</li><li>பூனையைச் செல்லமாகப் 'பாப்பா' என்றாலும் இலக்கணத்தில் அது அஃறிணையே!</li></ol>
-</section>
-<section class="v2-card v2-source" id="step-7">
-<h2>படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</h2>
-<details class="v2-details" open><summary>தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம் &amp; சமச்சீர் கல்வி சான்று</summary><ul><li>**தொல்காப்பியம் — சொல்லதிகாரம், கிளவியாக்கம் 1 <em>(சேனாவரையர் உரை — <code>tamilvu.org</code>)</em>:**  </li></ul>
-<blockquote><em>&quot;உயர்திணை என்மனார் மக்கட் சுட்டே / அஃறிணை என்மனார் அவரல பிறவே / ஆயிரு திணையின் இசைக்குமன் சொல்லே&quot;</em></blockquote>
-<p><em>(பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</p>
-<ul><li>**நன்னூல் — சொல்லதிகாரம், பெயரியல் 261 <em>(ஆறுமுக நாவலர் உரை — <code>tamilvu.org</code>)</em>:**  </li></ul>
-<blockquote><em>&quot;மக்க டேவர் நரக ருயர்திணை / மற்றுயி ருள்ளவு மில்லவு மஃறிணை&quot;</em></blockquote>
-<p><em>(பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</p>
-<ul><li><strong>வீரமாமுனிவர் நூல்கள் &amp; சமச்சீர் கல்வி:</strong> <strong>சரிபார்க்க வேண்டும்</strong>.</li></ul>
-<h3>சந்தேகத்திற்கு நூல் &amp; உரை ஒப்பீட்டுப் பார்வை</h3>
-<ul><li><strong>தொல்காப்பியம் (கிளவியாக்கம் 1):</strong> <strong>மக்கட் சுட்டு</strong> மட்டுமே உயர்திணை.</li><li><strong>நன்னூல் (நூற்பா 261):</strong> <strong>மக்கள், தேவர், நரகர்</strong> ஆகியோரை உயர்திணையாகக் கூறுகிறது.</li></ul></details>
-</section>
-<section class="v2-card v2-practice" id="step-8">
-<h2>படி 8: பயிற்சி, பயன்பாடு, படைப்பு</h2>
-<ul><li><strong>விளையாட்டுகள் &amp; படைப்பு:</strong> கூடைப் பிரிப்பு + பள்ளித் தோட்டப் பட உயர்திணை–அஃறிணைப் பட்டியல்.</li><li><strong>பதக்கம்:</strong> <em>'திணைச் சிட்டு'</em></li><li><strong>அடுத்த பாடப் புதிர்:</strong> <em>&quot;'வந்தான், வந்தாள், வந்தார்கள்' — கடைசி எழுத்து ஏன் மாறுகிறது?&quot;</em></li></ul>
-</section>
-
-    
-
-    <div class="v2-card only-tnpsc" style="border-left:4px solid var(--accent);">
-      <h2>TNPSC பயிற்சி இணைப்பு</h2>
-      <p style="margin:0;">இந்தப் பாடக் கருத்துகளை <strong>406 ஊடாடும் TNPSC தமிழ் வினாக்கள் (22 தேர்வுத் தொகுப்புகள்)</strong> பகுதியில் நேரடியாகப் பயிற்சி செய்யுங்கள்: <a href="../tnpsc-tamil.html"><strong>TNPSC தேர்வு மையம் →</strong></a></p>
+    <p>ஒவ்வொரு சொல்லையும் <strong>உயர்திணை</strong> அல்லது <strong>அஃறிணை</strong> கூடையில் சேருங்கள் — சரியானால் கீழே உள்ள கூடையில் உடனே வந்து விழும்!</p>
+    <div id="sorter-list"></div>
+    <div class="basket-grid">
+      <div class="basket uyar"><h3>🧑 கூடை 1: உயர்திணை</h3><div class="basket-tags" id="b-uyar"></div></div>
+      <div class="basket ahri"><h3>🐾🌳🪑 கூடை 2: அஃறிணை</h3><div class="basket-tags" id="b-ahri"></div></div>
     </div>
+  </section>
 
-    <div class="v2-card only-research" style="border-left:4px solid var(--gold);">
-      <h2>ஆய்வு மாணவருக்கான ஒப்பீட்டு வழிகாட்டி</h2>
-      <p style="margin:0;">தொல்காப்பியம், நன்னூல் மற்றும் வீரமாமுனிவரின் தொன்னூல் விளக்கம் நூற்பா வேறுபாடுகளைப் பக்கவாட்டில் காண <a href="../sources.html"><strong>மூல நூல் ஒப்பீட்டுப் பக்கத்தை →</strong></a> பார்க்கவும்.</p>
+  <!-- 2. விரிவான விளக்கம் -->
+  <section class="v2-card">
+    <h2>2. விரிவான விளக்கமும் விதிவிலக்குச் சோதனையும் <span class="chip">கற்பனை எடுத்துக்காட்டுகள்</span></h2>
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th>திணை</th><th>பொருள் (யார் / எவை?)</th><th>வாக்கிய எடுத்துக்காட்டுகள்</th><th>வினைமுற்று முடிவு</th></tr></thead>
+      <tbody>
+        <tr><td><strong>உயர்திணை</strong></td><td>சிந்தித்துப் பேசும் ஆற்றல் (பகுத்தறிவு) கொண்ட <strong>மக்கள்</strong> (நன்னூல்படி தேவர், நரகரும்).</td><td>மருத்துவர் பார்த்தார் · சிறுமி பாடினாள் · அண்ணன் சொன்னான் · மாணவர்கள் சென்றனர்.</td><td>-ஆன், -ஆள், -ஆர், -ஆர்கள்</td></tr>
+        <tr><td><strong>அஃறிணை</strong> (அல் + திணை)</td><td>மக்கள் அல்லாத பிற உயிருள்ள <strong>விலங்கு, பறவை, மரம்</strong> மற்றும் உயிரற்ற <strong>கல், மேசை, பந்து</strong>.</td><td>பசு மேய்ந்தது · குயில் கூவியது · மரம் நிழல் தந்தது · கல் கிடந்தது.</td><td>-து, -அ (வந்தன)</td></tr>
+      </tbody>
+    </table></div>
+    <p style="margin-top:.65rem; font-size:.93rem;"><strong>சுவையான சோதனை:</strong> வீட்டில் வளர்க்கும் பூனையைச் செல்லமாக <em>“பாப்பா”</em> என்று அழைத்தாலும், இலக்கண அடிப்படையில் பூனை <strong>அஃறிணையே</strong>! எனவே <em>“குயில் கதை சொன்னான்”</em> என்பது பிழை; <em>“குயில் கூவியது”</em> என்பதே சரி.</p>
+    <div class="only-tnpsc" style="margin-top:.65rem; font-size:.92rem; color:var(--text-muted);">
+      <strong>TNPSC குறிப்பு:</strong> <em>‘திணை’</em> என்பதற்கு <strong>‘ஒழுக்கம் / குலம் / பிரிவு’</strong> என்று பொருள். <em>அஃறிணை = அல் + திணை</em> (உயர்திணை அல்லாத திணை). நன்னூல் 261-ன் படி <strong>மக்கள், தேவர், நரகர்</strong> மூவரும் உயர்திணை.
     </div>
+  </section>
 
-    <nav class="lesson-nav-bar" aria-label="பாட வழிசெலுத்தல்">
-      <a href="11_spoken_to_written_present.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 11: பேச்சுத் தமிழும் எழுத்துத் தமிழும் (நிகழ்கால வினைமுற்றுப் பாலம்)</span></a>
-      <a href="13_aimpaal_paal_vagaigal.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 13: ஐம்பால் (பால் வகைகள்)</span></a>
-    </nav>
-  </div>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-bottom" style="margin-top:0; border-top:none; padding-top:0;">
-      <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2 ஊடாடும் பாடப் பதிப்பு).</span>
-      <span><a href="../../lessons/12_thinai_uyarthinai_ahrinai.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
+  <!-- 3. நிரப்பும் விதிப் பெட்டிகள் -->
+  <section class="v2-card v2-rule">
+    <h2>3. விதியை நீங்களே நிரப்புங்கள்</h2>
+    <p style="line-height:2.3;">
+      மக்களைக் குறிப்பது <input type="text" class="blank-input" id="b1" placeholder="?"> எனப்படும்.
+      மக்கள் அல்லாத பிற உயிரினங்களும் உயிரற்ற பொருள்களும் <input type="text" class="blank-input" id="b2" placeholder="?"> எனப்படும்.
+      அஃறிணை என்பதைப் பிரித்தால் <input type="text" class="blank-input" id="b3" placeholder="?"> + திணை என வரும்.
+      நன்னூல் 261 உயர்திணையில் மக்கள், <input type="text" class="blank-input" id="b4" placeholder="?">, நரகர் ஆகிய மூவரைச் சேர்க்கிறது.
+    </p>
+    <div style="display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.45rem;">
+      <button type="button" class="btn btn-primary btn-small" id="check-blanks">விடையைச் சரிபார்க்க</button>
+      <button type="button" class="btn btn-ghost btn-small" id="reset-blanks">மீண்டும் முயல்க</button>
     </div>
-  </div>
-</footer>
+    <p class="blank-fb" id="blank-fb" aria-live="polite"></p>
+    <script type="application/json" id="v2-blanks-data">[{"id":"b1","ans":["உயர்திணை"]},{"id":"b2","ans":["அஃறிணை"]},{"id":"b3","ans":["அல்"]},{"id":"b4","ans":["தேவர்"]}]</script>
 
-<script src="../site-config.js"></script>
-<script src="../app.js"></script>
-<script src="../lesson-v2.js"></script>
-</body>
-</html>
+    <details class="v2-details">
+      <summary>மூல நூற்பாச் சான்றுகள் (தொல்காப்பியம் கிளவியாக்கம் 1 &amp; நன்னூல் 261)</summary>
+      <blockquote>“உயர்திணை என்மனார் மக்கட் சுட்டே / அஃறிணை என்மனார் அவரல பிறவே / ஆயிரு திணையின் இசைக்குமன் சொல்லே”</blockquote>
+      <p style="margin:.35rem 0 .6rem; font-size:.9rem;">— <strong>தொல்காப்பியம்</strong>, சொல்லதிகாரம், கிளவியாக்கம் 1 (சேனாவரையர் உரை — tamilvu.org; பக்கம்: சரிபார்க்க வேண்டும்).</p>
+      <blockquote>“மக்க டேவர் நரக ருயர்திணை / மற்றுயி ருள்ளவு மில்லவு மஃறிணை”</blockquote>
+      <p style="margin:.35rem 0 0; font-size:.9rem;">— <strong>நன்னூல்</strong>, சொல்லதிகாரம், பெயரியல் 261 (ஆறுமுக நாவலர் உரை — tamilvu.org; பக்கம்: சரிபார்க்க வேண்டும்).</p>
+    </details>
+    <div class="only-research" style="margin-top:.85rem;">
+      <div class="table-wrap"><table class="data-table">
+        <thead><tr><th>மூல நூல்</th><th>உயர்திணை வரையறை</th></tr></thead>
+        <tbody>
+          <tr><td><strong>தொல்காப்பியம் (கிளவியாக்கம் 1)</strong></td><td><strong>மக்கட் சுட்டு</strong> மட்டுமே உயர்திணை.</td></tr>
+          <tr><td><strong>நன்னூல் (பெயரியல் 261)</strong></td><td><strong>மக்கள், தேவர், நரகர்</strong> ஆகிய மூவரும் உயர்திணை; மற்ற உயிருள்ளவும் உயிரற்றவும் அஃறிணை.</td></tr>
+          <tr><td><strong>வீரமாமுனிவர் (தொன்னூல் விளக்கம்) &amp; சமச்சீர் கல்வி</strong></td><td>மரபு இரு திணைப் பகுப்பு (நூற்பா/பக்கம்: சரிபார்க்க வேண்டும்).</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <!-- 4. வினாடிவினா -->
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">4. ஊடாடும் பயிற்சி (வினாடிவினா)</h2>
+      <span class="chip success" id="quiz-score">மதிப்பெண்: 0 / 5</span>
+    </div>
+    <div id="quiz"></div>
+    <script type="application/json" id="v2-quiz-data">[
+      {"q":"“பசு மேய்ந்தது” — இதில் ‘பசு’ எத்திணை?","opts":["உயர்திணை","அஃறிணை","பொதுத்திணை"],"ans":1,"why":"பசு உயிருள்ள விலங்காயினும் மக்கள் அல்லாததால் அஃறிணை."},
+      {"q":"“உயர்திணை என்மனார் மக்கட் சுட்டே” என்ற நூற்பா எந்த நூலினுடையது?","opts":["நன்னூல்","தொல்காப்பியம்","தொன்னூல் விளக்கம்"],"ans":1,"why":"தொல்காப்பியம் சொல்லதிகாரம் கிளவியாக்கம் 1."},
+      {"q":"நன்னூல் 261-இன்படி உயர்திணையில் அடங்குவோர்:","opts":["மக்கள் மட்டும்","மக்கள், விலங்குகள்","மக்கள், தேவர், நரகர்"],"ans":2,"why":"“மக்க டேவர் நரக ருயர்திணை.”"},
+      {"q":"“குயில் கதை சொன்னான்” — இதில் உள்ள பிழை என்ன?","opts":["திணை–பால் வழு","காலப் பிழை","சந்திப் பிழை"],"ans":0,"why":"குயில் அஃறிணை என்பதால் ‘கூவியது’ போன்ற அஃறிணை வினையே வர வேண்டும்."},
+      {"q":"“அஃறிணை” என்ற சொல்லைப் பிரித்து எழுதுக:","opts":["அக் + திணை","அல் + திணை","அ + திணை"],"ans":1,"why":"உயர்திணை அல்லாத திணை = அல் + திணை → அஃறிணை."}
+    ]</script>
+  </section>
+
+  <!-- 5. சுய விதிப் பெட்டி -->
+  <section class="v2-card">
+    <h2>5. உங்கள் சொந்தச் சொற்களில் விதியை எழுதுங்கள்</h2>
+    <textarea id="self-rule" rows="2" placeholder="எ.கா: சிந்தித்துப் பேசும் மக்கள் உயர்திணை; மற்ற உயிருள்ள விலங்கு–பறவை–மரமும் உயிரற்ற பொருள்களும் அஃறிணை..."></textarea>
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-top:.45rem; gap:.5rem; flex-wrap:wrap;">
+      <button type="button" class="btn btn-outline btn-small" id="save-rule">சேமி</button>
+      <span id="rule-status" style="font-size:.85rem; color:var(--success);"></span>
+    </div>
+  </section>
+
+  <nav class="lesson-nav-bar">
+    <a href="11_spoken_to_written_present.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 11: பேச்சு → எழுத்து</span></a>
+    <a href="13_aimpaal_paal_vagaigal.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 13: ஐம்பால்</span></a>
+  </nav>
+</div></main>
+
+<footer class="site-footer"><div class="container"><div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+  <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2).</span>
+  <span><a href="../../lessons/12_thinai_uyarthinai_ahrinai.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
+</div></div></footer>
+
+<script src="../site-config.js"></script><script src="../app.js"></script><script src="../lesson-v2.js"></script>
+<script>
+(() => {
+  const ITEMS = [
+    ['தாத்தா','உயர்திணை'],['மயில்','அஃறிணை'],['மருத்துவர்','உயர்திணை'],['மாமரம்','அஃறிணை'],
+    ['சிறுமி','உயர்திணை'],['பந்து','அஃறிணை'],['ஆசிரியர்','உயர்திணை'],['புத்தகம்','அஃறிணை'],
+    ['மாணவர்கள்','உயர்திணை'],['பசு','அஃறிணை']
+  ];
+  const done = new Set(), list = document.getElementById('sorter-list'), sc = document.getElementById('cls-score');
+  const bu = document.getElementById('b-uyar'), ba = document.getElementById('b-ahri');
+  ITEMS.forEach(([w, ans], idx) => {
+    const row = document.createElement('div'); row.className = 'cls-item';
+    row.innerHTML = `<strong>${idx+1}. ${w}</strong>`;
+    const btns = document.createElement('div'); btns.className = 'cls-btns';
+    ['உயர்திணை','அஃறிணை'].forEach(opt => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'cls-btn'; b.textContent = opt;
+      b.onclick = () => {
+        if (done.has(idx)) return;
+        [...btns.children].forEach(c=>c.classList.remove('ok','bad'));
+        if (opt === ans) {
+          b.classList.add('ok'); row.classList.add('done'); done.add(idx);
+          const tag = document.createElement('span'); tag.className = 'b-tag'; tag.textContent = w;
+          (ans==='உயர்திணை'?bu:ba).appendChild(tag);
+          sc.textContent = `சரி: ${done.size} / ${ITEMS.length}`;
+        } else { b.classList.add('bad'); }
+      };
+      btns.appendChild(b);
+    });
+    row.appendChild(btns); list.appendChild(row);
+  });
+})();
+</script>
+</body></html>

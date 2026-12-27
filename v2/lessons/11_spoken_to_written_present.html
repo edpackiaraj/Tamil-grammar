@@ -3,149 +3,235 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>பாடம் 11: பேச்சுத் தமிழும் எழுத்துத் தமிழும் (நிகழ்கால வினைமுற்றுப் பாலம்) (v2) | தமிழ் இலக்கணம்</title>
-<meta name="description" content="பேச்சுத் தமிழும் எழுத்துத் தமிழும் (நிகழ்கால வினைமுற்றுப் பாலம்) — 8-படி எளிய கற்றல், நிலைக்கேற்ற விளக்கம், மூல நூல் ஒப்பீடு மற்றும் ஊடாடும் பயிற்சி.">
+<title>பாடம் 11: பேச்சுத் தமிழும் எழுத்துத் தமிழும் — நிகழ்காலம் (v2) | தமிழ் இலக்கணம்</title>
+<meta name="description" content="பேச்சுத் தமிழ் (கொடுந்தமிழ்) நிகழ்கால வினைமுற்றுகளை எழுத்துத் தமிழாக (செந்தமிழ்) மாற்றும் நேரடிப் பாலம், 10-சொல் விளையாட்டு, நிரப்பும் பயிற்சி &amp; வினாடிவினா.">
 <meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../lesson-v2.css">
+<style>
+  :root{--spk:#b45309;--spk-soft:#fef3c7;--wri:#1d5fa8;--wri-soft:#e6f0fc}
+  [data-theme="dark"]{--spk:#fcd34d;--spk-soft:#3b2a08;--wri:#8cc4ff;--wri-soft:#132c47}
+  .bridge-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.7rem;margin-top:.75rem}
+  .bridge-card{border:1.5px solid var(--border);border-radius:12px;padding:.85rem;background:var(--bg);cursor:pointer;transition:.18s}
+  .bridge-card:hover,.bridge-card.active{border-color:var(--wri);background:var(--wri-soft);transform:translateY(-2px)}
+  .bridge-card .spk{color:var(--spk);font-weight:800;font-size:1.05rem}
+  .bridge-card .wri{color:var(--wri);font-weight:800;font-size:1.1rem;margin-top:.25rem}
+  .bridge-detail{margin-top:.85rem;padding:1rem;border-radius:12px;background:var(--surface-2,var(--bg));border:1.5px solid var(--wri)}
+  .cls-item{border:1px solid var(--border);border-radius:10px;padding:.8rem 1rem;margin-bottom:.6rem;background:var(--bg)}
+  .cls-item.done{border-color:var(--success);background:color-mix(in srgb,var(--success-soft) 40%,var(--bg))}
+  .cls-btns{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.45rem}
+  .cls-btn{font-family:inherit;font-size:.86rem;font-weight:700;padding:.28rem .85rem;border-radius:999px;border:1.5px solid var(--border-strong);background:var(--surface);color:var(--text);cursor:pointer}
+  .cls-btn.ok{background:var(--success-soft);border-color:var(--success);color:var(--success)}
+  .cls-btn.bad{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .cls-fb{font-size:.86rem;font-weight:600;margin:.35rem 0 0;min-height:1.2em}
+  .story-box{background:var(--spk-soft);border-left:4px solid var(--spk);border-radius:10px;padding:.9rem 1.05rem;margin:.75rem 0;line-height:1.75}
+  .note-tag{display:inline-block;font-size:.78rem;padding:.15rem .5rem;border-radius:999px;background:var(--surface);border:1px solid var(--border);color:var(--text-muted);margin-left:.35rem}
+</style>
 </head>
 <body data-learner-level="school">
 <a href="#main-content" class="skip-link">முக்கிய உள்ளடக்கத்திற்குச் செல்</a>
+<header class="site-header"><div class="header-inner">
+  <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
+  <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
+  <nav class="main-nav" id="main-nav"><ul>
+    <li><a href="../index.html">முகப்பு</a></li><li><a href="../learn.html" class="active">பாடங்கள்</a></li>
+    <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li><li><a href="../ask-doubt.html">சந்தேகம்</a></li>
+    <li><a href="../tnpsc-tamil.html">TNPSC</a></li><li><a href="../glossary.html">அகராதி</a></li>
+    <li><a href="../sources.html">மூல நூல்கள்</a></li><li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
+  </ul></nav>
+  <div class="header-actions"><button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button></div>
+</div></header>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-    <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
-    <nav class="main-nav" id="main-nav" aria-label="முக்கிய வழிசெலுத்தல்">
-      <ul>
-        <li><a href="../index.html">முகப்பு</a></li>
-        <li><a href="../learn.html" class="active">பாடங்கள்</a></li>
-        <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li>
-        <li><a href="../ask-doubt.html">சந்தேகம்</a></li>
-        <li><a href="../tnpsc-tamil.html">TNPSC</a></li>
-        <li><a href="../glossary.html">அகராதி</a></li>
-        <li><a href="../sources.html">மூல நூல்கள்</a></li>
-        <li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button>
+<main id="main-content" class="container mt-2 mb-2"><div class="v2-wrap">
+  <nav class="breadcrumb"><a href="../index.html">முகப்பு</a> › <a href="../learn.html">பாடங்கள்</a> › <a href="../learn.html?category=second-language">இரண்டாம் மொழி &amp; அடிப்படை</a> › <span>பாடம் 11 (v2)</span></nav>
+
+  <header class="v2-hero" style="border-left-color:var(--wri);">
+    <div class="card-top"><span class="chip num">பாடம் 11 · v2 ஊடாடும் பாடம்</span><span class="chip">இரண்டாம் மொழி &amp; வகுப்பு 3–5</span><span class="chip gold">சுமார் 15 நிமிடம்</span></div>
+    <h1>பேச்சுத் தமிழும் எழுத்துத் தமிழும் — நிகழ்காலப் பாலம்!</h1>
+    <p><strong>இன்று நீங்கள் கற்பவை:</strong> பேச்சில் சுருங்கி ஒலிக்கும் (கொடுந்தமிழ்) நிகழ்கால வினைமுற்றுகளை, எழுத்துத் தமிழில் (செந்தமிழ்) <strong>கிறு / கின்று / ஆநின்று</strong> இடைநிலைகளுடன் பிழையின்றி மாற்றி எழுதுதல்.</p>
+    <div class="story-box">
+      <strong>உரையாடல் புதிர் <em>(கற்பனை)</em>:</strong> சாரா <em>“நான் இப்போ தமிழ் படிக்கிறே”</em> என எழுதினாள். அருண் சிரித்தபடி சொன்னான்: <em>“பேசும்போது கடைசி எழுத்து சுருங்கினாலும், எழுதும்போது <strong>‘படிக்கிறேன்’</strong> என்று முழுமையாக எழுத வேண்டும்! ‘போறேன்’ → <strong>‘போகிறேன்’</strong>!”</em>
     </div>
+    <div style="display:flex; gap:.6rem; flex-wrap:wrap;">
+      <button type="button" class="btn btn-outline btn-small" data-complete-lesson="11">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
+      <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
+    </div>
+  </header>
+
+  <div class="level-tabs" role="tablist">
+    <span class="lbl">உங்கள் நிலை:</span>
+    <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
+    <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; மேல்நிலை</button>
+    <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; உரை ஒப்பீடு</button>
   </div>
-</header>
 
-<main id="main-content" class="container mt-2 mb-2">
-  <div class="v2-wrap">
-    <nav class="breadcrumb" aria-label="வழித்தடம்">
-      <a href="../index.html">முகப்பு</a> ›
-      <a href="../learn.html">பாடங்கள்</a> ›
-      <a href="../learn.html?category=second-language">இரண்டாம் மொழி &amp; பயிற்சிப் பிரிவு</a> ›
-      <span>பாடம் 11 (v2)</span>
-    </nav>
-
-    <header class="v2-hero">
-      <div class="card-top">
-        <span class="chip num">பாடம் 11 · v2</span>
-        <span class="chip">இரண்டாம் மொழி &amp; பயிற்சிப் பிரிவு</span>
-      </div>
-      <h1>பேச்சுத் தமிழும் எழுத்துத் தமிழும் (நிகழ்கால வினைமுற்றுப் பாலம்)</h1>
-      <p style="color:var(--text-muted); font-size:0.92rem; margin-bottom:0.5rem;"><strong>கற்றல் நிலை:</strong> நிலை 5 (இரண்டாம் மொழியாகக் கற்போர்) &amp; நிலை 1 (வகுப்பு 3–5)</p>
-      <div class="step-check-row"><a href="#step-1" class="step-dot">படி 1</a><a href="#step-2" class="step-dot">படி 2</a><a href="#step-3" class="step-dot">படி 3</a><a href="#step-4" class="step-dot">படி 4</a><a href="#step-5" class="step-dot">படி 5</a><a href="#step-6" class="step-dot">படி 6</a><a href="#step-7" class="step-dot">படி 7</a><a href="#step-8" class="step-dot">படி 8</a></div>
-      <div style="margin-top:1rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-        <button type="button" class="btn btn-outline btn-small" data-complete-lesson="11">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
-        <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
-      </div>
-    </header>
-
-    <div class="level-tabs" role="tablist" aria-label="கற்போர் நிலை">
-      <span class="lbl">உங்கள் நிலை:</span>
-      <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
-      <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; போட்டித் தேர்வு</button>
-      <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; நூல் ஒப்பீடு</button>
+  <!-- 1. பேச்சு → எழுத்து ஊடாடும் பாலம் -->
+  <section class="v2-card">
+    <h2>1. பேச்சு → எழுத்து மாற்றப் பாலம் <span class="note-tag">கற்பனை எடுத்துக்காட்டுகள்</span></h2>
+    <p>தமிழ் ஒரு <strong>இரட்டை வழக்கு மொழி</strong> (Diglossia): நாம் அன்றாடம் பேசும் வழக்கும் (பேச்சுத் தமிழ்), கட்டுரை/புத்தகங்களில் எழுதும் வழக்கும் (எழுத்துத் தமிழ்) வேறுபடுகின்றன. கீழே உள்ள எந்தவொரு அட்டையையும் சொடுக்கி <strong>பகுதி + நிகழ்கால இடைநிலை + விகுதி</strong> பிரிப்பைக் காணுங்கள்!</p>
+    <div class="bridge-grid" id="bridge-grid"></div>
+    <div class="bridge-detail" id="bridge-detail" aria-live="polite">
+      மேலே உள்ள ஒரு அட்டையைத் தேர்ந்தெடுத்து, பேச்சு வடிவம் எப்படி எழுத்து வடிவமாக மாறுகிறது என்று பாருங்கள்!
     </div>
-
-    <p class="v2-meta-note">குறிப்பு: கீழே உள்ள கதை மற்றும் எடுத்துக்காட்டுகள் கற்பித்தல் நோக்கத்திற்கான கற்பனை எடுத்துக்காட்டுகள்; இவை இலக்கிய மேற்கோள்கள் அல்ல. விதிகள் மட்டுமே மூல நூல்களின் அடிப்படையில் அமைந்துள்ளன.</p>
-
-    <section class="v2-card v2-puzzle" id="step-1">
-<h2>படி 1: ஆர்வமூட்டும் சூழல் (உரையாடல் புதிர்)</h2>
-<blockquote>சாரா <em>&quot;நான் இப்போ தமிழ் படிக்கிறே&quot;</em> என எழுதினாள். அருண் சொன்னான்: <em>&quot;பேசும்போது கடைசி எழுத்து சுருங்கினாலும், எழுதும்போது <strong>'படிக்கிறேன்'</strong> என்று முழுமையாக எழுத வேண்டும்! 'போறேன்' → <strong>'போகிறேன்'</strong>!&quot;</em></blockquote>
-</section>
-<section class="v2-card" id="step-2">
-<h2>படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல் <em>(கற்பனை)</em></h2>
-<div class="table-wrap"><table class="data-table"><thead><tr><th>பேச்சுத் தமிழ்</th><th>எழுத்துத் தமிழ்</th><th>ஆங்கிலப் பொருள்</th></tr></thead><tbody><tr><td>நான் நடக்கிறே</td><td>நான் <strong>நடக்கிறேன்</strong></td><td>I walk / am walking</td></tr><tr><td>அவன் போறான்</td><td>அவன் <strong>போகிறான்</strong></td><td>He goes / is going</td></tr><tr><td>அவள் வர்றாள்</td><td>அவள் <strong>வருகிறாள்</strong></td><td>She comes / is coming</td></tr><tr><td>அவர்கள் படிக்கிறாங்க</td><td>அவர்கள் <strong>படிக்கிறார்கள்</strong></td><td>They read / are reading</td></tr><tr><td>மழை பெய்யுது</td><td>மழை <strong>பெய்கிறது</strong></td><td>It rains / is raining</td></tr></tbody></table></div>
-</section>
-<section class="v2-card" id="step-3">
-<h2>படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</h2>
-<ul><li><strong>ஒற்றுமை:</strong> செய்பவரும் நிகழ்காலமும் ஒன்றே.</li><li><strong>வேற்றுமை:</strong> பேச்சில் <code>கி/கிறு</code> சுருங்குகிறது; எழுத்தில் <strong><code>கிறு</code></strong> (அல்லது <code>கின்று, ஆநின்று</code>) முழுமையாக எழுதப்படுகிறது.</li></ul>
-</section>
-<section class="v2-card" id="step-4">
-<h2>படி 4: வழிகாட்டும் வினாக்கள்</h2>
-<ol><li><em>&quot;போறான்&quot;</em> vs <em>&quot;போகிறான்&quot;</em> — விடுபட்ட எழுத்து எது?</li><li><em>&quot;படிக்கிறாங்க&quot;</em> என்பதன் எழுத்து வடிவப் பன்மை விகுதி எது?</li><li><em>&quot;செய்யறேன்&quot;</em> என்பதன் எழுத்து வடிவம் என்ன?</li></ol>
-<details class="v2-details"><summary>சிந்திக்க உதவிக்குறிப்பு</summary><p style="margin:0;">மேலே உள்ள எடுத்துக்காட்டுகளை மீண்டும் ஒப்பிட்டு, உங்கள் சொந்தச் சொற்களில் விதியை அடுத்த படியில் எழுதிச் சரிபார்க்கவும்.</p></details>
-</section>
-<section class="v2-card v2-rule" id="step-5">
-<h2>படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</h2>
-
-          <div style="margin-bottom:0.85rem;">
-            <label for="self-rule-11" style="font-weight:700; font-size:0.93rem;">முதலில் உங்கள் சொந்தச் சொற்களில் விதியை எழுதிப் பாருங்கள்:</label>
-            <textarea id="self-rule-11" class="self-rule-box" rows="2" data-self-rule="11" placeholder="இந்தப் பாடத்தின் முக்கிய விதியை ஒரு வரியில் எழுதுங்கள்…"></textarea>
-            <div style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap; margin-top:0.45rem;">
-              <button type="button" class="btn btn-primary btn-small" data-save-rule="11">என் விதியைச் சேமி</button>
-              <span data-rule-fb="11" style="font-size:0.86rem; font-weight:700;"></span>
-            </div>
-          </div><details class="v2-details" open><summary>மூல விதியைச் சரிபார்க்க</summary><blockquote><strong>கருத்தின் சாரம்:</strong> பேச்சில் சொற்கள் சுருங்கி ஒலிக்கும் (கொடுந்தமிழ்); எழுதும்போது (செந்தமிழ்) நிகழ்காலத்தைக் காட்ட <strong><code>கிறு / கின்று</code></strong> ஆகியவற்றை முழுமையாகப் பயன்படுத்த வேண்டும்.</blockquote></details>
-</section>
-<section class="v2-card" id="step-6">
-<h2>படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல் <em>(கற்பனை)</em></h2>
-<ol><li><em>&quot;அம்மா சமைக்கிறாங்க&quot;</em> → <em>&quot;அம்மா <strong>சமைக்கிறார்கள்</strong>&quot;</em>.</li><li><em>&quot;நாய் ஓடுது&quot;</em> → <em>&quot;நாய் <strong>ஓடுகிறது</strong>&quot;</em>.</li><li><em>&quot;நடக்கின்றான்&quot;</em>, <em>&quot;நடவாநின்றான்&quot;</em> — இலக்கிய எழுத்து வழக்கு.</li></ol>
-</section>
-<section class="v2-card v2-source" id="step-7">
-<h2>படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</h2>
-<details class="v2-details" open><summary>தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம் &amp; சமச்சீர் கல்வி சான்று</summary><ul><li>**நன்னூல் — பதவியல் 143 <em>(ஆறுமுக நாவலர் உரை — <code>tamilvu.org</code>)</em>:**  </li></ul>
-<blockquote><em>&quot;ஆநின்று கின்று கிறுமூ விடத்தின் / ஐம்பால் நிகழ்பொழுது அறைவினை யிடைநிலை&quot;</em></blockquote>
-<p><em>(பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</p>
-<ul><li><strong>வீரமாமுனிவர் — கொடுந்தமிழ் &amp; செந்தமிழ் இலக்கணம்:</strong> இரட்டை வழக்குத் தமிழுக்குப் பேச்சு–எழுத்து என இரு தனி இலக்கணங்கள் <em>(பகுதி &amp; பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</li><li><strong>தொல்காப்பியம் (வினையியல் — சேனாவரையர் உரை) &amp; சமச்சீர் கல்வி:</strong> <strong>சரிபார்க்க வேண்டும்</strong>.</li></ul>
-<h3>சந்தேகத்திற்கு நூல் &amp; உரை ஒப்பீட்டுப் பார்வை</h3>
-<ul><li><strong>வீரமாமுனிவர் (கொடுந்தமிழ் vs செந்தமிழ்):</strong> பேச்சுக்கும் எழுத்துக்கும் தனி இலக்கணம் வகுத்துப் பாலம் அமைத்தார்.</li><li><strong>நன்னூல் (நூற்பா 143):</strong> எழுத்து வழக்கில் <code>ஆநின்று, கின்று, கிறு</code> என்ற நிலையான வரையறை தருகிறது.</li></ul></details>
-</section>
-<section class="v2-card v2-practice" id="step-8">
-<h2>படி 8: பயிற்சி, பயன்பாடு, படைப்பு</h2>
-<ul><li><strong>விளையாட்டுகள் &amp; படைப்பு:</strong> பேச்சு → எழுத்து மாற்றம் + ஒலிப் பதிவு &amp; தட்டச்சு.</li><li><strong>பதக்கம்:</strong> <em>'இருவழக்கு நண்பர்'</em></li><li><strong>அடுத்த பாடப் புதிர்:</strong> <em>&quot;வகுப்பு 3–5 குழந்தைகளுக்கு 'திணை' என்பதைக் கதையாக எப்படிச் சொல்லலாம்?&quot;</em></li></ul>
-</section>
-
-    
-
-    <div class="v2-card only-tnpsc" style="border-left:4px solid var(--accent);">
-      <h2>TNPSC பயிற்சி இணைப்பு</h2>
-      <p style="margin:0;">இந்தப் பாடக் கருத்துகளை <strong>406 ஊடாடும் TNPSC தமிழ் வினாக்கள் (22 தேர்வுத் தொகுப்புகள்)</strong> பகுதியில் நேரடியாகப் பயிற்சி செய்யுங்கள்: <a href="../tnpsc-tamil.html"><strong>TNPSC தேர்வு மையம் →</strong></a></p>
+    <div class="only-tnpsc" style="margin-top:.85rem; font-size:.93rem; color:var(--text-muted);">
+      <strong>TNPSC குறிப்பு:</strong> நிகழ்கால இடைநிலைகள் மூன்று — <strong>கிறு, கின்று, ஆநின்று</strong> (எ.கா: <em>படி<strong>க்கிறா</strong>ன், படி<strong>க்கின்றா</strong>ன், உண்ப<strong>தாநின்றா</strong>ன்</em>). இவை மூவிடத்திலும் ஐம்பாலிலும் வரும்.
     </div>
+  </section>
 
-    <div class="v2-card only-research" style="border-left:4px solid var(--gold);">
-      <h2>ஆய்வு மாணவருக்கான ஒப்பீட்டு வழிகாட்டி</h2>
-      <p style="margin:0;">தொல்காப்பியம், நன்னூல் மற்றும் வீரமாமுனிவரின் தொன்னூல் விளக்கம் நூற்பா வேறுபாடுகளைப் பக்கவாட்டில் காண <a href="../sources.html"><strong>மூல நூல் ஒப்பீட்டுப் பக்கத்தை →</strong></a> பார்க்கவும்.</p>
+  <!-- 2. முழு விரிவான மாற்ற அட்டவணை -->
+  <section class="v2-card">
+    <h2>2. விரிவான பேச்சு → எழுத்து அட்டவணை (8 வினை அமைப்புகள்)</h2>
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th>இடம் / பால்</th><th>பேச்சுத் தமிழ்</th><th>எழுத்துத் தமிழ்</th><th>இடைநிலை + விகுதி</th><th>ஆங்கிலப் பொருள்</th></tr></thead>
+      <tbody>
+        <tr><td>தன்மை ஒருமை</td><td>நான் நடக்கிறே</td><td>நான் <strong>நடக்கிறேன்</strong></td><td>கிறு + ஏன்</td><td>I walk / am walking</td></tr>
+        <tr><td>தன்மை பன்மை</td><td>நாங்க போறோம்</td><td>நாங்கள் <strong>போகிறோம்</strong></td><td>கிறு + ஓம்</td><td>We go / are going</td></tr>
+        <tr><td>முன்னிலை ஒருமை</td><td>நீ வர்ற / வர்றியே</td><td>நீ <strong>வருகிறாய்</strong></td><td>கிறு + ஆய்</td><td>You come / are coming</td></tr>
+        <tr><td>முன்னிலை பன்மை</td><td>நீங்க செய்யறீங்க</td><td>நீங்கள் <strong>செய்கிறீர்கள்</strong></td><td>கிறு + ஈர்கள்</td><td>You (pl.) do / are doing</td></tr>
+        <tr><td>ஆண்பால்</td><td>அவன் போறான்</td><td>அவன் <strong>போகிறான்</strong></td><td>கிறு + ஆன்</td><td>He goes / is going</td></tr>
+        <tr><td>பெண்பால்</td><td>அவள் வர்றாள்</td><td>அவள் <strong>வருகிறாள்</strong></td><td>கிறு + ஆள்</td><td>She comes / is coming</td></tr>
+        <tr><td>பலர்பால்</td><td>அவங்க படிக்கிறாங்க</td><td>அவர்கள் <strong>படிக்கிறார்கள்</strong></td><td>கிறு + ஆர்கள்</td><td>They read / are reading</td></tr>
+        <tr><td>ஒன்றன்பால்</td><td>மழை பெய்யுது / நாய் ஓடுது</td><td>மழை <strong>பெய்கிறது</strong> / நாய் <strong>ஓடுகிறது</strong></td><td>கிறு + அ + து</td><td>It rains / runs</td></tr>
+      </tbody>
+    </table></div>
+    <p style="font-size:.88rem; color:var(--text-muted); margin-top:.55rem;"><strong>விதிவிலக்கு &amp; இலக்கிய வழக்கு:</strong> <em>“நடக்கின்றான்”</em> (கின்று), <em>“நடவாநின்றான்”</em> (ஆநின்று) என்பனவும் சரியான நிகழ்கால எழுத்து வடிவங்களே. மரியாதைப் பன்மையில் <em>“அம்மா சமைக்கிறாங்க” → “அம்மா <strong>சமைக்கிறார்கள்</strong>”</em> என எழுத வேண்டும்.</p>
+  </section>
+
+  <!-- 3. நேரடி விளையாட்டு -->
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">3. சரியான எழுத்து வடிவத்தைத் தேர்ந்தெடுங்கள்</h2>
+      <span class="chip success" id="cls-score">சரி: 0 / 8</span>
     </div>
+    <div id="classifier"></div>
+  </section>
 
-    <nav class="lesson-nav-bar" aria-label="பாட வழிசெலுத்தல்">
-      <a href="10_yappu_asai.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 10: யாப்பிலக்கணம் — அசை (நேர், நிரை; நேர்பு, நிரைபு)</span></a>
-      <a href="12_thinai_uyarthinai_ahrinai.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 12: திணை (உயர்திணையும் அஃறிணையும்)</span></a>
-    </nav>
-  </div>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-bottom" style="margin-top:0; border-top:none; padding-top:0;">
-      <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2 ஊடாடும் பாடப் பதிப்பு).</span>
-      <span><a href="../../lessons/11_spoken_to_written_present.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
+  <!-- 4. நிரப்பும் விதிப் பெட்டிகள் -->
+  <section class="v2-card v2-rule">
+    <h2>4. விதியை நீங்களே நிரப்புங்கள்</h2>
+    <p style="line-height:2.3;">
+      எழுத்துத் தமிழில் நிகழ்காலத்தைக் காட்டும் மூன்று இடைநிலைகள்: <input type="text" class="blank-input" id="b1" placeholder="?">, <input type="text" class="blank-input" id="b2" placeholder="?">, <input type="text" class="blank-input" id="b3" placeholder="?">.
+      <br>“அவர்கள் படிக்கிறாங்க” என்பதன் சரியான எழுத்து வடிவம்: அவர்கள் <input type="text" class="blank-input" id="b4" placeholder="?" style="min-width:155px">.
+      <br>“நாய் ஓடுது” என்பதன் சரியான எழுத்து வடிவம்: நாய் <input type="text" class="blank-input" id="b5" placeholder="?" style="min-width:145px">.
+    </p>
+    <div style="display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.45rem;">
+      <button type="button" class="btn btn-primary btn-small" id="check-blanks">விடையைச் சரிபார்க்க</button>
+      <button type="button" class="btn btn-ghost btn-small" id="reset-blanks">மீண்டும் முயல்க</button>
     </div>
-  </div>
-</footer>
+    <p class="blank-fb" id="blank-fb" aria-live="polite"></p>
+    <script type="application/json" id="v2-blanks-data">[{"id":"b1","ans":["கிறு"]},{"id":"b2","ans":["கின்று"]},{"id":"b3","ans":["ஆநின்று"]},{"id":"b4","ans":["படிக்கிறார்கள்"]},{"id":"b5","ans":["ஓடுகிறது"]}]</script>
 
-<script src="../site-config.js"></script>
-<script src="../app.js"></script>
-<script src="../lesson-v2.js"></script>
-</body>
-</html>
+    <details class="v2-details">
+      <summary>மூல நூற்பாச் சான்றுகள் (நன்னூல் 143 &amp; வீரமாமுனிவர்)</summary>
+      <blockquote>“ஆநின்று கின்று கிறுமூ விடத்தின் / ஐம்பால் நிகழ்பொழுது அறைவினை யிடைநிலை”</blockquote>
+      <p style="margin:.35rem 0 0; font-size:.9rem;">— <strong>நன்னூல்</strong>, பதவியல் 143 (ஆறுமுக நாவலர் உரை — tamilvu.org; பக்கம்: சரிபார்க்க வேண்டும்).</p>
+      <p style="margin:.35rem 0 0; font-size:.9rem;">— <strong>வீரமாமுனிவர் (கொடுந்தமிழ் இலக்கணம் &amp; செந்தமிழ் இலக்கணம்):</strong> இரட்டை வழக்குத் தமிழுக்குப் பேச்சு வழக்கு, இலக்கிய எழுத்து வழக்கு என இரு தனி இலக்கணங்களை வகுத்து மாணவருக்குப் பாலம் அமைத்தார் (பகுதி &amp; பக்கம்: சரிபார்க்க வேண்டும்).</p>
+    </details>
+    <div class="only-research" style="margin-top:.85rem;">
+      <div class="table-wrap"><table class="data-table">
+        <thead><tr><th>மூல நூல்</th><th>நிகழ்காலப் பார்வை</th></tr></thead>
+        <tbody>
+          <tr><td><strong>நன்னூல் (நூற்பா 143)</strong></td><td><code>ஆநின்று, கின்று, கிறு</code> என மூன்று நிகழ்கால இடைநிலைகளையும் தெளிவாக வரையறுக்கிறது.</td></tr>
+          <tr><td><strong>வீரமாமுனிவர் — கொடுந்தமிழ் இலக்கணம் &amp; செந்தமிழ் இலக்கணம்</strong></td><td>பேச்சுத் தமிழ் (கொடுந்தமிழ்) மாற்றங்களைத் தனி நூலாகத் தொகுத்து, எழுத்துத் தமிழுடன் (செந்தமிழ்) ஒப்பிட்டுப் பயிற்றுவித்தார்.</td></tr>
+          <tr><td><strong>தொல்காப்பியம் (வினையியல் — சேனாவரையர் உரை)</strong></td><td>நிகழ்கால இடைநிலை பற்றிய நுட்ப ஆய்வு (நூற்பா எண் &amp; பக்கம்: சரிபார்க்க வேண்டும்).</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <!-- 5. வினாடிவினா -->
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">5. ஊடாடும் பயிற்சி (வினாடிவினா)</h2>
+      <span class="chip success" id="quiz-score">மதிப்பெண்: 0 / 5</span>
+    </div>
+    <div id="quiz"></div>
+    <script type="application/json" id="v2-quiz-data">[
+      {"q":"“அவள் வர்றாள்” என்பதன் சரியான எழுத்து வடிவம் எது?","opts":["அவள் வருகிறாள்","அவள் வராளா","அவள் வருகிறான்"],"ans":0,"why":"பெண்பால் நிகழ்காலத்தில் பகுதி ‘வரு’ + இடைநிலை ‘கிறு’ + விகுதி ‘ஆள்’ = வருகிறாள்."},
+      {"q":"நன்னூல் 143 கூறும் நிகழ்கால இடைநிலைகள் எவை?","opts":["த், ட், ற்","ஆநின்று, கின்று, கிறு","ப், வ், க்"],"ans":1,"why":"“ஆநின்று கின்று கிறுமூ விடத்தின் ஐம்பால் நிகழ்பொழுது அறைவினை யிடைநிலை.”"},
+      {"q":"“அம்மா சமைக்கிறாங்க” என்பதை எழுத்துத் தமிழில் எவ்வாறு எழுதுவோம்?","opts":["அம்மா சமைக்கிறாள்","அம்மா சமைக்கிறார்கள்","அம்மா சமைத்தது"],"ans":1,"why":"மரியாதைப் பன்மையில் ‘ஆர்கள்’ விகுதி சேர்த்து ‘சமைக்கிறார்கள்’ என எழுதுவது மரபு."},
+      {"q":"பேச்சுத் தமிழுக்காக வீரமாமுனிவர் எழுதிய நூலின் பெயர் என்ன?","opts":["கொடுந்தமிழ் இலக்கணம்","தொல்காப்பியம்","யாப்பருங்கலம்"],"ans":0,"why":"பேச்சு வழக்குக்குக் கொடுந்தமிழ் இலக்கணமும், எழுத்து வழக்குக்குச் செந்தமிழ் இலக்கணமும் இயற்றினார்."},
+      {"q":"“மழை பெய்யுது” என்பதன் சரியான எழுத்து வடிவம்:","opts":["மழை பெய்கின்றன","மழை பெய்கிறது","மழை பெய்கிறான்"],"ans":1,"why":"ஒன்றன்பால் (மழை) நிகழ்கால விகுதி ‘து’ → பெய்கிறது."}
+    ]</script>
+  </section>
+
+  <!-- 6. சுய விதிப் பெட்டி -->
+  <section class="v2-card">
+    <h2>6. உங்கள் சொந்தச் சொற்களில் விதியை எழுதுங்கள்</h2>
+    <p style="font-size:.92rem; color:var(--text-muted);">இன்று கற்ற பேச்சு → எழுத்து மாற்ற விதியை ஒரு வரியில் குறிப்பெடுத்து வையுங்கள் (உங்கள் உலாவியிலேயே சேமிக்கப்படும்):</p>
+    <textarea id="self-rule" rows="2" placeholder="எ.கா: பேசும்போது ‘போறேன், ஓடுது’ எனச் சுருக்கினாலும், எழுதும்போது ‘கிறு/கின்று’ சேர்த்து முழுமையாக எழுதுவேன்..."></textarea>
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-top:.45rem; gap:.5rem; flex-wrap:wrap;">
+      <button type="button" class="btn btn-outline btn-small" id="save-rule">சேமி</button>
+      <span id="rule-status" style="font-size:.85rem; color:var(--success);"></span>
+    </div>
+  </section>
+
+  <nav class="lesson-nav-bar">
+    <a href="10_yappu_asai.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 10: யாப்பு — அசை</span></a>
+    <a href="12_thinai_uyarthinai_ahrinai.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 12: திணை</span></a>
+  </nav>
+</div></main>
+
+<footer class="site-footer"><div class="container"><div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+  <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2).</span>
+  <span><a href="../../lessons/11_spoken_to_written_present.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
+</div></div></footer>
+
+<script src="../site-config.js"></script><script src="../app.js"></script><script src="../lesson-v2.js"></script>
+<script>
+(() => {
+  const CARDS = [
+    {spk:'நான் படிக்கிறே', wri:'நான் படிக்கிறேன்', parts:'படி + க் + கிறு + ஏன்', tip:'பேச்சில் இறுதி மெய் ‘ன்’ கைவிடப்பட்டது; எழுத்தில் கட்டாயம் இட வேண்டும்.'},
+    {spk:'அவன் போறான்', wri:'அவன் போகிறான்', parts:'போ + கிறு + ஆன்', tip:'‘போற’ என்ற சுருக்கத்தில் மறைந்த ‘கிறு’ எழுத்தில் முழுமையாக ‘போகிறான்’ ஆகிறது.'},
+    {spk:'அவள் வர்றாள்', wri:'அவள் வருகிறாள்', parts:'வரு + கிறு + ஆள்', tip:'‘வர்ற’ → ‘வருகிற’ எனப் பகுதி விரிவடைகிறது.'},
+    {spk:'அவங்க படிக்கிறாங்க', wri:'அவர்கள் படிக்கிறார்கள்', parts:'படி + க் + கிறு + ஆர்கள்', tip:'பன்மை விகுதி ‘ங்க’ என்பது எழுத்தில் ‘ஆர்கள்’ என மாறுகிறது.'},
+    {spk:'மழை பெய்யுது', wri:'மழை பெய்கிறது', parts:'பெய் + கிறு + அ + து', tip:'அஃறிணை ஒன்றன்பாலில் ‘-து’ சுருக்கம் எழுத்தில் ‘-கிறது’ ஆகிறது.'},
+    {spk:'நான் செய்யறேன்', wri:'நான் செய்கிறேன்', parts:'செய் + கிறு + ஏன்', tip:'‘செய்யற’ என்ற பேச்சு வடிவம் எழுத்தில் ‘செய்கிற’ ஆகும்.'}
+  ];
+  const grid = document.getElementById('bridge-grid'), detail = document.getElementById('bridge-detail');
+  CARDS.forEach((c, i) => {
+    const el = document.createElement('button');
+    el.type = 'button'; el.className = 'bridge-card' + (i===0?' active':'');
+    el.innerHTML = `<div class="spk">🗣️ ${c.spk}</div><div class="wri">✍️ ${c.wri}</div>`;
+    el.onclick = () => {
+      document.querySelectorAll('.bridge-card').forEach(x=>x.classList.remove('active'));
+      el.classList.add('active');
+      detail.innerHTML = `<strong>${c.spk} → ${c.wri}</strong><br><span style="color:var(--wri); font-weight:700;">பகுப்பு:</span> ${c.parts}<br><span style="color:var(--text-muted);">${c.tip}</span>`;
+    };
+    grid.appendChild(el);
+  });
+  detail.innerHTML = `<strong>${CARDS[0].spk} → ${CARDS[0].wri}</strong><br><span style="color:var(--wri); font-weight:700;">பகுப்பு:</span> ${CARDS[0].parts}<br><span style="color:var(--text-muted);">${CARDS[0].tip}</span>`;
+
+  const ITEMS = [
+    ['நான் நடக்கிறே', ['நான் நடக்கிறேன்','நான் நடக்கிறேம்','நான் நடக்கிறது'], 0],
+    ['அவன் சாப்பிடுறான்', ['அவன் சாப்பிடுறார்கள்','அவன் சாப்பிடுகிறான்','அவன் சாப்பிடுகிறாள்'], 1],
+    ['நீங்க எங்க போறீங்க?', ['நீங்கள் எங்கே போகிறீர்கள்?','நீங்கள் எங்கே போறான்?','நீ எங்கே போகிறான்?'], 0],
+    ['நாய் ஓடுது', ['நாய் ஓடுகிறாள்','நாய் ஓடுகின்றன','நாய் ஓடுகிறது'], 2],
+    ['அம்மா சமைக்கிறாங்க', ['அம்மா சமைக்கிறார்கள்','அம்மா சமைத்தது','அம்மா சமைக்கிறது'], 0],
+    ['நாங்க விளையாடுறோம்', ['நாங்கள் விளையாடுகிறார்கள்','நாங்கள் விளையாடுகிறோம்','நான் விளையாடுகிறேன்'], 1],
+    ['குழந்தைகள் பாடுறாங்க', ['குழந்தைகள் பாடுகிறது','குழந்தைகள் பாடுகிறான்','குழந்தைகள் பாடுகிறார்கள்'], 2],
+    ['அவள் எழுதுறாள்', ['அவள் எழுதுகிறாள்','அவள் எழுதுகிறான்','அவள் எழுதுகிறோம்'], 0]
+  ];
+  const done = new Set(), box = document.getElementById('classifier'), sc = document.getElementById('cls-score');
+  ITEMS.forEach(([q, opts, ans], idx) => {
+    const d = document.createElement('div'); d.className = 'cls-item';
+    d.innerHTML = `<strong>${idx+1}. 🗣️ “${q}” → எழுத்தில்:</strong>`;
+    const r = document.createElement('div'); r.className = 'cls-btns';
+    const fb = document.createElement('p'); fb.className = 'cls-fb';
+    opts.forEach((o, oi) => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'cls-btn'; b.textContent = o;
+      b.onclick = () => {
+        [...r.children].forEach(c=>c.classList.remove('ok','bad'));
+        if (oi === ans) { b.classList.add('ok'); d.classList.add('done'); fb.textContent = '✅ அருமை! சரியான செந்தமிழ் வடிவம்.'; fb.style.color = 'var(--success)'; done.add(idx); sc.textContent = `சரி: ${done.size} / ${ITEMS.length}`; }
+        else { b.classList.add('bad'); fb.textContent = '❌ மீண்டும் முயலுங்கள் — இடைநிலை “கிறு” + சரியான விகுதியைப் பாருங்கள்.'; fb.style.color = 'var(--accent)'; }
+      };
+      r.appendChild(b);
+    });
+    d.append(r, fb); box.appendChild(d);
+  });
+})();
+</script>
+</body></html>
