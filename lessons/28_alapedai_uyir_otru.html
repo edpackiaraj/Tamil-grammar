@@ -1,211 +1,160 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ta">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>பாடம் 28: அளபெடை (உயிரளபெடையும் ஒற்றளபெடையும்) | தமிழ் இலக்கணம்</title>
-<meta name="description" content="செய்யுளில் ஓசை குறையும்போது உயிர் நெட்டெழுத்துகள் 7-ம் நீண்டு ஒலித்து இனக்குறில் பெறுவது உயிரளபெடை. மெல்லின–இடையின மெய்களும் ஆய… — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>பாடம் 28: அளபெடை (உயிர் &amp; ஒற்று) (v2) | தமிழ் இலக்கணம்</title>
+<meta name="description" content="உயிரளபெடை (முதல், இடை, கடை — 3 மாத்திரை), ஒற்றளபெடை (11 எழுத்துகள்), தொல்காப்பியம் 5–6 &amp; நன்னூல் 91, 8-சொல் விளையாட்டு &amp; வினாடிவினா.">
+<meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;700&family=Mukta+Malar:wght@400;600;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
-<!-- SEO & Social Meta -->
-<meta name="robots" content="index, follow">
-<meta name="author" content="Edward Packiaraj S">
-<meta name="keywords" content="தமிழ் இலக்கணம், Tamil grammar, தொல்காப்பியம், நன்னூல், TNPSC தமிழ், இலக்கணப் பிழை திருத்தி, யாப்பு, அணி, புணர்ச்சி, முறை">
-<link rel="canonical" href="https://tamililakkanam.netlify.app/lessons/28_alapedai_uyir_otru.html">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="ta_IN">
-<meta property="og:site_name" content="தமிழ் இலக்கணம்">
-<meta property="og:title" content="பாடம் 28: அளபெடை (உயிரளபெடையும் ஒற்றளபெடையும்) | தமிழ் இலக்கணம்">
-<meta property="og:description" content="செய்யுளில் ஓசை குறையும்போது உயிர் நெட்டெழுத்துகள் 7-ம் நீண்டு ஒலித்து இனக்குறில் பெறுவது உயிரளபெடை. மெல்லின–இடையின மெய்களும் ஆய… — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
-<meta property="og:url" content="https://tamililakkanam.netlify.app/lessons/28_alapedai_uyir_otru.html">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="பாடம் 28: அளபெடை (உயிரளபெடையும் ஒற்றளபெடையும்) | தமிழ் இலக்கணம்">
-<meta name="twitter:description" content="செய்யுளில் ஓசை குறையும்போது உயிர் நெட்டெழுத்துகள் 7-ம் நீண்டு ஒலித்து இனக்குறில் பெறுவது உயிரளபெடை. மெல்லின–இடையின மெய்களும் ஆய… — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
+<link rel="stylesheet" href="../lesson-v2.css">
+<style>
+  .al-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.8rem;margin-top:.75rem}
+  .al-card{border:1.5px solid var(--border);border-radius:12px;padding:1rem;background:var(--bg)}
+  .cls-item{border:1px solid var(--border);border-radius:10px;padding:.75rem 1rem;margin-bottom:.55rem;background:var(--bg)}
+  .cls-item.done{border-color:var(--success);background:color-mix(in srgb,var(--success-soft) 40%,var(--bg))}
+  .cls-btns{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
+  .cls-btn{font-family:inherit;font-size:.85rem;font-weight:700;padding:.26rem .85rem;border-radius:999px;border:1.5px solid var(--border-strong);background:var(--surface);color:var(--text);cursor:pointer}
+  .cls-btn.ok{background:var(--success-soft);border-color:var(--success);color:var(--success)}
+  .cls-btn.bad{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .cls-fb{font-size:.85rem;font-weight:600;margin:.3rem 0 0;min-height:1.1em}
+  .story-box{background:var(--primary-soft,var(--bg));border-left:4px solid var(--primary);border-radius:10px;padding:.9rem 1.05rem;margin:.75rem 0;line-height:1.75}
+</style>
 </head>
-<body>
+<body data-learner-level="school">
 <a href="#main-content" class="skip-link">முக்கிய உள்ளடக்கத்திற்குச் செல்</a>
+<header class="site-header"><div class="header-inner">
+  <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
+  <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
+  <nav class="main-nav" id="main-nav"><ul>
+    <li><a href="../index.html">முகப்பு</a></li><li><a href="../learn.html" class="active">பாடங்கள்</a></li>
+    <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li><li><a href="../ask-doubt.html">சந்தேகம்</a></li>
+    <li><a href="../tnpsc-tamil.html">TNPSC</a></li><li><a href="../glossary.html">அகராதி</a></li>
+    <li><a href="../sources.html">மூல நூல்கள்</a></li><li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
+  </ul></nav>
+  <div class="header-actions"><button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button></div>
+</div></header>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-    <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
-    <nav class="main-nav" id="main-nav" aria-label="முக்கிய வழிசெலுத்தல்">
-      <ul>
-        <li><a href="../index.html">முகப்பு</a></li>
-        <li><a href="../learn.html" class="active">பாடங்கள்</a></li>
-        <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li>
-        <li><a href="../ask-doubt.html">சந்தேகம்</a></li>
-        <li><a href="../tnpsc-tamil.html">TNPSC</a></li>
-        <li><a href="../glossary.html">அகராதி</a></li>
-        <li><a href="../sources.html">மூல நூல்கள்</a></li>
-        <li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button>
+<main id="main-content" class="container mt-2 mb-2"><div class="v2-wrap">
+  <nav class="breadcrumb"><a href="../index.html">முகப்பு</a> › <a href="../learn.html">பாடங்கள்</a> › <a href="../learn.html?category=school">பள்ளி (வகுப்பு 6–10)</a> › <span>பாடம் 28 (v2)</span></nav>
+
+  <header class="v2-hero">
+    <div class="card-top"><span class="chip num">பாடம் 28 · v2 ஊடாடும் பாடம்</span><span class="chip">வகுப்பு 6–12 &amp; TNPSC</span><span class="chip gold">சுமார் 15 நிமிடம்</span></div>
+    <h1>அளபெடை — உயிரளபெடையும் ஒற்றளபெடையும்!</h1>
+    <p><strong>இன்று நீங்கள் கற்பவை:</strong> செய்யுளில் ஓசை குறையும்போது நெடிலும் மெய்யும் நீண்டு ஒலிக்கும் <strong>உயிரளபெடை (3 மாத்திரை)</strong> மற்றும் <strong>ஒற்றளபெடை</strong>.</p>
+    <div class="story-box">
+      <strong>ஓசைப் புதிர்:</strong> <em>ஓஒதல், தொழாஅர், மரூஉ, எங்ங்ணம்</em> — நெடிலுக்குப் பக்கத்தில் குறில் எழுத்தும், மெய்யுக்குப் பக்கத்தில் அதே மெய்யும் ஏன் சேர்த்து எழுதப்பட்டுள்ளன? <strong>3 மாத்திரை</strong> நீட்டி ஒலிக்கவே!
     </div>
-  </div>
-</header>
+    <div style="display:flex; gap:.6rem; flex-wrap:wrap;">
+      <button type="button" class="btn btn-outline btn-small" data-complete-lesson="28">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
+      <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
+    </div>
+  </header>
 
-<main id="main-content" class="container mt-2 mb-2">
-  <nav class="breadcrumb" aria-label="வழித்தடம்">
-    <a href="../index.html">முகப்பு</a> ›
-    <a href="../learn.html">பாடங்கள்</a> ›
-    <a href="../learn.html?category=ezhuthu">எழுத்திலக்கணம்</a> ›
-    <span>பாடம் 28</span>
+  <div class="level-tabs" role="tablist">
+    <span class="lbl">உங்கள் நிலை:</span>
+    <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
+    <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; மேல்நிலை</button>
+    <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; உரை ஒப்பீடு</button>
+  </div>
+
+  <section class="v2-card">
+    <h2>1. இரு வகை அளபெடைகள்</h2>
+    <div class="al-grid">
+      <div class="al-card" style="border-top:4px solid var(--primary);">
+        <h3 style="margin:0 0 .35rem;">🎵 உயிரளபெடை (3 மாத்திரை)</h3>
+        <p style="margin:0;">உயிர் நெடில் 7-ம் நீண்டு இனக்குறில் பெறும்.<br>• முதல்: <strong>ஓஒதல்</strong><br>• இடை: <strong>உராஅல், நல்லாஅர்</strong><br>• கடை: <strong>மரூஉ</strong><br><em>வகைகள்:</em> செய்யுளிசை, இன்னிசை, சொல்லிசை.</p>
+      </div>
+      <div class="al-card" style="border-top:4px solid var(--success);">
+        <h3 style="margin:0 0 .35rem;">🔔 ஒற்றளபெடை (11 எழுத்துகள்)</h3>
+        <p style="margin:0;">மெல்லினம் (6) + இடையினம் (4 — ய், ர், ல், வ், ள், ழ்) + ஆய்தம் (ஃ) = <strong>11</strong>.<br>• <strong>எங்ங்ணம், இலங்ங்கு</strong><br><em>கவனம்:</em> “அம்மா” ஒற்றளபெடை அன்று (<code>மா</code> உயிர்மெய்).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">2. உயிரளபெடையா? ஒற்றளபெடையா?</h2>
+      <span class="chip success" id="cls-score">சரி: 0 / 6</span>
+    </div>
+    <div id="classifier"></div>
+  </section>
+
+  <section class="v2-card v2-rule">
+    <h2>3. விதியை நீங்களே நிரப்புங்கள்</h2>
+    <p style="line-height:2.3;">
+      “தொழாஅர்” என்பதில் <code>ழா + அ</code> சேர்ந்து <input type="text" class="blank-input" id="b1" placeholder="?" style="min-width:65px"> மாத்திரை ஒலிக்கிறது.
+      உயிரளபெடை <input type="text" class="blank-input" id="b2" placeholder="?" style="min-width:65px"> வகைப்படும் (செய்யுளிசை, இன்னிசை, சொல்லிசை).
+      ‘ஐ’ அளபெடுத்தால் அருகில் வரும் இனக்குறில்: <input type="text" class="blank-input" id="b3" placeholder="?" style="min-width:60px">.
+      ‘ஔ’ அளபெடுத்தால் அருகில் வரும் இனக்குறில்: <input type="text" class="blank-input" id="b4" placeholder="?" style="min-width:60px">.
+    </p>
+    <div style="display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.45rem;">
+      <button type="button" class="btn btn-primary btn-small" id="check-blanks">விடையைச் சரிபார்க்க</button>
+      <button type="button" class="btn btn-ghost btn-small" id="reset-blanks">மீண்டும் முயல்க</button>
+    </div>
+    <p class="blank-fb" id="blank-fb" aria-live="polite"></p>
+    <script type="application/json" id="v2-blanks-data">[{"id":"b1","ans":["3","மூன்று"]},{"id":"b2","ans":["3","மூன்று"]},{"id":"b3","ans":["இ"]},{"id":"b4","ans":["உ"]}]</script>
+
+    <details class="v2-details">
+      <summary>மூல நூற்பாச் சான்றுகள் (தொல்காப்பியம் 5–6 &amp; நன்னூல் 91)</summary>
+      <blockquote>“மூ அளபு இசைத்தல் ஓர் எழுத்து இன்றே” (5)<br>“நீட்டம் வேண்டின் அவ்வளபு உடைய / கூட்டி எழூஉதல் என்மனார் புலவர்” (6)</blockquote>
+      <p style="margin:.35rem 0 .6rem; font-size:.9rem;">— <strong>தொல்காப்பியம்</strong>, எழுத்ததிகாரம், நூன்மரபு 5 &amp; 6 (இளம்பூரணர் உரை — tamilvu.org; பக்கம்: சரிபார்க்க வேண்டும்).</p>
+      <blockquote>“இசைகெடின் மொழிமுதல் இடைகடை நிலைநெடில் / அளபெழும் அவற்றவற் றினக்குறில் குறியே”</blockquote>
+      <p style="margin:.35rem 0 0; font-size:.9rem;">— <strong>நன்னூல்</strong>, எழுத்ததிகாரம், எழுத்தியல் 91 (ஆறுமுக நாவலர் உரை — tamilvu.org; பக்கம்: சரிபார்க்க வேண்டும்).</p>
+    </details>
+  </section>
+
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">4. ஊடாடும் பயிற்சி (வினாடிவினா)</h2>
+      <span class="chip success" id="quiz-score">மதிப்பெண்: 0 / 5</span>
+    </div>
+    <div id="quiz"></div>
+    <script type="application/json" id="v2-quiz-data">[
+      {"q":"“தொழாஅர்” என்பதில் ‘ழாஅ’ பெறும் மாத்திரை அளவு:","opts":["2","3","4"],"ans":1,"why":"நெடில் (2) + இனக்குறில் (1) = 3 மாத்திரை."},
+      {"q":"ஒற்றளபெடையில் அளபெடுக்கும் மொத்த எழுத்துகள் எத்தனை?","opts":["7","10","11"],"ans":2,"why":"10 மெய்களும் 1 ஆய்தமும் சேர்ந்து 11."},
+      {"q":"“அம்மா” என்பது ஒற்றளபெடையா?","opts":["ஆம்","இல்லை — ‘மா’ உயிர்மெய்"],"ans":1,"why":"அதே மெய் இரட்டித்தால் மட்டுமே ஒற்றளபெடை (எ.கா: எங்ங்ணம்)."},
+      {"q":"“மரூஉ” என்பது எவ்விடத்து உயிரளபெடை?","opts":["முதல்","இடை","கடை (இறுதி)"],"ans":2,"why":"சொல்லின் இறுதியில் (ரூ + உ) அளபெடுத்துள்ளது."},
+      {"q":"‘ஐ’ நெடில் அளபெடுத்தால் அருகில் வரும் இனக்குறில் எது?","opts":["அ","இ","உ"],"ans":1,"why":"ஐ → இ; ஔ → உ."}
+    ]</script>
+  </section>
+
+  <nav class="lesson-nav-bar">
+    <a href="27_ezhuthugalin_pirappu.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 27: எழுத்துகளின் பிறப்பு</span></a>
+    <a href="29_vallinam_migum_miga_idangal.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 29: வல்லினம் மிகும்/மிகா</span></a>
   </nav>
+</div></main>
 
-  <div class="lesson-layout">
-    <article>
-      <header class="lesson-header">
-        <div class="card-top" style="margin-bottom:0.65rem;">
-          <span class="chip num">பாடம் 28</span>
-          <span class="chip">எழுத்திலக்கணம்</span>
-          <span class="chip gold">வகுப்பு 6–10</span>
-        </div>
-        <h1>அளபெடை (உயிரளபெடையும் ஒற்றளபெடையும்)</h1>
-        <div class="lesson-meta">
-          <span><strong>கற்றல் நிலை:</strong> நிலை 2 (வகுப்பு 6–10) &amp; நிலை 3 (வகுப்பு 11–12 &amp; போட்டித் தேர்வர்)</span>
-        </div>
-        <div style="margin-top:1rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-          <button type="button" class="btn btn-outline btn-small" data-complete-lesson="28">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
-          <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
-        </div>
-      </header>
+<footer class="site-footer"><div class="container"><div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+  <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2).</span>
+  <span><a href="../v1-backup/lessons/28_alapedai_uyir_otru.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
+</div></div></footer>
 
-      <p class="lesson-note">குறிப்பு: கீழே உள்ள கதை மற்றும் எடுத்துக்காட்டுகள் கற்பித்தல் நோக்கத்திற்கான கற்பனை / இலக்கண மரபு எடுத்துக்காட்டுகள்; இவை இலக்கிய மேற்கோள்கள் அல்ல. விதிகள் மட்டுமே மூல நூல்களின் அடிப்படையில் அமைந்துள்ளன.</p>
-
-      <div class="lesson-content">
-        <section class="step" id="step-1">
-<h2>படி 1: ஆர்வமூட்டும் சூழல் (ஓசைப் புதிர்)</h2>
-<blockquote><em>ஓஒதல், தொழாஅர், மரூஉ, எங்ங்ணம்</em> — நெடிலுக்குப் பக்கத்தில் குறில் எழுத்தும், மெய்யுக்குப் பக்கத்தில் அதே மெய்யும் ஏன் சேர்த்து எழுதப்பட்டுள்ளன?</blockquote>
-</section>
-<section class="step" id="step-2">
-<h2>படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல்</h2>
-<ul><li><strong>உயிரளபெடை:</strong> ஓஒதல் (முதல்), உராஅல் (இடை), மரூஉ (கடை)</li><li><strong>ஒற்றளபெடை:</strong> எங்ங்ணம், இலங்ங்கு</li></ul>
-</section>
-<section class="step" id="step-3">
-<h2>படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</h2>
-<ul><li>செய்யுளில் ஓசை குறையும்போது எழுத்துகள் நீண்டு ஒலிக்கின்றன; உயிர் நெடில் நீளும்போது இனக்குறிலும், மெய் நீளும்போது அதே மெய்யும் குறியீடாக வருகின்றன.</li></ul>
-</section>
-<section class="step" id="step-4">
-<h2>படி 4: வழிகாட்டும் வினாக்கள்</h2>
-<ol><li><em>&quot;தொழாஅர்&quot;</em> என்பதில் <code>ழா + அ</code> சேர்ந்து எத்தனை மாத்திரை ஒலிக்கிறது? (<code>3</code> மாத்திரை).</li><li>தனித்த ஓர் எழுத்துக்கு இயல்பாக 3 மாத்திரை உண்டா? (இல்லை).</li><li><code>ஐ, ஔ</code> அளபெடுத்தால் அருகில் வரும் இனக்குறில் எவை? (<code>இ</code>, <code>உ</code>).</li></ol>
-</section>
-<section class="step step-rule" id="step-5">
-<h2>படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</h2>
-<blockquote><strong>கருத்தின் சாரம்:</strong> செய்யுளில் ஓசை குறையும்போது உயிர் நெட்டெழுத்துகள் 7-ம் நீண்டு ஒலித்து இனக்குறில் பெறுவது <strong>உயிரளபெடை</strong>. மெல்லின–இடையின மெய்களும் ஆய்தமும் (11) நீண்டு ஒலிப்பது <strong>ஒற்றளபெடை</strong>.</blockquote>
-</section>
-<section class="step" id="step-6">
-<h2>படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல் <em>(கற்பனை &amp; இலக்கண மரபு)</em></h2>
-<ol><li><em>&quot;நல்லாஅர்&quot;</em> (சொல்லிடை உயிரளபெடை).</li><li>செய்யுளிசை, இன்னிசை, சொல்லிசை என உயிரளபெடை 3 வகைப்படும்.</li><li><em>&quot;அம்மா&quot;</em> ஒற்றளபெடை அன்று (<code>மா</code> உயிர்மெய்).</li></ol>
-</section>
-<section class="step step-source" id="step-7">
-<h2>படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</h2>
-<ul><li>**தொல்காப்பியம் — எழுத்ததிகாரம், நூன்மரபு 5 &amp; 6 <em>(இளம்பூரணர் உரை — <code>tamilvu.org</code>)</em>:**  </li></ul>
-<blockquote><em>&quot;மூ அளபு இசைத்தல் ஓர் எழுத்து இன்றே&quot;</em> (5)<br><em>&quot;நீட்டம் வேண்டின் அவ்வளபு உடைய / கூட்டி எழூஉதல் என்மனார் புலவர்&quot;</em> (6)</blockquote>
-<p><em>(பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</p>
-<ul><li>**நன்னூல் — எழுத்ததிகாரம், எழுத்தியல் 91 <em>(ஆறுமுக நாவலர் உரை — <code>tamilvu.org</code>)</em>:**  </li></ul>
-<blockquote><em>&quot;இசைகெடின் மொழிமுதல் இடைகடை நிலைநெடில் / அளபெழும் அவற்றவற் றினக்குறில் குறியே&quot;</em></blockquote>
-<p><em>(ஒற்றளபெடை நூற்பா எண் &amp; பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</p>
-<ul><li><strong>வீரமாமுனிவர் நூல்கள் &amp; சமச்சீர் கல்வி:</strong> <strong>சரிபார்க்க வேண்டும்</strong>.</li></ul>
-<h3>சந்தேகத்திற்கு நூல் &amp; உரை ஒப்பீட்டுப் பார்வை</h3>
-<ul><li><strong>தொல்காப்பியம் (5–6):</strong> நீட்டம் வேண்டின் கூட்டி எழுத வேண்டும் என்ற பொது விதி மட்டுமே.</li><li><strong>பிற்கால இலக்கணம் &amp; சமச்சீர் கல்வி:</strong> சார்பெழுத்து 10-க்குள் சேர்த்துச் <em>செய்யுளிசை, இன்னிசை, சொல்லிசை</em> எனப் பகுக்கிறது.</li></ul>
-</section>
-<section class="step step-practice" id="step-8">
-<h2>படி 8: பயிற்சி, பயன்பாடு, படைப்பு</h2>
-<ul><li><strong>விளையாட்டுகள் &amp; படைப்பு:</strong> அளபெடை வகை பிரிப்பு + <code>ஓஒதல், தொழாஅர்</code> ஒலிப் பதிவு + 2 அழைப்பு நீட்டத் தொடர்கள் எழுதுதல்.</li><li><strong>பதக்கம்:</strong> <em>'இசைக் காவலர்'</em></li></ul>
-</section>
-      </div>
-
-      <nav class="lesson-nav-bar" aria-label="பாட வழிசெலுத்தல்">
-        <a href="27_ezhuthugalin_pirappu.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 27: எழுத்துகளின் பிறப்பு (இடப்பிறப்பும் முயற்சிப் பிறப்பும்)</span></a>
-        <a href="29_vallinam_migum_miga_idangal.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 29: வல்லினம் மிகும் இடங்களும் மிகா இடங்களும் (அடிப்படை)</span></a>
-      </nav>
-    </article>
-
-    <aside class="lesson-sidebar" aria-label="பாடத் துணைக் கருவிகள்">
-      <div class="sidebar-card">
-        <h4>இந்தப் பாடத்தின் படிகள்</h4>
-        <ul>
-          <li><a href="#step-1">படி 1: ஆர்வமூட்டும் சூழல்</a></li>
-<li><a href="#step-2">படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல்</a></li>
-<li><a href="#step-3">படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</a></li>
-<li><a href="#step-4">படி 4: வழிகாட்டும் வினாக்கள்</a></li>
-<li><a href="#step-5">படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</a></li>
-<li><a href="#step-6">படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல்</a></li>
-<li><a href="#step-7">படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</a></li>
-<li><a href="#step-8">படி 8: பயிற்சி, பயன்பாடு, படைப்பு</a></li>
-        </ul>
-      </div>
-      <div class="sidebar-card">
-        <h4>விரைவுக் கருவிகள்</h4>
-        <ul>
-          <li><a href="../grammar-checker.html">✍️ இலக்கணப் பிழை திருத்தி</a></li>
-          <li><a href="../ask-doubt.html">❓ சந்தேகத் தீர்ப்பகம்</a></li>
-          <li><a href="../glossary.html">📖 கலைச்சொல் அகராதி</a></li>
-          <li><a href="../sources.html">📚 மூல நூல் ஒப்பீடு</a></li>
-          <li><a href="../tnpsc-tamil.html">📝 TNPSC தேர்வுப் பயிற்சி</a></li>
-        </ul>
-      </div>
-      <div class="sidebar-card">
-        <h4>மூல நூல் ஆதாரங்கள்</h4>
-        <ul style="color:var(--text-muted); font-size:0.86rem;">
-          <li>தொல்காப்பியம் (இளம்பூரணர் / சேனாவரையர் / நச்சினார்க்கினியர் / பேராசிரியர் உரை)</li>
-          <li>நன்னூல் (ஆறுமுக நாவலர் உரை)</li>
-          <li>வீரமாமுனிவர் — தொன்னூல் விளக்கம்</li>
-          <li>தமிழ்நாடு அரசுப் பாடநூல் (சமச்சீர் கல்வி)</li>
-        </ul>
-      </div>
-    </aside>
-  </div>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-        <p>தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல்களின் அடிப்படையில் 80 தமிழ் இலக்கணப் பாடங்கள், பிழை திருத்தி மற்றும் TNPSC பயிற்சித் தளம்.</p>
-      </div>
-      <div class="footer-col">
-        <h4>கற்றல்</h4>
-        <ul>
-          <li><a href="../learn.html">அனைத்துப் பாடங்கள் (80)</a></li>
-          <li><a href="../learn.html?category=ezhuthu">எழுத்திலக்கணம்</a></li>
-          <li><a href="../learn.html?category=sol">சொல்லிலக்கணம்</a></li>
-          <li><a href="../learn.html?category=porul">பொருளிலக்கணம்</a></li>
-          <li><a href="../learn.html?category=yappu-ani">யாப்பும் அணியும்</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>கருவிகள்</h4>
-        <ul>
-          <li><a href="../grammar-checker.html">இலக்கணப் பிழை திருத்தி</a></li>
-          <li><a href="../ask-doubt.html">சந்தேகத் தீர்ப்பகம்</a></li>
-          <li><a href="../glossary.html">கலைச்சொல் அகராதி</a></li>
-          <li><a href="../tnpsc-tamil.html">TNPSC தமிழ் தேர்வுகள்</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>வளங்கள்</h4>
-        <ul>
-          <li><a href="../sources.html">மூல நூல் ஒப்பீடு</a></li>
-          <li><a href="../for-teachers.html">ஆசிரியர்கள் வழிகாட்டி</a></li>
-          <li><a href="../tnpsc/00_tnpsc_years_archive_index.html">TNPSC ஆண்டுத் தொகுப்பு</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம்.</span>
-      <span>கற்றல் தரவுகள் உங்கள் உலாவியில் மட்டுமே சேமிக்கப்படுகின்றன.</span>
-    </div>
-  </div>
-</footer>
-
-<script src="../site-config.js"></script>
-<script src="../app.js"></script>
-</body>
-</html>
+<script src="../site-config.js"></script><script src="../app.js"></script><script src="../lesson-v2.js"></script>
+<script>
+(() => {
+  const ITEMS = [
+    ['ஓஒதல்','உயிரளபெடை'],['எங்ங்ணம்','ஒற்றளபெடை'],['மரூஉ','உயிரளபெடை'],
+    ['இலங்ங்கு','ஒற்றளபெடை'],['நல்லாஅர்','உயிரளபெடை'],['தொழாஅர்','உயிரளபெடை']
+  ];
+  const done=new Set(), box=document.getElementById('classifier'), sc=document.getElementById('cls-score');
+  ITEMS.forEach(([w,ans],idx)=>{
+    const d=document.createElement('div'); d.className='cls-item'; d.innerHTML=`<strong>${idx+1}. “${w}”</strong>`;
+    const r=document.createElement('div'); r.className='cls-btns'; const fb=document.createElement('p'); fb.className='cls-fb';
+    ['உயிரளபெடை','ஒற்றளபெடை'].forEach(o=>{
+      const b=document.createElement('button'); b.type='button'; b.className='cls-btn'; b.textContent=o;
+      b.onclick=()=>{
+        [...r.children].forEach(c=>c.classList.remove('ok','bad'));
+        if(o===ans){b.classList.add('ok');d.classList.add('done');fb.textContent=`✅ சரி! ${ans}.`;fb.style.color='var(--success)';done.add(idx);sc.textContent=`சரி: ${done.size} / ${ITEMS.length}`;}
+        else{b.classList.add('bad');fb.textContent='❌ மீண்டும் முயலுங்கள்.';fb.style.color='var(--accent)';}
+      };
+      r.appendChild(b);
+    });
+    d.append(r,fb); box.appendChild(d);
+  });
+})();
+</script>
+</body></html>

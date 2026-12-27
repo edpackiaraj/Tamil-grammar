@@ -1,208 +1,152 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ta">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>பாடம் 55: குற்றியலிகரமும் முற்றியலுகரமும் | தமிழ் இலக்கணம்</title>
-<meta name="description" content="குற்றியலுகரத்தின் முன் யகரம் வர உகரம் இகரமாகி ½ மாத்திரை ஒலிப்பதும், மியா என்பதன் மி ½ மாத்திரை ஒலிப்பதும் குற்றியலிகரம். தனிக்… — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>பாடம் 55: குற்றியலிகரமும் முற்றியலுகரமும் (v2) | தமிழ் இலக்கணம்</title>
+<meta name="description" content="குற்றியலிகரம் (37 — ½ மாத்திரை, நன்னூல் 93) vs முற்றியலுகரம் (1 மாத்திரை) — 8-சொல் விளையாட்டு, நிரப்பும் பயிற்சி &amp; வினாடிவினா.">
+<meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;700&family=Mukta+Malar:wght@400;600;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
-<!-- SEO & Social Meta -->
-<meta name="robots" content="index, follow">
-<meta name="author" content="Edward Packiaraj S">
-<meta name="keywords" content="தமிழ் இலக்கணம், Tamil grammar, தொல்காப்பியம், நன்னூல், TNPSC தமிழ், இலக்கணப் பிழை திருத்தி, யாப்பு, அணி, புணர்ச்சி, முறை">
-<link rel="canonical" href="https://tamililakkanam.netlify.app/lessons/55_kutriyaligaram_mutriyalugaram.html">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="ta_IN">
-<meta property="og:site_name" content="தமிழ் இலக்கணம்">
-<meta property="og:title" content="பாடம் 55: குற்றியலிகரமும் முற்றியலுகரமும் | தமிழ் இலக்கணம்">
-<meta property="og:description" content="குற்றியலுகரத்தின் முன் யகரம் வர உகரம் இகரமாகி ½ மாத்திரை ஒலிப்பதும், மியா என்பதன் மி ½ மாத்திரை ஒலிப்பதும் குற்றியலிகரம். தனிக்… — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
-<meta property="og:url" content="https://tamililakkanam.netlify.app/lessons/55_kutriyaligaram_mutriyalugaram.html">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="பாடம் 55: குற்றியலிகரமும் முற்றியலுகரமும் | தமிழ் இலக்கணம்">
-<meta name="twitter:description" content="குற்றியலுகரத்தின் முன் யகரம் வர உகரம் இகரமாகி ½ மாத்திரை ஒலிப்பதும், மியா என்பதன் மி ½ மாத்திரை ஒலிப்பதும் குற்றியலிகரம். தனிக்… — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
+<link rel="stylesheet" href="../lesson-v2.css">
+<style>
+  .km-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:.8rem;margin-top:.75rem}
+  .km-card{border:1.5px solid var(--border);border-radius:12px;padding:1rem;background:var(--bg)}
+  .cls-item{border:1px solid var(--border);border-radius:10px;padding:.75rem 1rem;margin-bottom:.55rem;background:var(--bg)}
+  .cls-item.done{border-color:var(--success);background:color-mix(in srgb,var(--success-soft) 40%,var(--bg))}
+  .cls-btns{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
+  .cls-btn{font-family:inherit;font-size:.84rem;font-weight:700;padding:.26rem .82rem;border-radius:999px;border:1.5px solid var(--border-strong);background:var(--surface);color:var(--text);cursor:pointer}
+  .cls-btn.ok{background:var(--success-soft);border-color:var(--success);color:var(--success)}
+  .cls-btn.bad{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .cls-fb{font-size:.85rem;font-weight:600;margin:.3rem 0 0;min-height:1.1em}
+  .story-box{background:var(--primary-soft,var(--bg));border-left:4px solid var(--primary);border-radius:10px;padding:.9rem 1.05rem;margin:.75rem 0;line-height:1.75}
+</style>
 </head>
-<body>
+<body data-learner-level="school">
 <a href="#main-content" class="skip-link">முக்கிய உள்ளடக்கத்திற்குச் செல்</a>
+<header class="site-header"><div class="header-inner">
+  <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
+  <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
+  <nav class="main-nav" id="main-nav"><ul>
+    <li><a href="../index.html">முகப்பு</a></li><li><a href="../learn.html" class="active">பாடங்கள்</a></li>
+    <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li><li><a href="../ask-doubt.html">சந்தேகம்</a></li>
+    <li><a href="../tnpsc-tamil.html">TNPSC</a></li><li><a href="../glossary.html">அகராதி</a></li>
+    <li><a href="../sources.html">மூல நூல்கள்</a></li><li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
+  </ul></nav>
+  <div class="header-actions"><button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button></div>
+</div></header>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-    <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
-    <nav class="main-nav" id="main-nav" aria-label="முக்கிய வழிசெலுத்தல்">
-      <ul>
-        <li><a href="../index.html">முகப்பு</a></li>
-        <li><a href="../learn.html" class="active">பாடங்கள்</a></li>
-        <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li>
-        <li><a href="../ask-doubt.html">சந்தேகம்</a></li>
-        <li><a href="../tnpsc-tamil.html">TNPSC</a></li>
-        <li><a href="../glossary.html">அகராதி</a></li>
-        <li><a href="../sources.html">மூல நூல்கள்</a></li>
-        <li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button>
+<main id="main-content" class="container mt-2 mb-2"><div class="v2-wrap">
+  <nav class="breadcrumb"><a href="../index.html">முகப்பு</a> › <a href="../learn.html">பாடங்கள்</a> › <a href="../learn.html?category=school">பள்ளி (வகுப்பு 6–10)</a> › <span>பாடம் 55 (v2)</span></nav>
+
+  <header class="v2-hero">
+    <div class="card-top"><span class="chip num">பாடம் 55 · v2 ஊடாடும் பாடம்</span><span class="chip">வகுப்பு 6–12 &amp; TNPSC</span><span class="chip gold">சுமார் 15 நிமிடம்</span></div>
+    <h1>குற்றியலிகரமும் முற்றியலுகரமும்!</h1>
+    <p><strong>இன்று நீங்கள் கற்பவை:</strong> குற்றியலுகரம் + <code>ய</code>கரம் மற்றும் <code>மியா</code> அசைச்சொல்லில் ½ மாத்திரை ஒலிக்கும் <strong>குற்றியலிகரம் (37)</strong> vs முழு 1 மாத்திரை ஒலிக்கும் <strong>முற்றியலுகரம்</strong>.</p>
+    <div class="story-box">
+      <strong>ஒலி மாற்றப் புதிர்:</strong> <em>“கொக்கு + யாது = <strong>கொக்கியாது</strong>”</em> (<code>கு → கி</code>, ½ மாத்திரை); ஆனால் <em>“பசு, கதவு, ஏழு”</em> ஆகியவற்றின் உகரங்கள் முழு <strong>1 மாத்திரை</strong> ஒலிக்கின்றன!
     </div>
-  </div>
-</header>
+    <div style="display:flex; gap:.6rem; flex-wrap:wrap;">
+      <button type="button" class="btn btn-outline btn-small" data-complete-lesson="55">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
+      <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
+    </div>
+  </header>
 
-<main id="main-content" class="container mt-2 mb-2">
-  <nav class="breadcrumb" aria-label="வழித்தடம்">
-    <a href="../index.html">முகப்பு</a> ›
-    <a href="../learn.html">பாடங்கள்</a> ›
-    <a href="../learn.html?category=ezhuthu">எழுத்திலக்கணம்</a> ›
-    <span>பாடம் 55</span>
+  <div class="level-tabs" role="tablist">
+    <span class="lbl">உங்கள் நிலை:</span>
+    <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
+    <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; மேல்நிலை</button>
+    <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; உரை ஒப்பீடு</button>
+  </div>
+
+  <section class="v2-card">
+    <h2>1. நேரடி ஒப்பீடு</h2>
+    <div class="km-grid">
+      <div class="km-card" style="border-top:4px solid var(--primary);"><h3 style="margin:0 0 .35rem;">🔹 குற்றியலிகரம் (½ மாத்திரை)</h3><p style="margin:0;">1) குற்றியலுகரம் + யகரம் → <strong>கொக்கியாது, நாகியாது, குரங்கியாது, எஃகியாது</strong><br>2) அசைச்சொல் <code>மியா</code> → <strong>கேண்மியா</strong><br>மொத்தம்: 36 + 1 = <strong>37</strong>.</p></div>
+      <div class="km-card" style="border-top:4px solid var(--success);"><h3 style="margin:0 0 .35rem;">🔸 முற்றியலுகரம் (1 மாத்திரை)</h3><p style="margin:0;">தனிக்குறில் அடுத்தும் வல்லினமல்லாத மெய் மேலும் முழு 1 மாத்திரையாக ஒலிக்கும் உகரம்:<br><strong>பசு, அது, நடு, கதவு, நிலவு, உண்ணு, ஏழு, மழு</strong>.</p></div>
+    </div>
+  </section>
+
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">2. குற்றியலிகரமா? முற்றியலுகரமா?</h2>
+      <span class="chip success" id="cls-score">சரி: 0 / 8</span>
+    </div>
+    <div id="classifier"></div>
+  </section>
+
+  <section class="v2-card v2-rule">
+    <h2>3. விதியை நீங்களே நிரப்புங்கள்</h2>
+    <p style="line-height:2.3;">
+      “வண்டு + யாது” = <input type="text" class="blank-input" id="b1" placeholder="?" style="min-width:115px">.
+      குற்றியலிகரம் பெறும் மாத்திரை அளவு: <input type="text" class="blank-input" id="b2" placeholder="?" style="min-width:70px">.
+      முற்றியலுகரம் பெறும் மாத்திரை அளவு: <input type="text" class="blank-input" id="b3" placeholder="?" style="min-width:60px">.
+      நன்னூல் 93-இன்படி குற்றியலிகர எழுத்துகள் மொத்தம்: <input type="text" class="blank-input" id="b4" placeholder="?" style="min-width:65px">.
+    </p>
+    <div style="display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.45rem;">
+      <button type="button" class="btn btn-primary btn-small" id="check-blanks">விடையைச் சரிபார்க்க</button>
+      <button type="button" class="btn btn-ghost btn-small" id="reset-blanks">மீண்டும் முயல்க</button>
+    </div>
+    <p class="blank-fb" id="blank-fb" aria-live="polite"></p>
+    <script type="application/json" id="v2-blanks-data">[{"id":"b1","ans":["வண்டியாது"]},{"id":"b2","ans":["½","0.5","அரை"]},{"id":"b3","ans":["1","ஒன்று"]},{"id":"b4","ans":["37","முப்பத்தேழு"]}]</script>
+
+    <details class="v2-details">
+      <summary>மூல நூற்பாச் சான்று (நன்னூல் 93)</summary>
+      <blockquote>“யகரம் வரக்குற ளுத்திரி யிகரமும் / அசைச்சொன் மியாவி னிகரமுங் குறிய”</blockquote>
+      <p style="margin:.35rem 0 0; font-size:.9rem;">— <strong>நன்னூல்</strong>, எழுத்ததிகாரம், எழுத்தியல் 93 (ஆறுமுக நாவலர் உரை — 36 + 1 = 37 குற்றியலிகரம்).</p>
+    </details>
+  </section>
+
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">4. ஊடாடும் பயிற்சி (வினாடிவினா)</h2>
+      <span class="chip success" id="quiz-score">மதிப்பெண்: 0 / 5</span>
+    </div>
+    <div id="quiz"></div>
+    <script type="application/json" id="v2-quiz-data">[
+      {"q":"“பசு + யாது” என்பதில் ‘சு’ → ‘சி’ ஆகுமா?","opts":["ஆகாது — பசுவாது","ஆம் — பசியாது"],"ans":0,"why":"‘பசு’ முற்றியலுகரம் ஆதலால் குற்றியலிகரமாக மாறாது."},
+      {"q":"“கேண்மியா” என்பதில் குற்றியலிகரமாக ஒலிக்கும் எழுத்து:","opts":["மி (மியா அசைச்சொல்)","கே","ண்"],"ans":0,"why":"‘மியா’ அசைச்சொல்லில் உள்ள ‘மி’ ½ மாத்திரையாகக் குறுகும்."},
+      {"q":"“குருவி” என்பதில் ‘வி’ குற்றியலிகரமா?","opts":["இல்லை — இயல்பான இகரம் (1 மாத்திரை)","ஆம்"],"ans":0,"why":"புணர்ச்சி / மியா அசைச்சொல் அல்ல."},
+      {"q":"“எஃகியாது” என்பது:","opts":["குற்றியலிகரம்","முற்றியலுகரம்"],"ans":0,"why":"ஆய்தத்தொடர் குற்றியலுகரம் (எஃகு) + யாது → எஃகியாது."},
+      {"q":"“மழு” என்பது:","opts":["முற்றியலுகரம் (1 மாத்திரை)","குற்றியலுகரம்"],"ans":0,"why":"தனிக்குறில் அடுத்து வருவதால் முற்றியலுகரம்."}
+    ]</script>
+  </section>
+
+  <nav class="lesson-nav-bar">
+    <a href="54_spoken_to_written_past_future.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 54: பேச்சு → எழுத்து (இறந்த/எதிர்)</span></a>
+    <a href="56_mayangoli_ezhuthugal.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 56: மயங்கொலி எழுத்துகள்</span></a>
   </nav>
+</div></main>
 
-  <div class="lesson-layout">
-    <article>
-      <header class="lesson-header">
-        <div class="card-top" style="margin-bottom:0.65rem;">
-          <span class="chip num">பாடம் 55</span>
-          <span class="chip">எழுத்திலக்கணம்</span>
-          <span class="chip gold">வகுப்பு 6–10</span>
-        </div>
-        <h1>குற்றியலிகரமும் முற்றியலுகரமும்</h1>
-        <div class="lesson-meta">
-          <span><strong>கற்றல் நிலை:</strong> நிலை 2 (வகுப்பு 6–10) &amp; நிலை 3 (போட்டித் தேர்வர்)</span>
-        </div>
-        <div style="margin-top:1rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-          <button type="button" class="btn btn-outline btn-small" data-complete-lesson="55">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
-          <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
-        </div>
-      </header>
+<footer class="site-footer"><div class="container"><div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+  <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2).</span>
+  <span><a href="../v1-backup/lessons/55_kutriyaligaram_mutriyalugaram.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
+</div></div></footer>
 
-      <p class="lesson-note">குறிப்பு: கீழே உள்ள கதை மற்றும் எடுத்துக்காட்டுகள் கற்பித்தல் நோக்கத்திற்கான கற்பனை / இலக்கண மரபு எடுத்துக்காட்டுகள்; இவை இலக்கிய மேற்கோள்கள் அல்ல. விதிகள் மட்டுமே மூல நூல்களின் அடிப்படையில் அமைந்துள்ளன.</p>
-
-      <div class="lesson-content">
-        <section class="step" id="step-1">
-<h2>படி 1: ஆர்வமூட்டும் சூழல் (ஒலி மாற்றப் புதிர்)</h2>
-<blockquote><em>&quot;கொக்கு + யாது = <strong>கொக்கியாது</strong>&quot;</em> (<code>கு</code> → <code>கி</code>, ½ மாத்திரை); ஆனால் <em>&quot;பசு, கதவு, ஏழு&quot;</em> ஆகியவற்றின் உகரங்கள் முழு <strong>1 மாத்திரை</strong> ஒலிக்கின்றன! ஏன்?</blockquote>
-</section>
-<section class="step" id="step-2">
-<h2>படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல் <em>(கற்பனை &amp; இலக்கண மரபு)</em></h2>
-<ul><li><strong>குற்றியலிகரம் (½ மாத்திரை):</strong> நாகியாது, கொக்கியாது, குரங்கியாது, கேண்<strong>மியா</strong> (<code>மியா</code> அசைச்சொல்).</li><li><strong>முற்றியலுகரம் (1 மாத்திரை):</strong> பசு, அது, நடு; கதவு, நிலவு, உண்ணு, ஏழு.</li></ul>
-</section>
-<section class="step" id="step-3">
-<h2>படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</h2>
-<ul><li>குற்றியலுகரம் + <code>ய</code>கரம் வரும்போதும், <code>மியா</code> அசைச்சொல்லிலும் இகரம் ½ மாத்திரையாகும்; தனிக்குறில் அடுத்தும் வல்லினமல்லாத மெய் மேலும் வரும் உகரம் முழு 1 மாத்திரையாகும்.</li></ul>
-</section>
-<section class="step" id="step-4">
-<h2>படி 4: வழிகாட்டும் வினாக்கள்</h2>
-<ol><li><em>&quot;வண்டு + யாது&quot;</em> → என்னவாகும்? (<code>வண்டியாது</code>).</li><li><em>&quot;பசு + யாது&quot;</em> என்பதில் <code>சு</code> → <code>சி</code> ஆகுமா? (ஆகாது — <code>பசுவாது</code>).</li><li><em>&quot;குருவி&quot;</em> என்பதில் <code>வி</code> குற்றியலிகரமா? (இல்லை).</li></ol>
-</section>
-<section class="step step-rule" id="step-5">
-<h2>படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</h2>
-<blockquote><strong>கருத்தின் சாரம்:</strong> குற்றியலுகரத்தின் முன் <code>ய</code>கரம் வர உகரம் இகரமாகி ½ மாத்திரை ஒலிப்பதும், <code>மியா</code> என்பதன் <code>மி</code> ½ மாத்திரை ஒலிப்பதும் <strong>குற்றியலிகரம்</strong>. தனிக்குறில் அடுத்தும் வல்லினம் அல்லாத மெய் மேலும் 1 மாத்திரையாய் ஒலிப்பது <strong>முற்றியலுகரம்</strong>.</blockquote>
-</section>
-<section class="step" id="step-6">
-<h2>படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல் <em>(கற்பனை &amp; இலக்கண மரபு)</em></h2>
-<ol><li><em>&quot;எஃகியாது&quot;</em> (குற்றியலிகரம்).</li><li><em>&quot;மழு&quot;</em> (முற்றியலுகரம் — 1 மாத்திரை).</li></ol>
-</section>
-<section class="step step-source" id="step-7">
-<h2>படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</h2>
-<ul><li>**நன்னூல் — எழுத்ததிகாரம், எழுத்தியல் 93 <em>(ஆறுமுக நாவலர் உரை — <code>tamilvu.org</code>)</em>:**  </li></ul>
-<blockquote><em>&quot;யகரம் வரக்குற ளுத்திரி யிகரமும் / அசைச்சொன் மியாவி னிகரமுங் குறிய&quot;</em></blockquote>
-<p><em>(36 + 1 = 37 குற்றியலிகரம். பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</p>
-<ul><li><strong>தொல்காப்பியம் (நூன்மரபு &amp; குற்றியலுகரப் புணரியல் — இளம்பூரணர் உரை):</strong> <em>(நூற்பா எண் &amp; பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</li><li><strong>வீரமாமுனிவர் நூல்கள் &amp; சமச்சீர் கல்வி:</strong> <strong>சரிபார்க்க வேண்டும்</strong>.</li></ul>
-<h3>சந்தேகத்திற்கு நூல் &amp; உரை ஒப்பீட்டுப் பார்வை</h3>
-<ul><li><strong>நன்னூல் (93) &amp; தொல்காப்பியம்:</strong> பழைய இலக்கியப் பாடல்களையும் புணர்ச்சியையும் பிழையின்றி வாசிக்கக் குற்றியலிகரம் உதவுகிறது.</li></ul>
-</section>
-<section class="step step-practice" id="step-8">
-<h2>படி 8: பயிற்சி, பயன்பாடு, படைப்பு</h2>
-<ul><li><strong>விளையாட்டுகள் &amp; படைப்பு:</strong> குற்றியலிகரம்–முற்றியலுகரம் பிரிப்பு + 5+5 சொற்கள் எழுதுதல்.</li><li><strong>பதக்கம்:</strong> <em>'எழுத்தொலி வல்லுநர்'</em></li></ul>
-</section>
-      </div>
-
-      <nav class="lesson-nav-bar" aria-label="பாட வழிசெலுத்தல்">
-        <a href="54_spoken_to_written_past_future.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 54: பேச்சுத் தமிழும் எழுத்துத் தமிழும் — இறந்த காலமும் எதிர்காலமும்</span></a>
-        <a href="56_mayangoli_ezhuthugal.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 56: மயங்கொலி எழுத்துகள் (ண–ந–ன, ல–ள–ழ, ர–ற)</span></a>
-      </nav>
-    </article>
-
-    <aside class="lesson-sidebar" aria-label="பாடத் துணைக் கருவிகள்">
-      <div class="sidebar-card">
-        <h4>இந்தப் பாடத்தின் படிகள்</h4>
-        <ul>
-          <li><a href="#step-1">படி 1: ஆர்வமூட்டும் சூழல்</a></li>
-<li><a href="#step-2">படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல்</a></li>
-<li><a href="#step-3">படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</a></li>
-<li><a href="#step-4">படி 4: வழிகாட்டும் வினாக்கள்</a></li>
-<li><a href="#step-5">படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</a></li>
-<li><a href="#step-6">படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல்</a></li>
-<li><a href="#step-7">படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</a></li>
-<li><a href="#step-8">படி 8: பயிற்சி, பயன்பாடு, படைப்பு</a></li>
-        </ul>
-      </div>
-      <div class="sidebar-card">
-        <h4>விரைவுக் கருவிகள்</h4>
-        <ul>
-          <li><a href="../grammar-checker.html">✍️ இலக்கணப் பிழை திருத்தி</a></li>
-          <li><a href="../ask-doubt.html">❓ சந்தேகத் தீர்ப்பகம்</a></li>
-          <li><a href="../glossary.html">📖 கலைச்சொல் அகராதி</a></li>
-          <li><a href="../sources.html">📚 மூல நூல் ஒப்பீடு</a></li>
-          <li><a href="../tnpsc-tamil.html">📝 TNPSC தேர்வுப் பயிற்சி</a></li>
-        </ul>
-      </div>
-      <div class="sidebar-card">
-        <h4>மூல நூல் ஆதாரங்கள்</h4>
-        <ul style="color:var(--text-muted); font-size:0.86rem;">
-          <li>தொல்காப்பியம் (இளம்பூரணர் / சேனாவரையர் / நச்சினார்க்கினியர் / பேராசிரியர் உரை)</li>
-          <li>நன்னூல் (ஆறுமுக நாவலர் உரை)</li>
-          <li>வீரமாமுனிவர் — தொன்னூல் விளக்கம்</li>
-          <li>தமிழ்நாடு அரசுப் பாடநூல் (சமச்சீர் கல்வி)</li>
-        </ul>
-      </div>
-    </aside>
-  </div>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-        <p>தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல்களின் அடிப்படையில் 80 தமிழ் இலக்கணப் பாடங்கள், பிழை திருத்தி மற்றும் TNPSC பயிற்சித் தளம்.</p>
-      </div>
-      <div class="footer-col">
-        <h4>கற்றல்</h4>
-        <ul>
-          <li><a href="../learn.html">அனைத்துப் பாடங்கள் (80)</a></li>
-          <li><a href="../learn.html?category=ezhuthu">எழுத்திலக்கணம்</a></li>
-          <li><a href="../learn.html?category=sol">சொல்லிலக்கணம்</a></li>
-          <li><a href="../learn.html?category=porul">பொருளிலக்கணம்</a></li>
-          <li><a href="../learn.html?category=yappu-ani">யாப்பும் அணியும்</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>கருவிகள்</h4>
-        <ul>
-          <li><a href="../grammar-checker.html">இலக்கணப் பிழை திருத்தி</a></li>
-          <li><a href="../ask-doubt.html">சந்தேகத் தீர்ப்பகம்</a></li>
-          <li><a href="../glossary.html">கலைச்சொல் அகராதி</a></li>
-          <li><a href="../tnpsc-tamil.html">TNPSC தமிழ் தேர்வுகள்</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>வளங்கள்</h4>
-        <ul>
-          <li><a href="../sources.html">மூல நூல் ஒப்பீடு</a></li>
-          <li><a href="../for-teachers.html">ஆசிரியர்கள் வழிகாட்டி</a></li>
-          <li><a href="../tnpsc/00_tnpsc_years_archive_index.html">TNPSC ஆண்டுத் தொகுப்பு</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம்.</span>
-      <span>கற்றல் தரவுகள் உங்கள் உலாவியில் மட்டுமே சேமிக்கப்படுகின்றன.</span>
-    </div>
-  </div>
-</footer>
-
-<script src="../site-config.js"></script>
-<script src="../app.js"></script>
-</body>
-</html>
+<script src="../site-config.js"></script><script src="../app.js"></script><script src="../lesson-v2.js"></script>
+<script>
+(() => {
+  const ITEMS = [
+    ['கொக்கியாது','குற்றியலிகரம்'],['பசு','முற்றியலுகரம்'],['கேண்மியா','குற்றியலிகரம்'],['கதவு','முற்றியலுகரம்'],
+    ['நாகியாது','குற்றியலிகரம்'],['ஏழு','முற்றியலுகரம்'],['குரங்கியாது','குற்றியலிகரம்'],['நிலவு','முற்றியலுகரம்']
+  ];
+  const done=new Set(), box=document.getElementById('classifier'), sc=document.getElementById('cls-score');
+  ITEMS.forEach(([w,ans],idx)=>{
+    const d=document.createElement('div'); d.className='cls-item'; d.innerHTML=`<strong>${idx+1}. “${w}”</strong>`;
+    const r=document.createElement('div'); r.className='cls-btns'; const fb=document.createElement('p'); fb.className='cls-fb';
+    ['குற்றியலிகரம்','முற்றியலுகரம்'].forEach(o=>{
+      const b=document.createElement('button'); b.type='button'; b.className='cls-btn'; b.textContent=o;
+      b.onclick=()=>{
+        [...r.children].forEach(c=>c.classList.remove('ok','bad'));
+        if(o===ans){b.classList.add('ok');d.classList.add('done');fb.textContent=`✅ சரி! ${ans}.`;fb.style.color='var(--success)';done.add(idx);sc.textContent=`சரி: ${done.size} / ${ITEMS.length}`;}
+        else{b.classList.add('bad');fb.textContent='❌ மீண்டும் முயலுங்கள்.';fb.style.color='var(--accent)';}
+      };
+      r.appendChild(b);
+    });
+    d.append(r,fb); box.appendChild(d);
+  });
+})();
+</script>
+</body></html>

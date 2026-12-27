@@ -1,211 +1,166 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ta">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>பாடம் 41: செய்யுள் வழக்குச் சொற்கள் (இயற்சொல், திரிசொல், திசைச்சொல், வடசொல்) | தமிழ் இலக்கணம்</title>
-<meta name="description" content="செய்யுளில் வழங்கும் சொற்கள் இயற்சொல், திரிசொல், திசைச்சொல், வடசொல் என நான்கு வகைப்படும். — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>பாடம் 41: இயற்சொல், திரிசொல், திசைச்சொல், வடசொல் (v2) | தமிழ் இலக்கணம்</title>
+<meta name="description" content="செய்யுள் ஈட்டச் சொற்கள் 4 — இயற்சொல், திரிசொல், திசைச்சொல், வடசொல். தொல்காப்பியம் 398 vs நன்னூல் 270, விளையாட்டு, நிரப்பும் பயிற்சி &amp; வினாடிவினா.">
+<meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;700&family=Mukta+Malar:wght@400;600;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
-<!-- SEO & Social Meta -->
-<meta name="robots" content="index, follow">
-<meta name="author" content="Edward Packiaraj S">
-<meta name="keywords" content="தமிழ் இலக்கணம், Tamil grammar, தொல்காப்பியம், நன்னூல், TNPSC தமிழ், இலக்கணப் பிழை திருத்தி, யாப்பு, அணி, புணர்ச்சி, முறை">
-<link rel="canonical" href="https://tamililakkanam.netlify.app/lessons/41_iyarchol_thirichol_thisaichol_vadachol.html">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="ta_IN">
-<meta property="og:site_name" content="தமிழ் இலக்கணம்">
-<meta property="og:title" content="பாடம் 41: செய்யுள் வழக்குச் சொற்கள் (இயற்சொல், திரிசொல், திசைச்சொல், வடசொல்) | தமிழ் இலக்கணம்">
-<meta property="og:description" content="செய்யுளில் வழங்கும் சொற்கள் இயற்சொல், திரிசொல், திசைச்சொல், வடசொல் என நான்கு வகைப்படும். — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
-<meta property="og:url" content="https://tamililakkanam.netlify.app/lessons/41_iyarchol_thirichol_thisaichol_vadachol.html">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="பாடம் 41: செய்யுள் வழக்குச் சொற்கள் (இயற்சொல், திரிசொல், திசைச்சொல், வடசொல்) | தமிழ் இலக்கணம்">
-<meta name="twitter:description" content="செய்யுளில் வழங்கும் சொற்கள் இயற்சொல், திரிசொல், திசைச்சொல், வடசொல் என நான்கு வகைப்படும். — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
+<link rel="stylesheet" href="../lesson-v2.css">
+<style>
+  .ch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem;margin-top:.75rem}
+  .ch-card{border:1.5px solid var(--border);border-radius:12px;padding:.9rem;background:var(--bg);cursor:pointer;transition:.16s;text-align:left}
+  .ch-card:hover,.ch-card.active{border-color:var(--primary);background:var(--primary-soft,var(--surface))}
+  .ch-card strong{display:block;font-size:1rem}
+  .ch-det{margin-top:.8rem;padding:1rem;border-radius:12px;border:1.5px solid var(--primary);background:var(--bg);line-height:1.7}
+  .cls-item{border:1px solid var(--border);border-radius:10px;padding:.75rem 1rem;margin-bottom:.55rem;background:var(--bg)}
+  .cls-item.done{border-color:var(--success);background:color-mix(in srgb,var(--success-soft) 40%,var(--bg))}
+  .cls-btns{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
+  .cls-btn{font-family:inherit;font-size:.84rem;font-weight:700;padding:.26rem .8rem;border-radius:999px;border:1.5px solid var(--border-strong);background:var(--surface);color:var(--text);cursor:pointer}
+  .cls-btn.ok{background:var(--success-soft);border-color:var(--success);color:var(--success)}
+  .cls-btn.bad{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .cls-fb{font-size:.85rem;font-weight:600;margin:.3rem 0 0;min-height:1.1em}
+</style>
 </head>
-<body>
+<body data-learner-level="school">
 <a href="#main-content" class="skip-link">முக்கிய உள்ளடக்கத்திற்குச் செல்</a>
+<header class="site-header"><div class="header-inner">
+  <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
+  <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
+  <nav class="main-nav" id="main-nav"><ul>
+    <li><a href="../index.html">முகப்பு</a></li><li><a href="../learn.html" class="active">பாடங்கள்</a></li>
+    <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li><li><a href="../ask-doubt.html">சந்தேகம்</a></li>
+    <li><a href="../tnpsc-tamil.html">TNPSC</a></li><li><a href="../glossary.html">அகராதி</a></li>
+    <li><a href="../sources.html">மூல நூல்கள்</a></li><li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
+  </ul></nav>
+  <div class="header-actions"><button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button></div>
+</div></header>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-    <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
-    <nav class="main-nav" id="main-nav" aria-label="முக்கிய வழிசெலுத்தல்">
-      <ul>
-        <li><a href="../index.html">முகப்பு</a></li>
-        <li><a href="../learn.html" class="active">பாடங்கள்</a></li>
-        <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li>
-        <li><a href="../ask-doubt.html">சந்தேகம்</a></li>
-        <li><a href="../tnpsc-tamil.html">TNPSC</a></li>
-        <li><a href="../glossary.html">அகராதி</a></li>
-        <li><a href="../sources.html">மூல நூல்கள்</a></li>
-        <li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button>
+<main id="main-content" class="container mt-2 mb-2"><div class="v2-wrap">
+  <nav class="breadcrumb"><a href="../index.html">முகப்பு</a> › <a href="../learn.html">பாடங்கள்</a> › <a href="../learn.html?category=school">பள்ளி (வகுப்பு 6–10)</a> › <span>பாடம் 41 (v2)</span></nav>
+
+  <header class="v2-hero">
+    <div class="card-top"><span class="chip num">பாடம் 41 · v2 ஊடாடும் பாடம்</span><span class="chip">வகுப்பு 6–12 &amp; TNPSC</span><span class="chip gold">சுமார் 15 நிமிடம்</span></div>
+    <h1>செய்யுள் வழக்குச் சொற்கள் — 4 வகைகள்!</h1>
+    <p><strong>இன்று நீங்கள் கற்பவை:</strong> <strong>இயற்சொல், திரிசொல், திசைச்சொல், வடசொல்</strong> ஆகிய நால்வகைச் செய்யுள் ஈட்டச் சொற்கள் (தொல்காப்பியம் 398 &amp; நன்னூல் 270).</p>
+    <div style="display:flex; gap:.6rem; flex-wrap:wrap;">
+      <button type="button" class="btn btn-outline btn-small" data-complete-lesson="41">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
+      <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
     </div>
-  </div>
-</header>
+  </header>
 
-<main id="main-content" class="container mt-2 mb-2">
-  <nav class="breadcrumb" aria-label="வழித்தடம்">
-    <a href="../index.html">முகப்பு</a> ›
-    <a href="../learn.html">பாடங்கள்</a> ›
-    <a href="../learn.html?category=sol">சொல்லிலக்கணம்</a> ›
-    <span>பாடம் 41</span>
+  <div class="level-tabs" role="tablist">
+    <span class="lbl">உங்கள் நிலை:</span>
+    <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
+    <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; மேல்நிலை</button>
+    <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; உரை ஒப்பீடு</button>
+  </div>
+
+  <section class="v2-card">
+    <h2>1. நால்வகைச் சொற்கள் ஆய்வகம்</h2>
+    <div class="ch-grid" id="ch-grid"></div>
+    <div class="ch-det" id="ch-det" aria-live="polite"></div>
+  </section>
+
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">2. சொல் வகைப் பிரிப்பு விளையாட்டு</h2>
+      <span class="chip success" id="cls-score">சரி: 0 / 8</span>
+    </div>
+    <div id="classifier"></div>
+  </section>
+
+  <section class="v2-card v2-rule">
+    <h2>3. விதியை நீங்களே நிரப்புங்கள்</h2>
+    <p style="line-height:2.3;">
+      அனைவருக்கும் எளிதில் விளங்கும் சொல் <input type="text" class="blank-input" id="b1" placeholder="?" style="min-width:110px">.
+      கற்றவர்க்கே விளங்கும் சொல் <input type="text" class="blank-input" id="b2" placeholder="?" style="min-width:110px">.
+      ‘பெற்றம், கேணி’ என்பன <input type="text" class="blank-input" id="b3" placeholder="?" style="min-width:120px">.
+      ‘கமலம், புட்பம்’ என்பன <input type="text" class="blank-input" id="b4" placeholder="?" style="min-width:110px">.
+    </p>
+    <div style="display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.45rem;">
+      <button type="button" class="btn btn-primary btn-small" id="check-blanks">விடையைச் சரிபார்க்க</button>
+      <button type="button" class="btn btn-ghost btn-small" id="reset-blanks">மீண்டும் முயல்க</button>
+    </div>
+    <p class="blank-fb" id="blank-fb" aria-live="polite"></p>
+    <script type="application/json" id="v2-blanks-data">[{"id":"b1","ans":["இயற்சொல்"]},{"id":"b2","ans":["திரிசொல்"]},{"id":"b3","ans":["திசைச்சொல்"]},{"id":"b4","ans":["வடசொல்"]}]</script>
+
+    <details class="v2-details">
+      <summary>மூல நூற்பாச் சான்றுகள் (தொல்காப்பியம் 398 &amp; நன்னூல் 270)</summary>
+      <blockquote>“இயற்சொல் திரிசொல் திசைச்சொல் வடசொல் என்று / அனைத்தே செய்யுள் ஈட்டச் சொல்லே”</blockquote>
+      <p style="margin:.35rem 0 .6rem; font-size:.9rem;">— <strong>தொல்காப்பியம்</strong>, சொல்லதிகாரம், எச்சவியல் 398 (சேனாவரையர் உரை).</p>
+      <blockquote>“இயற்சொல் திரிசொல் இயல்பின் பெயர் வினை / எனஇரண்டு ஆகும் இடைஉரி அடுத்து / நான்கு மாம்திசை வடசொல் அணுகா வழி”</blockquote>
+      <p style="margin:.35rem 0 0; font-size:.9rem;">— <strong>நன்னூல்</strong>, சொல்லதிகாரம், பெயரியல் 270 (ஆறுமுக நாவலர் உரை). மேலும் <strong>வீரமாமுனிவர் — தொன்னூல் விளக்கம்</strong> சொல்லதிகாரத்திலும் இப்பகுப்பு உள்ளது.</p>
+    </details>
+  </section>
+
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">4. ஊடாடும் பயிற்சி (வினாடிவினா)</h2>
+      <span class="chip success" id="quiz-score">மதிப்பெண்: 0 / 5</span>
+    </div>
+    <div id="quiz"></div>
+    <script type="application/json" id="v2-quiz-data">[
+      {"q":"“வங்கம்” (கப்பல்) என்பது எவ்வகைச் சொல்?","opts":["இயற்சொல்","திரிசொல்","வடசொல்"],"ans":1,"why":"கற்றவர்க்கே எளிதில் விளங்கும் செய்யுள் சொல் — திரிசொல்."},
+      {"q":"“கேணி” (கிணறு) என்பது:","opts":["திசைச்சொல்","வடசொல்","இயற்சொல்"],"ans":0,"why":"தமிழ்நாட்டுப் பிற வட்டார/திசை வழியிலிருந்து வந்த திசைச்சொல்."},
+      {"q":"“கமலம், புட்பம்” ஆகியவை:","opts":["இயற்சொல்","திசைச்சொல்","வடசொல்"],"ans":2,"why":"வடமொழியிலிருந்து தமிழில் வந்த சொற்கள்."},
+      {"q":"“மரம், காற்று, நடந்தான்” ஆகியவை:","opts":["இயற்சொல்","திரிசொல்","திசைச்சொல்"],"ans":0,"why":"அனைவருக்கும் எளிதில் விளங்கும் இயற்சொற்கள்."},
+      {"q":"வடசொற்களைத் தமிழில் எழுதும் இரு வகைகள்:","opts":["தற்சமம் & தற்பவம்","அகம் & புறம்","நேர் & நிரை"],"ans":0,"why":"எழுத்து மாறாவிடில் தற்சமம்; தமிழ் ஒலிக்கு ஏற்ப மாறினால் தற்பவம்."}
+    ]</script>
+  </section>
+
+  <nav class="lesson-nav-bar">
+    <a href="40_orezhuthu_orumozhi.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 40: ஓரெழுத்து ஒருமொழி</span></a>
+    <a href="42_seivinai_seyappaattuvinai.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 42: செய்வினை &amp; செயப்பாட்டுவினை</span></a>
   </nav>
+</div></main>
 
-  <div class="lesson-layout">
-    <article>
-      <header class="lesson-header">
-        <div class="card-top" style="margin-bottom:0.65rem;">
-          <span class="chip num">பாடம் 41</span>
-          <span class="chip">சொல்லிலக்கணம்</span>
-          <span class="chip gold">வகுப்பு 6–10</span>
-        </div>
-        <h1>செய்யுள் வழக்குச் சொற்கள் (இயற்சொல், திரிசொல், திசைச்சொல், வடசொல்)</h1>
-        <div class="lesson-meta">
-          <span><strong>கற்றல் நிலை:</strong> நிலை 2 (வகுப்பு 6–10) &amp; நிலை 3 (வகுப்பு 11–12 &amp; போட்டித் தேர்வர்)</span>
-        </div>
-        <div style="margin-top:1rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-          <button type="button" class="btn btn-outline btn-small" data-complete-lesson="41">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
-          <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
-        </div>
-      </header>
+<footer class="site-footer"><div class="container"><div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+  <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2).</span>
+  <span><a href="../v1-backup/lessons/41_iyarchol_thirichol_thisaichol_vadachol.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
+</div></div></footer>
 
-      <p class="lesson-note">குறிப்பு: கீழே உள்ள கதை மற்றும் எடுத்துக்காட்டுகள் கற்பித்தல் நோக்கத்திற்கான கற்பனை எடுத்துக்காட்டுகள்; இவை இலக்கிய மேற்கோள்கள் அல்ல. விதிகள் மட்டுமே மூல நூல்களின் அடிப்படையில் அமைந்துள்ளன.</p>
+<script src="../site-config.js"></script><script src="../app.js"></script><script src="../lesson-v2.js"></script>
+<script>
+(() => {
+  const CH = [
+    ['இயற்சொல்','அனைவருக்கும் எளிதில் விளங்குவது.','மரம், காற்று, நடந்தான், வானம், மண்'],
+    ['திரிசொல்','கற்றவர்க்கே விளங்கும் செய்யுள் சொல்.','வங்கம் (கப்பல்), மஞ்ஞை (மயில்), இதழி (கொன்றை), மாதர்'],
+    ['திசைச்சொல்','பிற வட்டார / திசைகளிலிருந்து வழங்கும் சொல்.','பெற்றம் (பசு), கேணி (கிணறு), தள்ளை (தாய்)'],
+    ['வடசொல்','வடமொழியிலிருந்து தமிழில் வந்தவை (தற்சமம், தற்பவம்).','மாதம், கமலம், பங்கயம், புட்பம்']
+  ];
+  const g=document.getElementById('ch-grid'), det=document.getElementById('ch-det');
+  function show(i){
+    const [n,d,ex]=CH[i];
+    document.querySelectorAll('.ch-card').forEach((c,ci)=>c.classList.toggle('active',ci===i));
+    det.innerHTML=`<strong>${n}</strong><br>${d}<br><strong>எடுத்துக்காட்டுகள்:</strong> ${ex}`;
+  }
+  CH.forEach(([n],i)=>{const b=document.createElement('button');b.type='button';b.className='ch-card';b.innerHTML=`<strong>${i+1}. ${n}</strong>`;b.onclick=()=>show(i);g.appendChild(b);});
+  show(0);
 
-      <div class="lesson-content">
-        <section class="step" id="step-1">
-<h2>படி 1: ஆர்வமூட்டும் சூழல் (புதிர்)</h2>
-<blockquote><em>மண், நிலா, நீர்</em> (எல்லோருக்கும் புரியும்); <em>அழுவம், வங்கம், எகினம்</em> (அகராதி பார்த்த பிறகே புரியும்); <em>பெற்றம், கேணி</em> (பக்கத்து வட்டாரம்); <em>கமலம், புட்பம்</em> (வடமொழி) — செய்யுளில் சொற்கள் எத்தனை வழிகளில் வந்து சேர்கின்றன?</blockquote>
-</section>
-<section class="step" id="step-2">
-<h2>படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல் <em>(கற்பனை &amp; இலக்கண மரபு)</em></h2>
-<ol><li><strong>இயற்சொல்:</strong> மரம், காற்று, நடந்தான் <em>(அனைவருக்கும் எளிதில் விளங்குவது)</em></li><li><strong>திரிசொல்:</strong> வங்கம் (கப்பல்), மஞ்ஞை (மயில்), இதழி (கொன்றை) <em>(கற்றவர்க்கே விளங்குவது)</em></li><li><strong>திசைச்சொல்:</strong> பெற்றம் (பசு), கேணி (கிணறு), தள்ளை (தாய்)</li><li><strong>வடசொல்:</strong> மாதம், கமலம், பங்கயம், புட்பம்</li></ol>
-</section>
-<section class="step" id="step-3">
-<h2>படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</h2>
-<ul><li>செய்யுள் ஈட்டச் சொற்கள் நான்கும் பெயர்–வினை–இடை–உரிக்குள் அடங்குபவையே; தோற்றம் மற்றும் புரிதலின் அடிப்படையில் 4 வகைப்படுகின்றன.</li></ul>
-</section>
-<section class="step" id="step-4">
-<h2>படி 4: வழிகாட்டும் வினாக்கள்</h2>
-<ol><li><em>&quot;சோறு&quot;</em> vs <em>&quot;அடிசில்&quot;</em> வேறுபாடு என்ன?</li><li>வடமொழிச் சொல்லைத் தமிழில் எழுதும்போது எவ்வாறு எழுத வேண்டும்? (தற்சமம், தற்பவம்).</li><li>இவை நால்வகைச் சொற்களுக்குள்ளேயே அடங்குமா?</li></ol>
-</section>
-<section class="step step-rule" id="step-5">
-<h2>படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</h2>
-<blockquote><strong>கருத்தின் சாரம்:</strong> செய்யுளில் வழங்கும் சொற்கள் <strong>இயற்சொல், திரிசொல், திசைச்சொல், வடசொல்</strong> என <strong>நான்கு</strong> வகைப்படும்.</blockquote>
-</section>
-<section class="step" id="step-6">
-<h2>படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல் <em>(கற்பனை)</em></h2>
-<ol><li><em>வானம், மண்</em> (இயற்சொல்).</li><li><em>மாதர்</em> (பல பொருள் குறித்த ஒரு திரிசொல்).</li></ol>
-</section>
-<section class="step step-source" id="step-7">
-<h2>படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</h2>
-<ul><li>**தொல்காப்பியம் — சொல்லதிகாரம், எச்சவியல் 398 <em>(சேனாவரையர் உரை — <code>tamilvu.org</code>)</em>:**  </li></ul>
-<blockquote><em>&quot;இயற்சொல் திரிசொல் திசைச்சொல் வடசொல் என்று / அனைத்தே செய்யுள் ஈட்டச் சொல்லே&quot;</em></blockquote>
-<p><em>(பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</p>
-<ul><li>**நன்னூல் — சொல்லதிகாரம், பெயரியல் 270 <em>(ஆறுமுக நாவலர் உரை — <code>tamilvu.org</code>)</em>:**  </li></ul>
-<blockquote><em>&quot;இயற்சொல் திரிசொல் இயல்பின் பெயர் வினை / எனஇரண்டு ஆகும் இடைஉரி அடுத்து / நான்கு மாம்திசை வடசொல் அணுகா வழி&quot;</em></blockquote>
-<p><em>(பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</p>
-<ul><li><strong>வீரமாமுனிவர் — தொன்னூல் விளக்கம் (சொல்லதிகாரம்) &amp; சமச்சீர் கல்வி:</strong> <strong>சரிபார்க்க வேண்டும்</strong>.</li></ul>
-<h3>சந்தேகத்திற்கு நூல் &amp; உரை ஒப்பீட்டுப் பார்வை</h3>
-<ul><li><strong>தொல்காப்பியம் (398):</strong> நான்கையும் சமமாகப் பட்டியலிடுகிறது.</li><li><strong>நன்னூல் (270):</strong> <em>&quot;திசை வடசொல் அணுகா வழி&quot;</em> எனத் தனித் தமிழ் அடையாளத்தை வேறுபடுத்திக் காட்டுகிறது.</li></ul>
-</section>
-<section class="step step-practice" id="step-8">
-<h2>படி 8: பயிற்சி, பயன்பாடு, படைப்பு</h2>
-<ul><li><strong>விளையாட்டுகள் &amp; படைப்பு:</strong> 4 வகைப் பிரிப்பு + வட்டாரச் சொற்கள் 3 சேகரித்துப் பொதுத் தமிழ் பொருள் எழுதுதல்.</li><li><strong>பதக்கம்:</strong> <em>'சொல் வரலாற்றாளர்'</em></li></ul>
-</section>
-      </div>
-
-      <nav class="lesson-nav-bar" aria-label="பாட வழிசெலுத்தல்">
-        <a href="40_orezhuthu_orumozhi.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 40: ஓரெழுத்து ஒருமொழி</span></a>
-        <a href="42_seivinai_seyappaattuvinai.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 42: செய்வினையும் செயப்பாட்டுவினையும் (மற்றும் தன்வினை–பிறவினை)</span></a>
-      </nav>
-    </article>
-
-    <aside class="lesson-sidebar" aria-label="பாடத் துணைக் கருவிகள்">
-      <div class="sidebar-card">
-        <h4>இந்தப் பாடத்தின் படிகள்</h4>
-        <ul>
-          <li><a href="#step-1">படி 1: ஆர்வமூட்டும் சூழல்</a></li>
-<li><a href="#step-2">படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல்</a></li>
-<li><a href="#step-3">படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</a></li>
-<li><a href="#step-4">படி 4: வழிகாட்டும் வினாக்கள்</a></li>
-<li><a href="#step-5">படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</a></li>
-<li><a href="#step-6">படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல்</a></li>
-<li><a href="#step-7">படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</a></li>
-<li><a href="#step-8">படி 8: பயிற்சி, பயன்பாடு, படைப்பு</a></li>
-        </ul>
-      </div>
-      <div class="sidebar-card">
-        <h4>விரைவுக் கருவிகள்</h4>
-        <ul>
-          <li><a href="../grammar-checker.html">✍️ இலக்கணப் பிழை திருத்தி</a></li>
-          <li><a href="../ask-doubt.html">❓ சந்தேகத் தீர்ப்பகம்</a></li>
-          <li><a href="../glossary.html">📖 கலைச்சொல் அகராதி</a></li>
-          <li><a href="../sources.html">📚 மூல நூல் ஒப்பீடு</a></li>
-          <li><a href="../tnpsc-tamil.html">📝 TNPSC தேர்வுப் பயிற்சி</a></li>
-        </ul>
-      </div>
-      <div class="sidebar-card">
-        <h4>மூல நூல் ஆதாரங்கள்</h4>
-        <ul style="color:var(--text-muted); font-size:0.86rem;">
-          <li>தொல்காப்பியம் (இளம்பூரணர் / சேனாவரையர் / நச்சினார்க்கினியர் / பேராசிரியர் உரை)</li>
-          <li>நன்னூல் (ஆறுமுக நாவலர் உரை)</li>
-          <li>வீரமாமுனிவர் — தொன்னூல் விளக்கம்</li>
-          <li>தமிழ்நாடு அரசுப் பாடநூல் (சமச்சீர் கல்வி)</li>
-        </ul>
-      </div>
-    </aside>
-  </div>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-        <p>தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல்களின் அடிப்படையில் 80 தமிழ் இலக்கணப் பாடங்கள், பிழை திருத்தி மற்றும் TNPSC பயிற்சித் தளம்.</p>
-      </div>
-      <div class="footer-col">
-        <h4>கற்றல்</h4>
-        <ul>
-          <li><a href="../learn.html">அனைத்துப் பாடங்கள் (80)</a></li>
-          <li><a href="../learn.html?category=ezhuthu">எழுத்திலக்கணம்</a></li>
-          <li><a href="../learn.html?category=sol">சொல்லிலக்கணம்</a></li>
-          <li><a href="../learn.html?category=porul">பொருளிலக்கணம்</a></li>
-          <li><a href="../learn.html?category=yappu-ani">யாப்பும் அணியும்</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>கருவிகள்</h4>
-        <ul>
-          <li><a href="../grammar-checker.html">இலக்கணப் பிழை திருத்தி</a></li>
-          <li><a href="../ask-doubt.html">சந்தேகத் தீர்ப்பகம்</a></li>
-          <li><a href="../glossary.html">கலைச்சொல் அகராதி</a></li>
-          <li><a href="../tnpsc-tamil.html">TNPSC தமிழ் தேர்வுகள்</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>வளங்கள்</h4>
-        <ul>
-          <li><a href="../sources.html">மூல நூல் ஒப்பீடு</a></li>
-          <li><a href="../for-teachers.html">ஆசிரியர்கள் வழிகாட்டி</a></li>
-          <li><a href="../tnpsc/00_tnpsc_years_archive_index.html">TNPSC ஆண்டுத் தொகுப்பு</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம்.</span>
-      <span>கற்றல் தரவுகள் உங்கள் உலாவியில் மட்டுமே சேமிக்கப்படுகின்றன.</span>
-    </div>
-  </div>
-</footer>
-
-<script src="../site-config.js"></script>
-<script src="../app.js"></script>
-</body>
-</html>
+  const ITEMS = [
+    ['மரம்','இயற்சொல்'],['வங்கம் (கப்பல்)','திரிசொல்'],['கேணி (கிணறு)','திசைச்சொல்'],['கமலம்','வடசொல்'],
+    ['காற்று','இயற்சொல்'],['மஞ்ஞை (மயில்)','திரிசொல்'],['பெற்றம் (பசு)','திசைச்சொல்'],['புட்பம்','வடசொல்']
+  ];
+  const done=new Set(), box=document.getElementById('classifier'), sc=document.getElementById('cls-score');
+  ITEMS.forEach(([w,ans],idx)=>{
+    const d=document.createElement('div'); d.className='cls-item'; d.innerHTML=`<strong>${idx+1}. “${w}”</strong>`;
+    const r=document.createElement('div'); r.className='cls-btns'; const fb=document.createElement('p'); fb.className='cls-fb';
+    ['இயற்சொல்','திரிசொல்','திசைச்சொல்','வடசொல்'].forEach(o=>{
+      const b=document.createElement('button'); b.type='button'; b.className='cls-btn'; b.textContent=o;
+      b.onclick=()=>{
+        [...r.children].forEach(c=>c.classList.remove('ok','bad'));
+        if(o===ans){b.classList.add('ok');d.classList.add('done');fb.textContent=`✅ சரி! ${ans}.`;fb.style.color='var(--success)';done.add(idx);sc.textContent=`சரி: ${done.size} / ${ITEMS.length}`;}
+        else{b.classList.add('bad');fb.textContent='❌ மீண்டும் முயலுங்கள்.';fb.style.color='var(--accent)';}
+      };
+      r.appendChild(b);
+    });
+    d.append(r,fb); box.appendChild(d);
+  });
+})();
+</script>
+</body></html>

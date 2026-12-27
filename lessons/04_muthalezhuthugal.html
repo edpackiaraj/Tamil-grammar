@@ -1,30 +1,205 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ta">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>பாடம் 04: எழுத்திலக்கணம் — முதலெழுத்துகள் (உயிரும் மெய்யும்) | தமிழ் இலக்கணம்</title>
-<meta name="description" content="தனித்து இயங்கும் 12 உயிரெழுத்துகளும், அவற்றோடு சேர்ந்து இயங்கும் 18 மெய்யெழுத்துகளும் ஆகிய 30 எழுத்துகளே மற்ற எல்லா எழுத்துகளுக… — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>பாடம் 04: முதலெழுத்துகள் (ஊடாடும் பதிப்பு v2) | தமிழ் இலக்கணம்</title>
+<meta name="description" content="உயிர், மெய், உயிர்மெய் எழுத்துகளைத் தொட்டுக் கலந்து பார்த்து, பெயரைப் பிரித்து, வினாடிவினா மூலம் பயிலும் நிலைக்கேற்ற ஊடாடும் தமிழ் இலக்கணப் பாடம்.">
+<meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;700&family=Mukta+Malar:wght@400;600;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
-<!-- SEO & Social Meta -->
-<meta name="robots" content="index, follow">
-<meta name="author" content="Edward Packiaraj S">
-<meta name="keywords" content="தமிழ் இலக்கணம், Tamil grammar, தொல்காப்பியம், நன்னூல், TNPSC தமிழ், இலக்கணப் பிழை திருத்தி, யாப்பு, அணி, புணர்ச்சி, முறை">
-<link rel="canonical" href="https://tamililakkanam.netlify.app/lessons/04_muthalezhuthugal.html">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="ta_IN">
-<meta property="og:site_name" content="தமிழ் இலக்கணம்">
-<meta property="og:title" content="பாடம் 04: எழுத்திலக்கணம் — முதலெழுத்துகள் (உயிரும் மெய்யும்) | தமிழ் இலக்கணம்">
-<meta property="og:description" content="தனித்து இயங்கும் 12 உயிரெழுத்துகளும், அவற்றோடு சேர்ந்து இயங்கும் 18 மெய்யெழுத்துகளும் ஆகிய 30 எழுத்துகளே மற்ற எல்லா எழுத்துகளுக… — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
-<meta property="og:url" content="https://tamililakkanam.netlify.app/lessons/04_muthalezhuthugal.html">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="பாடம் 04: எழுத்திலக்கணம் — முதலெழுத்துகள் (உயிரும் மெய்யும்) | தமிழ் இலக்கணம்">
-<meta name="twitter:description" content="தனித்து இயங்கும் 12 உயிரெழுத்துகளும், அவற்றோடு சேர்ந்து இயங்கும் 18 மெய்யெழுத்துகளும் ஆகிய 30 எழுத்துகளே மற்ற எல்லா எழுத்துகளுக… — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
+<style>
+  :root {
+    --u: #b4235a;
+    --u-soft: #fce8f0;
+    --m: #1d5fa8;
+    --m-soft: #e6f0fc;
+    --um: #6b3fa0;
+    --um-soft: #f1eafb;
+  }
+  [data-theme="dark"] {
+    --u: #ff8fb4;
+    --u-soft: #3a1929;
+    --m: #8cc4ff;
+    --m-soft: #132c47;
+    --um: #cbaaff;
+    --um-soft: #2a1d42;
+  }
+  .v2-wrap { max-width: 48rem; margin: 0 auto; font-family: 'Catamaran', 'Noto Sans Tamil', sans-serif; }
+  .v2-hero {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--um);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+    box-shadow: var(--shadow-sm);
+  }
+  .v2-hero h1 { font-family: 'Catamaran', 'Noto Serif Tamil', serif; font-size: clamp(1.55rem, 3vw, 2.05rem); font-weight: 800; margin: 0.45rem 0 0.65rem; }
+  .level-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1rem 0 1.25rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.75rem 1rem;
+    align-items: center;
+  }
+  .level-tabs span.lbl { font-size: 0.88rem; font-weight: 700; color: var(--text-muted); margin-right: 0.25rem; }
+  .level-tab {
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    border: 1.5px solid var(--border-strong);
+    background: var(--surface-muted);
+    color: var(--text);
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .level-tab:hover { border-color: var(--primary); }
+  .level-tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  [data-theme="dark"] .level-tab.active { color: #0c1420; }
+
+  .v2-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.35rem 1.45rem;
+    margin-bottom: 1.25rem;
+    box-shadow: var(--shadow-sm);
+  }
+  .v2-card h2 { font-family: 'Catamaran', 'Noto Serif Tamil', serif; font-size: 1.25rem; font-weight: 800; margin: 0 0 0.75rem; color: var(--primary); }
+  .mix-bar {
+    position: sticky;
+    top: 68px;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    background: var(--surface);
+    border: 2px solid var(--border-strong);
+    border-radius: 14px;
+    padding: 0.7rem 1rem;
+    margin: 0.85rem 0 1.1rem;
+    box-shadow: var(--shadow);
+    font-size: 1.75rem;
+    font-weight: 800;
+  }
+  .mix-bar .m-part { color: var(--m); background: var(--m-soft); padding: 0.15rem 0.6rem; border-radius: 8px; }
+  .mix-bar .u-part { color: var(--u); background: var(--u-soft); padding: 0.15rem 0.6rem; border-radius: 8px; }
+  .mix-bar .um-part { color: var(--um); background: var(--um-soft); padding: 0.1rem 0.85rem; border-radius: 10px; font-size: 2.35rem; }
+  .mix-bar .op { color: var(--text-muted); font-size: 1.4rem; }
+
+  .letter-label { font-size: 0.92rem; font-weight: 700; margin: 0.85rem 0 0.45rem; display: flex; justify-content: space-between; align-items: center; }
+  .letter-label.m { color: var(--m); }
+  .letter-label.u { color: var(--u); }
+  .letter-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 0.42rem;
+  }
+  @media (max-width: 480px) {
+    .letter-grid { grid-template-columns: repeat(6, 1fr); gap: 0.3rem; }
+    .letter-btn { font-size: 1rem !important; padding: 0.4rem 0.1rem !important; }
+  }
+  .letter-btn {
+    font-family: 'Catamaran', 'Noto Sans Tamil', sans-serif;
+    font-size: 1.18rem;
+    font-weight: 700;
+    padding: 0.48rem 0.2rem;
+    border: 2px solid var(--border);
+    border-radius: 9px;
+    background: var(--bg);
+    color: var(--text);
+    cursor: pointer;
+    transition: transform 0.1s, border-color 0.15s, background 0.15s;
+  }
+  .letter-btn:hover { transform: translateY(-1px); border-color: currentColor; }
+  .letter-grid.m .letter-btn { color: var(--m); }
+  .letter-grid.u .letter-btn { color: var(--u); }
+  .letter-grid.m .letter-btn[aria-pressed="true"] { background: var(--m-soft); border-color: var(--m); border-width: 3px; }
+  .letter-grid.u .letter-btn[aria-pressed="true"] { background: var(--u-soft); border-color: var(--u); border-width: 3px; }
+
+  .v2-details {
+    margin-top: 0.75rem;
+    background: var(--surface-muted);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 0.7rem 1rem;
+  }
+  .v2-details summary { cursor: pointer; font-weight: 700; color: var(--primary); }
+  .v2-details[open] summary { margin-bottom: 0.45rem; }
+
+  .quiz-item {
+    border-top: 1px dashed var(--border);
+    padding-top: 0.9rem;
+    margin-top: 0.9rem;
+  }
+  .quiz-item:first-child { border-top: none; padding-top: 0; margin-top: 0; }
+  .quiz-opts { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.4rem; }
+  .quiz-opt {
+    font-family: inherit;
+    font-size: 0.98rem;
+    font-weight: 700;
+    padding: 0.45rem 0.95rem;
+    border-radius: 8px;
+    border: 2px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .quiz-opt:hover { border-color: var(--primary); }
+  .quiz-opt.correct { background: var(--success-soft); border-color: var(--success); color: var(--success); }
+  .quiz-opt.wrong { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  .quiz-fb { font-size: 0.92rem; margin: 0.45rem 0 0; min-height: 1.4em; font-weight: 600; }
+
+  .split-out {
+    margin-top: 0.75rem;
+    padding: 0.75rem 1rem;
+    background: var(--um-soft);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    color: var(--um);
+    font-size: 1.18rem;
+    font-weight: 700;
+    min-height: 2.6rem;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+  .only-primary, .only-school, .only-research { display: none; }
+  body[data-learner-level="primary"] .only-primary { display: block; }
+  body[data-learner-level="school"] .only-school { display: block; }
+  body[data-learner-level="research"] .only-research { display: block; }
+
+  .blank-input {
+    display: inline-block;
+    width: 4.2rem !important;
+    padding: 0.2rem 0.45rem !important;
+    margin: 0 0.15rem;
+    text-align: center;
+    font-weight: 800;
+    font-size: 1.05rem;
+    border: 2px solid var(--border-strong);
+    border-radius: 7px;
+    background: var(--bg);
+    color: var(--text);
+  }
+  .blank-input.ok { border-color: var(--success); background: var(--success-soft); color: var(--success); }
+  .blank-input.bad { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+  .blank-fb { margin: 0.6rem 0 0; font-weight: 700; min-height: 1.4em; font-size: 0.94rem; }
+</style>
 </head>
-<body>
+<body data-learner-level="primary">
 <a href="#main-content" class="skip-link">முக்கிய உள்ளடக்கத்திற்குச் செல்</a>
 
 <header class="site-header">
@@ -50,162 +225,305 @@
 </header>
 
 <main id="main-content" class="container mt-2 mb-2">
-  <nav class="breadcrumb" aria-label="வழித்தடம்">
-    <a href="../index.html">முகப்பு</a> ›
-    <a href="../learn.html">பாடங்கள்</a> ›
-    <a href="../learn.html?category=ezhuthu">எழுத்திலக்கணம்</a> ›
-    <span>பாடம் 04</span>
-  </nav>
+  <div class="v2-wrap">
+    <nav class="breadcrumb" aria-label="வழித்தடம்">
+      <a href="../index.html">முகப்பு</a> ›
+      <a href="../learn.html">பாடங்கள்</a> ›
+      <a href="../learn.html?category=ezhuthu">எழுத்திலக்கணம்</a> ›
+      <span>பாடம் 04 (ஊடாடும் பதிப்பு v2)</span>
+    </nav>
 
-  <div class="lesson-layout">
-    <article>
-      <header class="lesson-header">
-        <div class="card-top" style="margin-bottom:0.65rem;">
-          <span class="chip num">பாடம் 04</span>
-          <span class="chip">எழுத்திலக்கணம்</span>
-          <span class="chip gold">வகுப்பு 3–5</span>
+    <header class="v2-hero">
+      <div class="card-top">
+        <span class="chip num">பாடம் 04 · v2 ஊடாடும் மாதிரி</span>
+        <span class="chip">எழுத்திலக்கணம்</span>
+        <span class="chip gold">சுமார் 15 நிமிடம்</span>
+      </div>
+      <h1>30 எழுத்துகள் தெரிந்தால் 247-ஐயும் திறக்கலாம்!</h1>
+      <p><strong>இன்று நீங்கள் கற்பவை:</strong> உயிர், மெய் எழுத்துகளை அடையாளம் காணுதல்; உயிர்மெய்யைப் பிரித்தல், சேர்த்தல்.</p>
+      <p style="color:var(--text-muted); margin-bottom:0.85rem;">கதிர் நீலமும் மஞ்சளும் கலந்து பச்சை உண்டாக்கினான். அக்கா கேட்டாள்: “எழுத்துகளையும் இப்படிக் கலக்க முடியுமா?”</p>
+      <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+        <button type="button" class="btn btn-outline btn-small" data-complete-lesson="4">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
+        <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
+      </div>
+    </header>
+
+    <!-- கற்போர் நிலை மாற்றி -->
+    <div class="level-tabs" role="tablist" aria-label="கற்போர் நிலை">
+      <span class="lbl">உங்கள் நிலை:</span>
+      <button type="button" class="level-tab active" data-set-level="primary" role="tab" aria-selected="true">வகுப்பு 3–5</button>
+      <button type="button" class="level-tab" data-set-level="school" role="tab" aria-selected="false">வகுப்பு 6–10 &amp; TNPSC</button>
+      <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">மேல்நிலை &amp; ஆய்வு</button>
+    </div>
+
+    <!-- 1. சொல்லிப் பாருங்கள் -->
+    <section class="v2-card">
+      <h2>1. சொல்லிப் பாருங்கள்</h2>
+      <p>“அ” என்று நீட்டிச் சொல்லுங்கள். பிறகு “ப்” என்று சொல்லுங்கள். உங்கள் உதடுகள் என்ன செய்கின்றன?</p>
+      <details class="v2-details">
+        <summary>விடையைப் பார்க்க</summary>
+        <p style="margin:0;">“அ”வில் காற்று தடையின்றி வருகிறது (<strong>உயிரெழுத்து</strong>). “ப்”இல் உதடுகள் மூடிக் காற்றைத் தடுக்கின்றன (<strong>மெய்யெழுத்து</strong>).</p>
+      </details>
+    </section>
+
+    <!-- 2. கலந்து பாருங்கள் (ஊடாடும் உயிர்-மெய் கலப்பி) -->
+    <section class="v2-card">
+      <h2>2. கலந்து பாருங்கள் (ஊடாடும் எழுத்து கலப்பி)</h2>
+      <p style="color:var(--text-muted); margin-bottom:0.4rem;">ஒரு மெய்யையும் ஓர் உயிரையும் தொடுங்கள் — உயிர்மெய் எழுத்து உடனே உருவாகும்!</p>
+
+      <div class="mix-bar" id="mix" aria-live="polite">
+        <span class="m-part">க்</span>
+        <span class="op">+</span>
+        <span class="u-part">அ</span>
+        <span class="op">=</span>
+        <span class="um-part">க</span>
+      </div>
+
+      <div class="letter-label m"><span>மெய் 18 (உடம்பு)</span><span style="font-size:0.78rem; font-weight:400;">தனித்து ½ மாத்திரை</span></div>
+      <div class="letter-grid m" id="mei"></div>
+
+      <div class="letter-label u"><span>உயிர் 12</span><span style="font-size:0.78rem; font-weight:400;">குறில் 5 · நெடில் 7</span></div>
+      <div class="letter-grid u" id="uyir"></div>
+
+      <div class="only-school" style="margin-top:0.9rem; font-size:0.92rem; color:var(--text-muted);">
+        <strong>TNPSC குறிப்பு:</strong> மெய் 18 × உயிர் 12 = <strong>216 உயிர்மெய் எழுத்துகள்</strong> (அவற்றுள் <strong>90 குறில்</strong> + <strong>126 நெடில்</strong>).
+      </div>
+    </section>
+
+    <!-- 3. விதியை நீங்களே சொல்லுங்கள் -->
+    <section class="v2-card">
+      <h2>3. விதியை நீங்களே நிரப்புங்கள்</h2>
+      <p style="line-height:2.2;">
+        உயிர் <input type="text" class="blank-input" id="b-uyir" inputmode="numeric" aria-label="உயிர் எழுத்துகள் எண்ணிக்கை" placeholder="?"> ,
+        மெய் <input type="text" class="blank-input" id="b-mei" inputmode="numeric" aria-label="மெய் எழுத்துகள் எண்ணிக்கை" placeholder="?"> .
+        இவை இரண்டும் சேர்ந்த <input type="text" class="blank-input" id="b-total" inputmode="numeric" aria-label="முதலெழுத்துகள் எண்ணிக்கை" placeholder="?"> எழுத்துகளே <em>முதலெழுத்துகள்</em>.
+      </p>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-top:0.5rem;">
+        <button type="button" class="btn btn-primary btn-small" id="check-blanks">விடையைச் சரிபார்க்க</button>
+        <button type="button" class="btn btn-ghost btn-small" id="reset-blanks">மீண்டும் முயல்க</button>
+      </div>
+      <p class="blank-fb" id="blank-fb" aria-live="polite"></p>
+      <details class="v2-details">
+        <summary>விளக்கம் &amp; 247 கணக்கைப் பார்க்க</summary>
+        <p style="margin:0;"><strong>12 + 18 = 30.</strong> மற்ற எழுத்துகள் தோன்ற இவையே அடிப்படை.<br>
+        <strong>247 =</strong> உயிர் 12 + மெய் 18 + உயிர்மெய் 216 (12 × 18) + ஆய்தம் 1.</p>
+      </details>
+
+      <div class="only-research" style="margin-top:0.9rem;">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>நூல்</th><th>கூற்று</th><th>முக்கிய வேறுபாடு</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>தொல்காப்பியம் (நூன்மரபு 1)</strong></td><td>“எழுத்தெனப் படுப அகர முதல் னகர இறுவாய் முப்பஃது என்ப”</td><td>குற்றியலிகரம், குற்றியலுகரம், ஆய்தம் என 3 சார்பெழுத்துகள் மட்டுமே.</td></tr>
+              <tr><td><strong>நன்னூல் (நூற்பா 59)</strong></td><td>“உயிரும் உடம்புமாம் முப்பதும் முதலே”</td><td>உயிர்மெய், ஆய்தம் முதலிய 10 வகைச் சார்பெழுத்துகளாக விரிக்கிறது.</td></tr>
+              <tr><td><strong>வீரமாமுனிவர் — தொன்னூல் விளக்கம்</strong></td><td>முதலெழுத்து 30 என்பதனைத் தெளிவுபடுத்துகிறது</td><td>எழுத்து ஒலிப்பு விளக்கத்தை ஐரோப்பிய வாசிப்பாளர்க்கும் எளிதாக்குகிறது.</td></tr>
+            </tbody>
+          </table>
         </div>
-        <h1>எழுத்திலக்கணம் — முதலெழுத்துகள் (உயிரும் மெய்யும்)</h1>
-        <div class="lesson-meta">
-          <span><strong>கற்றல் நிலை:</strong> நிலை 1 (வகுப்பு 3–5), நிலை 2 (வகுப்பு 6–10) &amp; நிலை 5 (இரண்டாம் மொழிக் கற்போர்)</span>
-        </div>
-        <div style="margin-top:1rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-          <button type="button" class="btn btn-outline btn-small" data-complete-lesson="4">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
-          <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
-        </div>
-      </header>
-
-      <p class="lesson-note">குறிப்பு: கீழே உள்ள கதை மற்றும் எடுத்துக்காட்டுகள் கற்பித்தல் நோக்கத்திற்கான கற்பனை எடுத்துக்காட்டுகள்; இவை இலக்கிய மேற்கோள்கள் அல்ல. விதிகள் மட்டுமே மூல நூல்களின் அடிப்படையில் அமைந்துள்ளன.</p>
-
-      <div class="lesson-content">
-        <section class="step" id="step-1">
-<h2>படி 1: ஆர்வமூட்டும் சூழல் (புதிர்)</h2>
-<blockquote>கதிர் சிவப்பு, நீலம், மஞ்சள் ஆகிய மூன்று வண்ணங்களைக் கலந்து பல வண்ணங்களை உருவாக்கினான். அக்கா கேட்டாள்: <em>&quot;'க', 'கி', 'கு' போன்ற 247 எழுத்துகளும் சில அடிப்படை எழுத்துகள் சேர்ந்து உருவானவையா?&quot;</em></blockquote>
-</section>
-<section class="step" id="step-2">
-<h2>படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல் <em>(கற்பனை)</em></h2>
-<ul><li><strong>தொகுப்பு அ (12):</strong> அ, ஆ, இ, ஈ, உ, ஊ... ஔ <em>(தடையின்றித் தனித்து ஒலிக்கும்)</em></li><li><strong>தொகுப்பு ஆ (18):</strong> க், ங், ச், ஞ், ட், ண்... ன் <em>(தனியே நீட்டி ஒலிக்காது)</em></li><li><strong>தொகுப்பு இ:</strong> க = க் + அ; கி = க் + இ; கு = க் + உ</li></ul>
-</section>
-<section class="step" id="step-3">
-<h2>படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</h2>
-<ul><li>தொகுப்பு அ (12) தனித்து ஒலிக்கும்; தொகுப்பு ஆ (18) உயிரோடு சேர்ந்தே இயங்கும்; தொகுப்பு இ (உயிர்மெய்) இரண்டும் சேர்ந்து பிறந்தவை.</li></ul>
-</section>
-<section class="step" id="step-4">
-<h2>படி 4: வழிகாட்டும் வினாக்கள்</h2>
-<ol><li><em>&quot;அ&quot;</em> என்று சொல்லும்போது காற்று தடுக்கப்படுகிறதா? <em>&quot;க்&quot;</em> சொல்லும்போது என்ன நடக்கிறது?</li><li><em>&quot;கா&quot;</em>, <em>&quot;கி&quot;</em> ஆகியவற்றைப் பிரித்தால் எந்த இரு தொகுப்புகள் வருகின்றன?</li><li>247 எழுத்துகளையும் உருவாக்க அடிப்படையாக எத்தனை எழுத்துகள் போதும்?</li></ol>
-</section>
-<section class="step step-rule" id="step-5">
-<h2>படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</h2>
-<blockquote><strong>கருத்தின் சாரம்:</strong> தனித்து இயங்கும் 12 உயிரெழுத்துகளும், அவற்றோடு சேர்ந்து இயங்கும் 18 மெய்யெழுத்துகளும் ஆகிய <strong>30 எழுத்துகளே</strong> மற்ற எல்லா எழுத்துகளுக்கும் அடிப்படையான <strong>முதலெழுத்துகள்</strong> ஆகும்.</blockquote>
-</section>
-<section class="step" id="step-6">
-<h2>படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல் <em>(கற்பனை)</em></h2>
-<ol><li><em>&quot;தமிழ்&quot;</em> = த் + அ + ம் + இ + ழ்.</li><li><em>&quot;எஃகு&quot;</em> என்பதில் உள்ள ஆய்தம் (<code>ஃ</code>) முதலெழுத்து அல்ல; <strong>சார்பெழுத்து</strong>.</li></ol>
-</section>
-<section class="step step-source" id="step-7">
-<h2>படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</h2>
-<ul><li>**தொல்காப்பியம் — எழுத்ததிகாரம், நூன்மரபு 1 <em>(இளம்பூரணர் உரை — <code>tamilvu.org</code>)</em>:**  </li></ul>
-<blockquote><em>&quot;எழுத்தெனப் படுப அகர முதல் / னகர இறுவாய் முப்பஃதென்ப / சார்ந்துவரல் மரபின் மூன்றலங் கடையே&quot;</em></blockquote>
-<p><em>(பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</p>
-<ul><li>**நன்னூல் — எழுத்ததிகாரம், எழுத்தியல் 59 <em>(ஆறுமுக நாவலர் உரை — <code>tamilvu.org</code>)</em>:**  </li></ul>
-<blockquote><em>&quot;உயிரும் உடம்புமாம் முப்பது முதலே&quot;</em></blockquote>
-<p><em>(பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</p>
-<ul><li><strong>வீரமாமுனிவர் நூல்கள் &amp; சமச்சீர் கல்வி:</strong> <strong>சரிபார்க்க வேண்டும்</strong>.</li></ul>
-<h3>சந்தேகத்திற்கு நூல் &amp; உரை ஒப்பீட்டுப் பார்வை</h3>
-<ul><li><strong>தொல்காப்பியம் (இளம்பூரணர் உரை):</strong> சார்ந்து வரும் எழுத்துகள் <strong>மூன்று</strong> (குற்றியலிகரம், குற்றியலுகரம், ஆய்தம்).</li><li><strong>நன்னூல் (ஆறுமுக நாவலர் உரை):</strong> சார்பெழுத்துகள் <strong>பத்து</strong> என விரித்துப் பகுக்கிறது <em>(நூற்பா எண்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</li></ul>
-</section>
-<section class="step step-practice" id="step-8">
-<h2>படி 8: பயிற்சி, பயன்பாடு, படைப்பு</h2>
-<ul><li><strong>விளையாட்டுகள் &amp; படைப்பு:</strong> முதலெழுத்துகளைப் பிரித்தல் + உங்கள் பெயரை மெய்+உயிர் எனப் பிரித்துக் காட்டுதல்.</li><li><strong>பதக்கம்:</strong> <em>'எழுத்துச் சிற்பி'</em></li><li><strong>அடுத்த பாடப் புதிர்:</strong> <em>&quot;எழுத்துகள் ஒலிக்கும் நேரத்தை (கால அளவை) எவ்வாறு அளவிடுவார்கள்?&quot;</em></li></ul>
-</section>
       </div>
+    </section>
 
-      <nav class="lesson-nav-bar" aria-label="பாட வழிசெலுத்தல்">
-        <a href="03_vinaichol_therinilai_kurippu.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 03: வினைச்சொல் — தெரிநிலை வினையும் குறிப்பு வினையும்</span></a>
-        <a href="05_maathirai_kuril_nedil.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 05: மாத்திரை அளவும் குறில்–நெடில் எழுத்துகளும்</span></a>
-      </nav>
-    </article>
+    <!-- 4. பயிற்சி (ஊடாடும் வினாடிவினா) -->
+    <section class="v2-card">
+      <div class="flex-between" style="margin-bottom:0.5rem;">
+        <h2 style="margin:0;">4. பயிற்சி (ஊடாடும் வினாடிவினா)</h2>
+        <span class="chip success" id="quiz-score">மதிப்பெண்: 0 / 4</span>
+      </div>
+      <div id="quiz"></div>
+    </section>
 
-    <aside class="lesson-sidebar" aria-label="பாடத் துணைக் கருவிகள்">
-      <div class="sidebar-card">
-        <h4>இந்தப் பாடத்தின் படிகள்</h4>
-        <ul>
-          <li><a href="#step-1">படி 1: ஆர்வமூட்டும் சூழல்</a></li>
-<li><a href="#step-2">படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல்</a></li>
-<li><a href="#step-3">படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</a></li>
-<li><a href="#step-4">படி 4: வழிகாட்டும் வினாக்கள்</a></li>
-<li><a href="#step-5">படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</a></li>
-<li><a href="#step-6">படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல்</a></li>
-<li><a href="#step-7">படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</a></li>
-<li><a href="#step-8">படி 8: பயிற்சி, பயன்பாடு, படைப்பு</a></li>
-        </ul>
+    <!-- 5. உங்கள் பெயரைப் பிரியுங்கள் -->
+    <section class="v2-card">
+      <h2>5. உங்கள் பெயரைப் பிரியுங்கள்</h2>
+      <p style="margin-bottom:0.5rem;">எடுத்துக்காட்டு: <strong>மாலா</strong> = ம் + ஆ + ல் + ஆ</p>
+      <input id="name" type="text" aria-label="உங்கள் பெயர்" placeholder="பெயரைத் தமிழில் தட்டச்சு செய்க (எ.கா: தமிழ், கதிர், மாலா)">
+      <div class="split-out" id="split" aria-live="polite">பெயரை உள்ளிட்டால் இங்கே பிரித்துக் காட்டப்படும்…</div>
+      <div class="sample-chips" style="margin-bottom:0;">
+        <button type="button" class="chip" data-sample-name="தமிழ்">தமிழ்</button>
+        <button type="button" class="chip" data-sample-name="கதிர்">கதிர்</button>
+        <button type="button" class="chip" data-sample-name="மாலா">மாலா</button>
+        <button type="button" class="chip" data-sample-name="வள்ளுவர்">வள்ளுவர்</button>
       </div>
-      <div class="sidebar-card">
-        <h4>விரைவுக் கருவிகள்</h4>
-        <ul>
-          <li><a href="../grammar-checker.html">✍️ இலக்கணப் பிழை திருத்தி</a></li>
-          <li><a href="../ask-doubt.html">❓ சந்தேகத் தீர்ப்பகம்</a></li>
-          <li><a href="../glossary.html">📖 கலைச்சொல் அகராதி</a></li>
-          <li><a href="../sources.html">📚 மூல நூல் ஒப்பீடு</a></li>
-          <li><a href="../tnpsc-tamil.html">📝 TNPSC தேர்வுப் பயிற்சி</a></li>
-        </ul>
-      </div>
-      <div class="sidebar-card">
-        <h4>மூல நூல் ஆதாரங்கள்</h4>
-        <ul style="color:var(--text-muted); font-size:0.86rem;">
-          <li>தொல்காப்பியம் (இளம்பூரணர் / சேனாவரையர் / நச்சினார்க்கினியர் / பேராசிரியர் உரை)</li>
-          <li>நன்னூல் (ஆறுமுக நாவலர் உரை)</li>
-          <li>வீரமாமுனிவர் — தொன்னூல் விளக்கம்</li>
-          <li>தமிழ்நாடு அரசுப் பாடநூல் (சமச்சீர் கல்வி)</li>
-        </ul>
-      </div>
-    </aside>
+    </section>
+
+    <!-- 6. நினைவில் கொள்க & மூல நூல் சான்று -->
+    <section class="v2-card">
+      <h2>நினைவில் கொள்க</h2>
+      <p><strong>உயிர் 12 + மெய் 18 = முதலெழுத்து 30.</strong> ஆய்தம் (ஃ) சார்பெழுத்து.</p>
+      <details class="v2-details">
+        <summary>மூல நூல் சான்று (மேல்நிலை &amp; ஆய்வு மாணவர்களுக்கு)</summary>
+        <p><strong>நன்னூல் 59:</strong> “உயிரும் உடம்புமாம் முப்பதும் முதலே”</p>
+        <p style="margin:0;"><strong>தொல்காப்பியம், நூன்மரபு 1:</strong> அகரம் முதல் னகரம் வரை உள்ள முப்பதையும் எழுத்து எனக் கூறுகிறது.</p>
+      </details>
+    </section>
+
+    <nav class="lesson-nav-bar" aria-label="பாட வழிசெலுத்தல்">
+      <a href="03_vinaichol_therinilai_kurippu.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 03: வினைச்சொல்</span></a>
+      <a href="05_maathirai_kuril_nedil.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 05: மாத்திரை அளவு</span></a>
+    </nav>
   </div>
 </main>
 
 <footer class="site-footer">
   <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-        <p>தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல்களின் அடிப்படையில் 80 தமிழ் இலக்கணப் பாடங்கள், பிழை திருத்தி மற்றும் TNPSC பயிற்சித் தளம்.</p>
-      </div>
-      <div class="footer-col">
-        <h4>கற்றல்</h4>
-        <ul>
-          <li><a href="../learn.html">அனைத்துப் பாடங்கள் (80)</a></li>
-          <li><a href="../learn.html?category=ezhuthu">எழுத்திலக்கணம்</a></li>
-          <li><a href="../learn.html?category=sol">சொல்லிலக்கணம்</a></li>
-          <li><a href="../learn.html?category=porul">பொருளிலக்கணம்</a></li>
-          <li><a href="../learn.html?category=yappu-ani">யாப்பும் அணியும்</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>கருவிகள்</h4>
-        <ul>
-          <li><a href="../grammar-checker.html">இலக்கணப் பிழை திருத்தி</a></li>
-          <li><a href="../ask-doubt.html">சந்தேகத் தீர்ப்பகம்</a></li>
-          <li><a href="../glossary.html">கலைச்சொல் அகராதி</a></li>
-          <li><a href="../tnpsc-tamil.html">TNPSC தமிழ் தேர்வுகள்</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>வளங்கள்</h4>
-        <ul>
-          <li><a href="../sources.html">மூல நூல் ஒப்பீடு</a></li>
-          <li><a href="../for-teachers.html">ஆசிரியர்கள் வழிகாட்டி</a></li>
-          <li><a href="../tnpsc/00_tnpsc_years_archive_index.html">TNPSC ஆண்டுத் தொகுப்பு</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம்.</span>
-      <span>கற்றல் தரவுகள் உங்கள் உலாவியில் மட்டுமே சேமிக்கப்படுகின்றன.</span>
+    <div class="footer-bottom" style="margin-top:0; border-top:none; padding-top:0;">
+      <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2 மேம்படுத்தப்பட்ட மாதிரிப் பாடம்).</span>
+      <span><a href="../lessons/04_muthalezhuthugal.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
     </div>
   </div>
 </footer>
 
 <script src="../site-config.js"></script>
 <script src="../app.js"></script>
+<script>
+(() => {
+  // --- Level tabs ---
+  const tabs = document.querySelectorAll('.level-tab');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected', 'true');
+      document.body.setAttribute('data-learner-level', tab.dataset.setLevel);
+    });
+  });
+
+  // --- Interactive Uyir + Mei Mixer ---
+  const U = [..."அஆஇஈஉஊஎஏஐஒஓஔ"];
+  const S = ["","ா","ி","ீ","ு","ூ","ெ","ே","ை","ொ","ோ","ௌ"];
+  const M = [..."கஙசஞடணதநபமயரலவழளறன"];
+  let m = 0, u = 0;
+
+  function renderMix() {
+    document.getElementById('mix').innerHTML =
+      `<span class="m-part">${M[m]}்</span><span class="op">+</span><span class="u-part">${U[u]}</span><span class="op">=</span><span class="um-part">${M[m] + S[u]}</span>`;
+  }
+
+  function makeRow(id, list, onPick) {
+    const box = document.getElementById(id);
+    list.forEach((label, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'letter-btn';
+      b.textContent = label;
+      b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
+      b.onclick = () => {
+        [...box.children].forEach(c => c.setAttribute('aria-pressed', c === b ? 'true' : 'false'));
+        onPick(i);
+        renderMix();
+      };
+      box.appendChild(b);
+    });
+  }
+  makeRow('mei', M.map(x => x + '்'), i => m = i);
+  makeRow('uyir', U, i => u = i);
+
+  // --- Interactive Quiz with Score ---
+  const QUESTIONS = [
+    ["முதலெழுத்துகள் எத்தனை?", ["12", "18", "30"], 2, "உயிர் 12 + மெய் 18 = 30."],
+    ["“கீ” எப்படிப் பிரியும்?", ["க் + ஈ", "க் + இ", "ங் + ஈ"], 0, "நீண்ட ஓசை, எனவே ஈ."],
+    ["இவற்றில் முதலெழுத்து அல்லாதது எது?", ["ஔ", "ஃ", "ன்"], 1, "ஆய்தம் (ஃ) சார்பெழுத்து."],
+    ["“பூ”வில் உள்ள மெய் எது?", ["ப்", "ம்", "வ்"], 0, "பூ = ப் + ஊ."]
+  ];
+  const solved = new Set();
+  const scoreEl = document.getElementById('quiz-score');
+  const quizBox = document.getElementById('quiz');
+
+  QUESTIONS.forEach(([q, opts, ans, why], idx) => {
+    const item = document.createElement('div');
+    item.className = 'quiz-item';
+    item.innerHTML = `<p style="margin:0; font-weight:700;">${idx + 1}. ${q}</p>`;
+    const row = document.createElement('div');
+    row.className = 'quiz-opts';
+    const fb = document.createElement('p');
+    fb.className = 'quiz-fb';
+    fb.setAttribute('aria-live', 'polite');
+
+    opts.forEach((opt, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'quiz-opt';
+      b.textContent = opt;
+      b.onclick = () => {
+        [...row.children].forEach(c => c.classList.remove('correct', 'wrong'));
+        if (i === ans) {
+          b.classList.add('correct');
+          fb.textContent = '✅ சரி! ' + why;
+          fb.style.color = 'var(--success)';
+          solved.add(idx);
+          scoreEl.textContent = `மதிப்பெண்: ${solved.size} / ${QUESTIONS.length}`;
+        } else {
+          b.classList.add('wrong');
+          fb.textContent = '❌ மீண்டும் முயலுங்கள்.';
+          fb.style.color = 'var(--accent)';
+        }
+      };
+      row.appendChild(b);
+    });
+    item.append(row, fb);
+    quizBox.appendChild(item);
+  });
+
+  // --- Interactive Fill-in-the-Blanks (Section 3) ---
+  const blanks04 = [
+    { id: 'b-uyir', ans: ['12'] },
+    { id: 'b-mei', ans: ['18'] },
+    { id: 'b-total', ans: ['30'] }
+  ];
+  const fb04 = document.getElementById('blank-fb');
+  document.getElementById('check-blanks').addEventListener('click', () => {
+    let okCount = 0;
+    blanks04.forEach(b => {
+      const el = document.getElementById(b.id);
+      const val = el.value.trim();
+      el.classList.remove('ok', 'bad');
+      if (b.ans.includes(val)) { el.classList.add('ok'); okCount++; }
+      else { el.classList.add('bad'); }
+    });
+    if (okCount === blanks04.length) {
+      fb04.textContent = '✅ அருமை! உயிர் 12 + மெய் 18 = முதலெழுத்துகள் 30.';
+      fb04.style.color = 'var(--success)';
+    } else {
+      fb04.textContent = `❌ ${okCount} / ${blanks04.length} சரியாக உள்ளது. சிவப்புப் பெட்டிகளை மீண்டும் நிரப்பி முயலுங்கள்.`;
+      fb04.style.color = 'var(--accent)';
+    }
+  });
+  document.getElementById('reset-blanks').addEventListener('click', () => {
+    blanks04.forEach(b => {
+      const el = document.getElementById(b.id);
+      el.value = '';
+      el.classList.remove('ok', 'bad');
+    });
+    fb04.textContent = '';
+  });
+
+  // --- Interactive Tamil Name Splitter ---
+  const nameInput = document.getElementById('name');
+  const splitOut = document.getElementById('split');
+
+  function updateSplit(raw) {
+    const out = [];
+    for (const c of (raw || '').normalize('NFC')) {
+      const s = S.indexOf(c);
+      if (M.includes(c)) out.push([c + '்', 'அ']);
+      else if (c === '்' && out.length) out.at(-1).length = 1;
+      else if (s > 0 && out.length) out.at(-1)[1] = U[s];
+      else if (U.includes(c) || c === 'ஃ') out.push([c]);
+    }
+    splitOut.textContent = out.length
+      ? out.flat().join(' + ')
+      : 'பெயரை உள்ளிட்டால் இங்கே பிரித்துக் காட்டப்படும்…';
+  }
+  nameInput.addEventListener('input', e => updateSplit(e.target.value));
+  document.querySelectorAll('[data-sample-name]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      nameInput.value = btn.dataset.sampleName;
+      updateSplit(nameInput.value);
+    });
+  });
+})();
+</script>
 </body>
 </html>

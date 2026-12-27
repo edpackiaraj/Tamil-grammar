@@ -1,205 +1,147 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ta">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>பாடம் 65: மெய்ம்மயக்கமும் சாரியைகளும் | தமிழ் இலக்கணம்</title>
-<meta name="description" content="சொல்லின் இடையில் மெய்கள் சேர்ந்து வருவது மெய்ம்மயக்கம் (உடனிலை, வேற்றுநிலை). புணர்ச்சியில் நிலைமொழிக்கும் வருமொழிக்கும் இடையில்… — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>பாடம் 65: மெய்ம்மயக்கமும் சாரியைகளும் (v2) | தமிழ் இலக்கணம்</title>
+<meta name="description" content="உடனிலை, வேற்றுநிலை, ஈரொற்று மெய்ம்மயக்கம் (ர், ழ் உடனிலை ஆகா) மற்றும் சாரியைகள் (அத்து, இன், அற்று) — விளையாட்டு &amp; வினாடிவினா.">
+<meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;700&family=Mukta+Malar:wght@400;600;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
-<!-- SEO & Social Meta -->
-<meta name="robots" content="index, follow">
-<meta name="author" content="Edward Packiaraj S">
-<meta name="keywords" content="தமிழ் இலக்கணம், Tamil grammar, தொல்காப்பியம், நன்னூல், TNPSC தமிழ், இலக்கணப் பிழை திருத்தி, யாப்பு, அணி, புணர்ச்சி, முறை">
-<link rel="canonical" href="https://tamililakkanam.netlify.app/lessons/65_meimmayakkam_saariyaigal.html">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="ta_IN">
-<meta property="og:site_name" content="தமிழ் இலக்கணம்">
-<meta property="og:title" content="பாடம் 65: மெய்ம்மயக்கமும் சாரியைகளும் | தமிழ் இலக்கணம்">
-<meta property="og:description" content="சொல்லின் இடையில் மெய்கள் சேர்ந்து வருவது மெய்ம்மயக்கம் (உடனிலை, வேற்றுநிலை). புணர்ச்சியில் நிலைமொழிக்கும் வருமொழிக்கும் இடையில்… — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
-<meta property="og:url" content="https://tamililakkanam.netlify.app/lessons/65_meimmayakkam_saariyaigal.html">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="பாடம் 65: மெய்ம்மயக்கமும் சாரியைகளும் | தமிழ் இலக்கணம்">
-<meta name="twitter:description" content="சொல்லின் இடையில் மெய்கள் சேர்ந்து வருவது மெய்ம்மயக்கம் (உடனிலை, வேற்றுநிலை). புணர்ச்சியில் நிலைமொழிக்கும் வருமொழிக்கும் இடையில்… — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
+<link rel="stylesheet" href="../lesson-v2.css">
+<style>
+  .mm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.75rem;margin-top:.75rem}
+  .mm-card{border:1.5px solid var(--border);border-radius:12px;padding:.95rem;background:var(--bg)}
+  .cls-item{border:1px solid var(--border);border-radius:10px;padding:.75rem 1rem;margin-bottom:.55rem;background:var(--bg)}
+  .cls-item.done{border-color:var(--success);background:color-mix(in srgb,var(--success-soft) 40%,var(--bg))}
+  .cls-btns{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
+  .cls-btn{font-family:inherit;font-size:.84rem;font-weight:700;padding:.26rem .8rem;border-radius:999px;border:1.5px solid var(--border-strong);background:var(--surface);color:var(--text);cursor:pointer}
+  .cls-btn.ok{background:var(--success-soft);border-color:var(--success);color:var(--success)}
+  .cls-btn.bad{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .cls-fb{font-size:.85rem;font-weight:600;margin:.3rem 0 0;min-height:1.1em}
+</style>
 </head>
-<body>
+<body data-learner-level="school">
 <a href="#main-content" class="skip-link">முக்கிய உள்ளடக்கத்திற்குச் செல்</a>
+<header class="site-header"><div class="header-inner">
+  <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
+  <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
+  <nav class="main-nav" id="main-nav"><ul>
+    <li><a href="../index.html">முகப்பு</a></li><li><a href="../learn.html" class="active">பாடங்கள்</a></li>
+    <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li><li><a href="../ask-doubt.html">சந்தேகம்</a></li>
+    <li><a href="../tnpsc-tamil.html">TNPSC</a></li><li><a href="../glossary.html">அகராதி</a></li>
+    <li><a href="../sources.html">மூல நூல்கள்</a></li><li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
+  </ul></nav>
+  <div class="header-actions"><button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button></div>
+</div></header>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-    <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
-    <nav class="main-nav" id="main-nav" aria-label="முக்கிய வழிசெலுத்தல்">
-      <ul>
-        <li><a href="../index.html">முகப்பு</a></li>
-        <li><a href="../learn.html" class="active">பாடங்கள்</a></li>
-        <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li>
-        <li><a href="../ask-doubt.html">சந்தேகம்</a></li>
-        <li><a href="../tnpsc-tamil.html">TNPSC</a></li>
-        <li><a href="../glossary.html">அகராதி</a></li>
-        <li><a href="../sources.html">மூல நூல்கள்</a></li>
-        <li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button>
+<main id="main-content" class="container mt-2 mb-2"><div class="v2-wrap">
+  <nav class="breadcrumb"><a href="../index.html">முகப்பு</a> › <a href="../learn.html">பாடங்கள்</a> › <a href="../learn.html?category=higher">மேல்நிலை &amp; ஆய்வு</a> › <span>பாடம் 65 (v2)</span></nav>
+
+  <header class="v2-hero">
+    <div class="card-top"><span class="chip num">பாடம் 65 · v2 ஊடாடும் பாடம்</span><span class="chip">மேல்நிலை &amp; TNPSC</span><span class="chip gold">சுமார் 15 நிமிடம்</span></div>
+    <h1>மெய்ம்மயக்கமும் சாரியைகளும்!</h1>
+    <p><strong>இன்று நீங்கள் கற்பவை:</strong> சொல்லின் இடையில் மெய்கள் சேரும் <strong>உடனிலை, வேற்றுநிலை, ஈரொற்று மெய்ம்மயக்கம்</strong> மற்றும் புணர்ச்சி இணைப்பு அசைகளான <strong>சாரியைகள்</strong>.</p>
+    <div style="display:flex; gap:.6rem; flex-wrap:wrap;">
+      <button type="button" class="btn btn-outline btn-small" data-complete-lesson="65">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
+      <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
     </div>
-  </div>
-</header>
+  </header>
 
-<main id="main-content" class="container mt-2 mb-2">
-  <nav class="breadcrumb" aria-label="வழித்தடம்">
-    <a href="../index.html">முகப்பு</a> ›
-    <a href="../learn.html">பாடங்கள்</a> ›
-    <a href="../learn.html?category=ezhuthu">எழுத்திலக்கணம்</a> ›
-    <span>பாடம் 65</span>
+  <div class="level-tabs" role="tablist">
+    <span class="lbl">உங்கள் நிலை:</span>
+    <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
+    <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; மேல்நிலை</button>
+    <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; உரை ஒப்பீடு</button>
+  </div>
+
+  <section class="v2-card">
+    <h2>1. மெய்ம்மயக்க 3 வகைகள் &amp; சாரியைகள்</h2>
+    <div class="mm-grid">
+      <div class="mm-card" style="border-top:4px solid var(--primary);"><h3 style="margin:0 0 .25rem;">உடனிலை</h3><p style="margin:0;">தன் மெய்யோடு தானே சேரும்.<br><em>பக்கம் (க்+க), பச்சை, பட்டு, பத்து, கப்பல்</em></p></div>
+      <div class="mm-card" style="border-top:4px solid var(--success);"><h3 style="margin:0 0 .25rem;">வேற்றுநிலை</h3><p style="margin:0;">பிற மெய்யோடு சேரும்.<br><em>நுட்பம் (ட்+ப), கற்க (ற்+க), நல்க (ல்+க), வேட்கை</em></p></div>
+      <div class="mm-card" style="border-top:4px solid var(--accent);"><h3 style="margin:0 0 .25rem;">ஈரொற்று</h3><p style="margin:0;"><code>ய், ர், ழ்</code> முன் பிற மெய் இரட்டிக்கும்.<br><em>நாய்க்கால், பார்க்க, வாழ்க்கை, வீழ்த்து</em></p></div>
+    </div>
+    <p style="margin-top:.75rem; font-size:.93rem;"><strong>சாரியைகள்:</strong> <em>மர<strong>த்து</strong>க் கிளை</em> (<code>அத்து</code>), <em>வண்டி<strong>யின்</strong> சக்கரம்</em> (<code>இன்</code>), <em>அவற்<strong>றை</strong></em> (<code>அற்று</code>). <strong>முக்கிய விதி:</strong> <code>ர், ழ்</code> உடனிலை மெய்ம்மயக்கமாக வரா!</p>
+  </section>
+
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">2. உடனிலை / வேற்றுநிலை / ஈரொற்று விளையாட்டு</h2>
+      <span class="chip success" id="cls-score">சரி: 0 / 8</span>
+    </div>
+    <div id="classifier"></div>
+  </section>
+
+  <section class="v2-card v2-rule">
+    <h2>3. விதியை நீங்களே நிரப்புங்கள்</h2>
+    <p style="line-height:2.3;">
+      உடனிலை மெய்ம்மயக்கமாக வராத இரு மெய்கள்: <input type="text" class="blank-input" id="b1" placeholder="?" style="min-width:50px">, <input type="text" class="blank-input" id="b2" placeholder="?" style="min-width:50px">.
+      “மரம் + ஐ = மரத்தை” என்பதில் இடையில் வந்த <code>அத்து</code> என்பது <input type="text" class="blank-input" id="b3" placeholder="?" style="min-width:95px">.
+    </p>
+    <div style="display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.45rem;">
+      <button type="button" class="btn btn-primary btn-small" id="check-blanks">விடையைச் சரிபார்க்க</button>
+      <button type="button" class="btn btn-ghost btn-small" id="reset-blanks">மீண்டும் முயல்க</button>
+    </div>
+    <p class="blank-fb" id="blank-fb" aria-live="polite"></p>
+    <script type="application/json" id="v2-blanks-data">[{"id":"b1","ans":["ர்"]},{"id":"b2","ans":["ழ்"]},{"id":"b3","ans":["சாரியை"]}]</script>
+
+    <details class="v2-details">
+      <summary>மூல நூல் பார்வை (தொல்காப்பியம் 23–30 &amp; நன்னூல் 110–119)</summary>
+      <p style="margin:.25rem 0 0; font-size:.9rem;">• <strong>தொல்காப்பியம் &amp; நன்னூல்:</strong> <code>ர், ழ்</code> மெய்கள் தம் மெய்யோடு தாம் சேர்ந்து உடனிலை மெய்ம்மயக்கமாக வரா என்பது இரு நூல்களிலும் உறுதி செய்யப்பட்டுள்ளது.</p>
+    </details>
+  </section>
+
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">4. ஊடாடும் பயிற்சி (வினாடிவினா)</h2>
+      <span class="chip success" id="quiz-score">மதிப்பெண்: 0 / 5</span>
+    </div>
+    <div id="quiz"></div>
+    <script type="application/json" id="v2-quiz-data">[
+      {"q":"“வாழ்க்கை” (ழ் + க் + கை) என்பது:","opts":["ஈரொற்று மெய்ம்மயக்கம்","உடனிலை"],"ans":0,"why":"ய், ர், ழ் முன் பிற மெய் இரட்டிக்கும்."},
+      {"q":"உடனிலையாக (ர்ர், ழ்ழ்) வராத மெய்கள்:","opts":["ர், ழ்","க், த்"],"ans":0,"why":"தொல்காப்பியம் & நன்னூல் இரண்டிலும் உறுதி."},
+      {"q":"“வேட்கை” (ட் + கை) என்பது:","opts":["வேற்றுநிலை மெய்ம்மயக்கம்","உடனிலை"],"ans":0,"why":"வேறு வேறு மெய்கள் இணைந்துள்ளன."},
+      {"q":"“அவற்றை” என்பதில் உள்ள சாரியை:","opts":["அற்று","அத்து","இன்"],"ans":0,"why":"அவை + அற்று + ஐ = அவற்றை."},
+      {"q":"“பக்கம்” (க் + க) என்பது:","opts":["உடனிலை மெய்ம்மயக்கம்","ஈரொற்று"],"ans":0,"why":"தன் மெய்யோடு தானே சேர்ந்துள்ளது."}
+    ]</script>
+  </section>
+
+  <nav class="lesson-nav-bar">
+    <a href="64_poli_ezhuthugal.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 64: போலி எழுத்துகள்</span></a>
+    <a href="66_vaakkiya_vagaigal.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 66: வாக்கிய வகைகள்</span></a>
   </nav>
+</div></main>
 
-  <div class="lesson-layout">
-    <article>
-      <header class="lesson-header">
-        <div class="card-top" style="margin-bottom:0.65rem;">
-          <span class="chip num">பாடம் 65</span>
-          <span class="chip">எழுத்திலக்கணம்</span>
-          <span class="chip gold">வகுப்பு 11–12 &amp; போட்டித் தேர்வு</span>
-        </div>
-        <h1>மெய்ம்மயக்கமும் சாரியைகளும்</h1>
-        <div class="lesson-meta">
-          <span><strong>கற்றல் நிலை:</strong> நிலை 3 (வகுப்பு 11–12 &amp; போட்டித் தேர்வர்) &amp; நிலை 4 (ஆய்வு மாணவர்)</span>
-        </div>
-        <div style="margin-top:1rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-          <button type="button" class="btn btn-outline btn-small" data-complete-lesson="65">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
-          <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
-        </div>
-      </header>
+<footer class="site-footer"><div class="container"><div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+  <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2).</span>
+  <span><a href="../v1-backup/lessons/65_meimmayakkam_saariyaigal.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
+</div></div></footer>
 
-      <p class="lesson-note">குறிப்பு: கீழே உள்ள கதை மற்றும் எடுத்துக்காட்டுகள் கற்பித்தல் நோக்கத்திற்கான கற்பனை / இலக்கண மரபு எடுத்துக்காட்டுகள்; இவை இலக்கிய மேற்கோள்கள் அல்ல. விதிகள் மட்டுமே மூல நூல்களின் அடிப்படையில் அமைந்துள்ளன.</p>
-
-      <div class="lesson-content">
-        <section class="step" id="step-1">
-<h2>படி 1: ஆர்வமூட்டும் சூழல் (புதிர்)</h2>
-<blockquote><em>&quot;பக்கம்&quot;</em> (<code>க்+க</code>), <em>&quot;பத்து&quot;</em> (<code>த்+த</code>) — இங்கே ஒரே மெய் அருகருகே வருகின்றன; <em>&quot;வாழ்க்கை&quot;</em> (<code>ழ்+க்+கை</code>), <em>&quot;அன்பால்&quot;</em> (<code>அன்+ப்</code>) — இங்கே வேறு வேறு மெய்கள் அருகருகே வருகின்றன! ஆனால் <code>க்+ச்</code> அல்லது <code>ட்+ம்</code> என எந்த மெய்யோடும் எந்த மெய்யும் சேர முடியுமா?</blockquote>
-</section>
-<section class="step" id="step-2">
-<h2>படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல் <em>(கற்பனை &amp; இலக்கண மரபு)</em></h2>
-<ul><li><strong>உடனிலை மெய்ம்மயக்கம்:</strong> <code>க்</code> (பக்கம்), <code>ச்</code> (பச்சை), <code>ட்</code> (பட்டு), <code>த்</code> (பத்து) — தன் மெய்யோடு தானே சேரும் (<code>ர், ழ்</code> உடனிலை ஆகா!).</li><li><strong>வேற்றுநிலை மெய்ம்மயக்கம்:</strong> <code>ட்</code> + <code>ப</code> (நுட்பம்), <code>ற்</code> + <code>க</code> (கற்க), <code>ல்</code> + <code>க</code> (நல்க).</li><li><strong>ஈரொற்று மெய்ம்மயக்கம்:</strong> <code>ய், ர், ழ்</code> முன் பிற மெய் இரட்டிக்கும் (<em>நாய்க்கால், பார்க்க, வாழ்க்கை</em>).</li><li><strong>சாரியைகள்:</strong> <em>மர<strong>த்து</strong>க் கிளை</em> (<code>அத்து</code>), <em>வண்டி<strong>யின்</strong> சக்கரம்</em> (<code>இன்</code>), <em>எல்<strong>லாம்</strong></em> / <em>அவற்<strong>றை</strong></em> (<code>அற்று</code>).</li></ul>
-</section>
-<section class="step" id="step-3">
-<h2>படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</h2>
-<ul><li>மெய்கள் சேரும் ஒழுங்கு <strong>மெய்ம்மயக்கம்</strong>; சொற்கள் புணரும்போது இடையில் ஒலியையும் பொருளையும் இணைக்க வரும் அசைகள் <strong>சாரியைகள்</strong>.</li></ul>
-</section>
-<section class="step" id="step-4">
-<h2>படி 4: வழிகாட்டும் வினாக்கள்</h2>
-<ol><li><code>ர்</code> மற்றும் <code>ழ்</code> ஆகியவை உடனிலையாக (<code>ர்ர்</code>, <code>ழ்ழ்</code>) வருமா? (வரா!).</li><li><em>&quot;மரம் + ஐ&quot;</em> சேரும்போது இடையில் வரும் <code>அத்து</code> என்பது என்ன? (சாரியை — <em>மரத்தை</em>).</li></ol>
-</section>
-<section class="step step-rule" id="step-5">
-<h2>படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</h2>
-<blockquote><strong>கருத்தின் சாரம்:</strong> சொல்லின் இடையில் மெய்கள் சேர்ந்து வருவது <strong>மெய்ம்மயக்கம்</strong> (உடனிலை, வேற்றுநிலை). புணர்ச்சியில் நிலைமொழிக்கும் வருமொழிக்கும் இடையில் இணைப்பதாக வருபவை <strong>சாரியைகள்</strong> (<code>அன், ஆன், இன், அல், அற்று, இற்று, அத்து...</code>).</blockquote>
-</section>
-<section class="step" id="step-6">
-<h2>படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல் <em>(கற்பனை)</em></h2>
-<ol><li><em>வேட்கை</em> (வேற்றுநிலை), <em>கப்பல்</em> (உடனிலை), <em>வீழ்த்து</em> (ஈரொற்று).</li></ol>
-</section>
-<section class="step step-source" id="step-7">
-<h2>படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</h2>
-<ul><li><strong>தொல்காப்பியம் — எழுத்ததிகாரம் (மொழிமரபு 23–30 &amp; புணரியல்/உருபியல் — இளம்பூரணர் உரை):</strong> மெய்ம்மயக்க விதிகளும் சாரியைகளும் <em>(நூற்பா எண்கள் &amp; பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</li><li><strong>நன்னூல் — எழுத்ததிகாரம் (எழுத்தியல் 110–119 &amp; பதவியல் சாரியை — ஆறுமுக நாவலர் உரை):</strong> <em>(நூற்பா எண்கள் &amp; பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</li><li><strong>வீரமாமுனிவர் நூல்கள் &amp; சமச்சீர் கல்வி:</strong> <strong>சரிபார்க்க வேண்டும்</strong>.</li></ul>
-<h3>சந்தேகத்திற்கு நூல் &amp; உரை ஒப்பீட்டுப் பார்வை</h3>
-<ul><li><strong>தொல்காப்பியம் &amp; நன்னூல்:</strong> <code>ர், ழ்</code> மெய்கள் தம் மெய்யோடு தாம் சேர்ந்து உடனிலை மெய்ம்மயக்கமாக வரா என்பது இரு நூல்களிலும் உறுதி செய்யப்பட்டுள்ளது.</li></ul>
-</section>
-<section class="step step-practice" id="step-8">
-<h2>படி 8: பயிற்சி, பயன்பாடு, படைப்பு</h2>
-<ul><li><strong>விளையாட்டுகள் &amp; படைப்பு:</strong> உடனிலை–வேற்றுநிலை–ஈரொற்றுப் பிரிப்பு + 3 சாரியைச் சொற்கள் எழுதுதல்.</li><li><strong>பதக்கம்:</strong> <em>'புணர்ச்சி ஆய்வாளர்'</em></li></ul>
-</section>
-      </div>
-
-      <nav class="lesson-nav-bar" aria-label="பாட வழிசெலுத்தல்">
-        <a href="64_poli_ezhuthugal.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 64: போலி எழுத்துகள் (முதல், இடை, கடை, முற்றுப்போலி)</span></a>
-        <a href="66_vaakkiya_vagaigal.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 66: வாக்கிய வகைகள் (அமைப்பு மற்றும் பொருள் அடிப்படையில்)</span></a>
-      </nav>
-    </article>
-
-    <aside class="lesson-sidebar" aria-label="பாடத் துணைக் கருவிகள்">
-      <div class="sidebar-card">
-        <h4>இந்தப் பாடத்தின் படிகள்</h4>
-        <ul>
-          <li><a href="#step-1">படி 1: ஆர்வமூட்டும் சூழல்</a></li>
-<li><a href="#step-2">படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல்</a></li>
-<li><a href="#step-3">படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</a></li>
-<li><a href="#step-4">படி 4: வழிகாட்டும் வினாக்கள்</a></li>
-<li><a href="#step-5">படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</a></li>
-<li><a href="#step-6">படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல்</a></li>
-<li><a href="#step-7">படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</a></li>
-<li><a href="#step-8">படி 8: பயிற்சி, பயன்பாடு, படைப்பு</a></li>
-        </ul>
-      </div>
-      <div class="sidebar-card">
-        <h4>விரைவுக் கருவிகள்</h4>
-        <ul>
-          <li><a href="../grammar-checker.html">✍️ இலக்கணப் பிழை திருத்தி</a></li>
-          <li><a href="../ask-doubt.html">❓ சந்தேகத் தீர்ப்பகம்</a></li>
-          <li><a href="../glossary.html">📖 கலைச்சொல் அகராதி</a></li>
-          <li><a href="../sources.html">📚 மூல நூல் ஒப்பீடு</a></li>
-          <li><a href="../tnpsc-tamil.html">📝 TNPSC தேர்வுப் பயிற்சி</a></li>
-        </ul>
-      </div>
-      <div class="sidebar-card">
-        <h4>மூல நூல் ஆதாரங்கள்</h4>
-        <ul style="color:var(--text-muted); font-size:0.86rem;">
-          <li>தொல்காப்பியம் (இளம்பூரணர் / சேனாவரையர் / நச்சினார்க்கினியர் / பேராசிரியர் உரை)</li>
-          <li>நன்னூல் (ஆறுமுக நாவலர் உரை)</li>
-          <li>வீரமாமுனிவர் — தொன்னூல் விளக்கம்</li>
-          <li>தமிழ்நாடு அரசுப் பாடநூல் (சமச்சீர் கல்வி)</li>
-        </ul>
-      </div>
-    </aside>
-  </div>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-        <p>தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல்களின் அடிப்படையில் 80 தமிழ் இலக்கணப் பாடங்கள், பிழை திருத்தி மற்றும் TNPSC பயிற்சித் தளம்.</p>
-      </div>
-      <div class="footer-col">
-        <h4>கற்றல்</h4>
-        <ul>
-          <li><a href="../learn.html">அனைத்துப் பாடங்கள் (80)</a></li>
-          <li><a href="../learn.html?category=ezhuthu">எழுத்திலக்கணம்</a></li>
-          <li><a href="../learn.html?category=sol">சொல்லிலக்கணம்</a></li>
-          <li><a href="../learn.html?category=porul">பொருளிலக்கணம்</a></li>
-          <li><a href="../learn.html?category=yappu-ani">யாப்பும் அணியும்</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>கருவிகள்</h4>
-        <ul>
-          <li><a href="../grammar-checker.html">இலக்கணப் பிழை திருத்தி</a></li>
-          <li><a href="../ask-doubt.html">சந்தேகத் தீர்ப்பகம்</a></li>
-          <li><a href="../glossary.html">கலைச்சொல் அகராதி</a></li>
-          <li><a href="../tnpsc-tamil.html">TNPSC தமிழ் தேர்வுகள்</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>வளங்கள்</h4>
-        <ul>
-          <li><a href="../sources.html">மூல நூல் ஒப்பீடு</a></li>
-          <li><a href="../for-teachers.html">ஆசிரியர்கள் வழிகாட்டி</a></li>
-          <li><a href="../tnpsc/00_tnpsc_years_archive_index.html">TNPSC ஆண்டுத் தொகுப்பு</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம்.</span>
-      <span>கற்றல் தரவுகள் உங்கள் உலாவியில் மட்டுமே சேமிக்கப்படுகின்றன.</span>
-    </div>
-  </div>
-</footer>
-
-<script src="../site-config.js"></script>
-<script src="../app.js"></script>
-</body>
-</html>
+<script src="../site-config.js"></script><script src="../app.js"></script><script src="../lesson-v2.js"></script>
+<script>
+(() => {
+  const ITEMS = [
+    ['பக்கம்','உடனிலை'],['நுட்பம்','வேற்றுநிலை'],['வாழ்க்கை','ஈரொற்று'],['கப்பல்','உடனிலை'],
+    ['கற்க','வேற்றுநிலை'],['பார்க்க','ஈரொற்று'],['வேட்கை','வேற்றுநிலை'],['நாய்க்கால்','ஈரொற்று']
+  ];
+  const done=new Set(), box=document.getElementById('classifier'), sc=document.getElementById('cls-score');
+  ITEMS.forEach(([w,ans],idx)=>{
+    const d=document.createElement('div'); d.className='cls-item'; d.innerHTML=`<strong>${idx+1}. “${w}”</strong>`;
+    const r=document.createElement('div'); r.className='cls-btns'; const fb=document.createElement('p'); fb.className='cls-fb';
+    ['உடனிலை','வேற்றுநிலை','ஈரொற்று'].forEach(o=>{
+      const b=document.createElement('button'); b.type='button'; b.className='cls-btn'; b.textContent=o;
+      b.onclick=()=>{
+        [...r.children].forEach(c=>c.classList.remove('ok','bad'));
+        if(o===ans){b.classList.add('ok');d.classList.add('done');fb.textContent=`✅ சரி! ${ans} மெய்ம்மயக்கம்.`;fb.style.color='var(--success)';done.add(idx);sc.textContent=`சரி: ${done.size} / ${ITEMS.length}`;}
+        else{b.classList.add('bad');fb.textContent='❌ மீண்டும் முயலுங்கள்.';fb.style.color='var(--accent)';}
+      };
+      r.appendChild(b);
+    });
+    d.append(r,fb); box.appendChild(d);
+  });
+})();
+</script>
+</body></html>

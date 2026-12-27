@@ -1,207 +1,153 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ta">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>பாடம் 71: யாப்பிலக்கணம் — அடியும் பாவினங்களும் | தமிழ் இலக்கணம்</title>
-<meta name="description" content="சீர்களின் எண்ணிக்கையால் அடி குறளடி (2), சிந்தடி (3), அளவடி (4), நெடிலடி (5), கழிநெடிலடி (6+) என 5 வகைப்படும். பாவினங்கள் தாழிசை… — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>பாடம் 71: யாப்பிலக்கணம் — அடியும் பாவினங்களும் (v2) | தமிழ் இலக்கணம்</title>
+<meta name="description" content="குறளடி (2), சிந்தடி (3), அளவடி (4), நெடிலடி (5), கழிநெடிலடி (6+) மற்றும் 3 பாவினங்கள் (தாழிசை, துறை, விருத்தம்) — விளையாட்டு &amp; வினாடிவினா.">
+<meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;700&family=Mukta+Malar:wght@400;600;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
-<!-- SEO & Social Meta -->
-<meta name="robots" content="index, follow">
-<meta name="author" content="Edward Packiaraj S">
-<meta name="keywords" content="தமிழ் இலக்கணம், Tamil grammar, தொல்காப்பியம், நன்னூல், TNPSC தமிழ், இலக்கணப் பிழை திருத்தி, யாப்பு, அணி, புணர்ச்சி, முறை">
-<link rel="canonical" href="https://tamililakkanam.netlify.app/lessons/71_yappu_adi_paavinam.html">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="ta_IN">
-<meta property="og:site_name" content="தமிழ் இலக்கணம்">
-<meta property="og:title" content="பாடம் 71: யாப்பிலக்கணம் — அடியும் பாவினங்களும் | தமிழ் இலக்கணம்">
-<meta property="og:description" content="சீர்களின் எண்ணிக்கையால் அடி குறளடி (2), சிந்தடி (3), அளவடி (4), நெடிலடி (5), கழிநெடிலடி (6+) என 5 வகைப்படும். பாவினங்கள் தாழிசை… — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
-<meta property="og:url" content="https://tamililakkanam.netlify.app/lessons/71_yappu_adi_paavinam.html">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="பாடம் 71: யாப்பிலக்கணம் — அடியும் பாவினங்களும் | தமிழ் இலக்கணம்">
-<meta name="twitter:description" content="சீர்களின் எண்ணிக்கையால் அடி குறளடி (2), சிந்தடி (3), அளவடி (4), நெடிலடி (5), கழிநெடிலடி (6+) என 5 வகைப்படும். பாவினங்கள் தாழிசை… — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
+<link rel="stylesheet" href="../lesson-v2.css">
+<style>
+  .ad-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.6rem;margin-top:.75rem}
+  .ad-card{border:1.5px solid var(--border);border-radius:12px;padding:.85rem;background:var(--bg);text-align:center}
+  .ad-card .nm{font-size:1.1rem;font-weight:800;color:var(--primary)}
+  .ad-card span{font-size:.86rem;color:var(--text-muted);font-weight:700}
+  .cls-item{border:1px solid var(--border);border-radius:10px;padding:.75rem 1rem;margin-bottom:.55rem;background:var(--bg)}
+  .cls-item.done{border-color:var(--success);background:color-mix(in srgb,var(--success-soft) 40%,var(--bg))}
+  .cls-btns{display:flex;flex-wrap:wrap;gap:.38rem;margin-top:.4rem}
+  .cls-btn{font-family:inherit;font-size:.82rem;font-weight:700;padding:.24rem .74rem;border-radius:999px;border:1.5px solid var(--border-strong);background:var(--surface);color:var(--text);cursor:pointer}
+  .cls-btn.ok{background:var(--success-soft);border-color:var(--success);color:var(--success)}
+  .cls-btn.bad{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .cls-fb{font-size:.85rem;font-weight:600;margin:.3rem 0 0;min-height:1.1em}
+</style>
 </head>
-<body>
+<body data-learner-level="school">
 <a href="#main-content" class="skip-link">முக்கிய உள்ளடக்கத்திற்குச் செல்</a>
+<header class="site-header"><div class="header-inner">
+  <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
+  <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
+  <nav class="main-nav" id="main-nav"><ul>
+    <li><a href="../index.html">முகப்பு</a></li><li><a href="../learn.html" class="active">பாடங்கள்</a></li>
+    <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li><li><a href="../ask-doubt.html">சந்தேகம்</a></li>
+    <li><a href="../tnpsc-tamil.html">TNPSC</a></li><li><a href="../glossary.html">அகராதி</a></li>
+    <li><a href="../sources.html">மூல நூல்கள்</a></li><li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
+  </ul></nav>
+  <div class="header-actions"><button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button></div>
+</div></header>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-    <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
-    <nav class="main-nav" id="main-nav" aria-label="முக்கிய வழிசெலுத்தல்">
-      <ul>
-        <li><a href="../index.html">முகப்பு</a></li>
-        <li><a href="../learn.html" class="active">பாடங்கள்</a></li>
-        <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li>
-        <li><a href="../ask-doubt.html">சந்தேகம்</a></li>
-        <li><a href="../tnpsc-tamil.html">TNPSC</a></li>
-        <li><a href="../glossary.html">அகராதி</a></li>
-        <li><a href="../sources.html">மூல நூல்கள்</a></li>
-        <li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button>
+<main id="main-content" class="container mt-2 mb-2"><div class="v2-wrap">
+  <nav class="breadcrumb"><a href="../index.html">முகப்பு</a> › <a href="../learn.html">பாடங்கள்</a> › <a href="../learn.html?category=yappu-ani">யாப்பும் அணியும்</a> › <span>பாடம் 71 (v2)</span></nav>
+
+  <header class="v2-hero">
+    <div class="card-top"><span class="chip num">பாடம் 71 · v2 ஊடாடும் பாடம்</span><span class="chip">யாப்பும் அணியும்</span><span class="chip gold">சுமார் 15 நிமிடம்</span></div>
+    <h1>யாப்பிலக்கணம் — அடியும் பாவினங்களும்!</h1>
+    <p><strong>இன்று நீங்கள் கற்பவை:</strong> சீர்களின் எண்ணிக்கையால் அமையும் <strong>5 அடிகள்</strong> (குறளடி, சிந்தடி, அளவடி, நெடிலடி, கழிநெடிலடி) மற்றும் <strong>3 பாவினங்கள்</strong> (தாழிசை, துறை, விருத்தம்).</p>
+    <div style="display:flex; gap:.6rem; flex-wrap:wrap;">
+      <button type="button" class="btn btn-outline btn-small" data-complete-lesson="71">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
+      <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
     </div>
-  </div>
-</header>
+  </header>
 
-<main id="main-content" class="container mt-2 mb-2">
-  <nav class="breadcrumb" aria-label="வழித்தடம்">
-    <a href="../index.html">முகப்பு</a> ›
-    <a href="../learn.html">பாடங்கள்</a> ›
-    <a href="../learn.html?category=yappu-ani">யாப்பும் அணியும்</a> ›
-    <span>பாடம் 71</span>
+  <div class="level-tabs" role="tablist">
+    <span class="lbl">உங்கள் நிலை:</span>
+    <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
+    <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; மேல்நிலை</button>
+    <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; உரை ஒப்பீடு</button>
+  </div>
+
+  <section class="v2-card">
+    <h2>1. ஐவகை அடிகள் &amp; மூவகைப் பாவினங்கள்</h2>
+    <div class="ad-grid">
+      <div class="ad-card"><div class="nm">குறளடி</div><span>2 சீர்கள்</span></div>
+      <div class="ad-card"><div class="nm">சிந்தடி</div><span>3 சீர்கள்</span></div>
+      <div class="ad-card"><div class="nm">அளவடி (நேரடி)</div><span>4 சீர்கள்</span></div>
+      <div class="ad-card"><div class="nm">நெடிலடி</div><span>5 சீர்கள்</span></div>
+      <div class="ad-card"><div class="nm">கழிநெடிலடி</div><span>6+ சீர்கள்</span></div>
+    </div>
+    <p style="margin-top:.75rem; font-size:.93rem;"><strong>3 பாவினங்கள்:</strong> ஒவ்வொரு பாவுக்கும் <strong>தாழிசை, துறை, விருத்தம்</strong> என மூன்று பாவினங்கள் உண்டு.</p>
+  </section>
+
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">2. அடிப் பெயர் பொருத்தும் விளையாட்டு</h2>
+      <span class="chip success" id="cls-score">சரி: 0 / 5</span>
+    </div>
+    <div id="classifier"></div>
+  </section>
+
+  <section class="v2-card v2-rule">
+    <h2>3. விதியை நீங்களே நிரப்புங்கள்</h2>
+    <p style="line-height:2.3;">
+      3 சீர்கள் கொண்ட வெண்பாவின் இறுதி அடி: <input type="text" class="blank-input" id="b1" placeholder="?" style="min-width:95px">.
+      4 சீர்கள் கொண்ட அடி: <input type="text" class="blank-input" id="b2" placeholder="?" style="min-width:95px">.
+      6+ சீர்கள் கொண்ட அடி: <input type="text" class="blank-input" id="b3" placeholder="?" style="min-width:125px">.
+      பாவினங்கள் மூன்று: தாழிசை, துறை, <input type="text" class="blank-input" id="b4" placeholder="?" style="min-width:100px">.
+    </p>
+    <div style="display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.45rem;">
+      <button type="button" class="btn btn-primary btn-small" id="check-blanks">விடையைச் சரிபார்க்க</button>
+      <button type="button" class="btn btn-ghost btn-small" id="reset-blanks">மீண்டும் முயல்க</button>
+    </div>
+    <p class="blank-fb" id="blank-fb" aria-live="polite"></p>
+    <script type="application/json" id="v2-blanks-data">[{"id":"b1","ans":["சிந்தடி"]},{"id":"b2","ans":["அளவடி","நேரடி"]},{"id":"b3","ans":["கழிநெடிலடி"]},{"id":"b4","ans":["விருத்தம்"]}]</script>
+
+    <details class="v2-details">
+      <summary>மூல நூல் பார்வை (தொல்காப்பியம் செய்யுளியல் &amp; தொன்னூல் விளக்கம்)</summary>
+      <p style="margin:.25rem 0 0; font-size:.9rem;">• <strong>தொல்காப்பியம் (பேராசிரியர் உரை):</strong> எழுத்து எண்ணிக்கையாலும் அடி வரையறுக்கப்படுகிறது.<br>• <strong>வீரமாமுனிவர் — தொன்னூல் விளக்கம் (யாப்பதிகாரம்) &amp; சமச்சீர் கல்வி:</strong> சீர்களின் எண்ணிக்கையால் 5 அடிகள் &amp; 3 பாவினங்கள்.</p>
+    </details>
+  </section>
+
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">4. ஊடாடும் பயிற்சி (வினாடிவினா)</h2>
+      <span class="chip success" id="quiz-score">மதிப்பெண்: 0 / 5</span>
+    </div>
+    <div id="quiz"></div>
+    <script type="application/json" id="v2-quiz-data">[
+      {"q":"திருக்குறளின் முதல் அடியில் (4 சீர்) உள்ள அடி வகை:","opts":["அளவடி","சிந்தடி","குறளடி"],"ans":0,"why":"4 சீர்கள் = அளவடி (நேரடி)."},
+      {"q":"திருக்குறளின் இரண்டாம் அடியில் (3 சீர்) உள்ள அடி வகை:","opts":["சிந்தடி","நெடிலடி","அளவடி"],"ans":0,"why":"3 சீர்கள் = சிந்தடி."},
+      {"q":"6 சீர்கள் கொண்ட கழிநெடிலடி எவ்வாறு அழைக்கப்படும்?","opts":["அறுசீர் விருத்தம்","குறளடி"],"ans":0,"why":"6 சீர் = கழிநெடிலடி."},
+      {"q":"பாவினங்களின் எண்ணிக்கை:","opts":["3 (தாழிசை, துறை, விருத்தம்)","4","5"],"ans":0,"why":"ஒவ்வொரு பாவுக்கும் 3 பாவினங்கள்."},
+      {"q":"2 சீர்கள் மட்டுமே கொண்ட அடி:","opts":["குறளடி","சிந்தடி","நெடிலடி"],"ans":0,"why":"2 சீர் = குறளடி."}
+    ]</script>
+  </section>
+
+  <nav class="lesson-nav-bar">
+    <a href="70_purapporul_pannirandu_thinaigal.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 70: புறப்பொருள் 12 திணைகள்</span></a>
+    <a href="72_ani_thanmai_uyarvu_theevagam_pirithumozhithal.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 72: பிற முக்கிய அணிகள்</span></a>
   </nav>
+</div></main>
 
-  <div class="lesson-layout">
-    <article>
-      <header class="lesson-header">
-        <div class="card-top" style="margin-bottom:0.65rem;">
-          <span class="chip num">பாடம் 71</span>
-          <span class="chip">யாப்பும் அணியும்</span>
-          <span class="chip gold">வகுப்பு 6–10</span>
-        </div>
-        <h1>யாப்பிலக்கணம் — அடியும் பாவினங்களும்</h1>
-        <div class="lesson-meta">
-          <span><strong>கற்றல் நிலை:</strong> நிலை 2 (வகுப்பு 6–10), நிலை 3 (வகுப்பு 11–12 &amp; போட்டித் தேர்வர்) &amp; நிலை 4 (ஆய்வு மாணவர்)</span>
-        </div>
-        <div style="margin-top:1rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-          <button type="button" class="btn btn-outline btn-small" data-complete-lesson="71">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
-          <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
-        </div>
-      </header>
+<footer class="site-footer"><div class="container"><div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+  <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2).</span>
+  <span><a href="../v1-backup/lessons/71_yappu_adi_paavinam.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
+</div></div></footer>
 
-      <p class="lesson-note">குறிப்பு: கீழே உள்ள கதை மற்றும் எடுத்துக்காட்டுகள் கற்பித்தல் நோக்கத்திற்கான கற்பனை எடுத்துக்காட்டுகள்; இவை இலக்கிய மேற்கோள்கள் அல்ல. விதிகள் மட்டுமே மூல நூல்களின் அடிப்படையில் அமைந்துள்ளன.</p>
-
-      <div class="lesson-content">
-        <section class="step" id="step-1">
-<h2>படி 1: ஆர்வமூட்டும் சூழல் (புதிர்)</h2>
-<blockquote>திருக்குறளில் 4 சீர், 3 சீர் என அடிகள் உள்ளன; ஆனால் கம்பராமாயணம், பாரதியார் பாடல்களில் 6 சீர், 8 சீர் கொண்ட நீண்ட அடிகளும் வருகின்றனவே! அடிகள் எத்தனை வகைப்படும்?</blockquote>
-</section>
-<section class="step" id="step-2">
-<h2>படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல் <em>(அமைப்பு மாதிரிகள்)</em></h2>
-<ul><li><strong>ஐவகை அடிகள்:</strong></li></ul>
-<ol><li><strong>குறளடி:</strong> 2 சீர்கள்</li><li><strong>சிந்தடி:</strong> 3 சீர்கள்</li><li><strong>அளவடி (நேரடி):</strong> 4 சீர்கள்</li><li><strong>நெடிலடி:</strong> 5 சீர்கள்</li><li><strong>கழிநெடிலடி:</strong> 6 அல்லது அதற்கு மேற்பட்ட சீர்கள்</li></ol>
-<ul><li><strong>பாவினங்கள் (3):</strong> <strong>தாழிசை, துறை, விருத்தம்</strong> (ஒவ்வொரு பாவுக்கும் 3 பாவினங்கள்).</li></ul>
-</section>
-<section class="step" id="step-3">
-<h2>படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</h2>
-<ul><li>சீர்களின் எண்ணிக்கையால் 5 அடிகள்; நால்வகைப் பாக்களின் வழித் தோன்றும் இசை வடிவங்களே தாழிசை, துறை, விருத்தம்.</li></ul>
-</section>
-<section class="step" id="step-4">
-<h2>படி 4: வழிகாட்டும் வினாக்கள்</h2>
-<ol><li>வெண்பாவின் கடைசி அடி (3 சீர்) எந்த அடி? (<strong>சிந்தடி</strong>).</li><li>4 சீர் கொண்ட அடிக்கு என்ன பெயர்? (<strong>அளவடி</strong>).</li></ol>
-</section>
-<section class="step step-rule" id="step-5">
-<h2>படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</h2>
-<blockquote><strong>கருத்தின் சாரம்:</strong> சீர்களின் எண்ணிக்கையால் அடி <strong>குறளடி (2), சிந்தடி (3), அளவடி (4), நெடிலடி (5), கழிநெடிலடி (6+)</strong> என 5 வகைப்படும். பாவினங்கள் <strong>தாழிசை, துறை, விருத்தம்</strong> என 3 ஆகும்.</blockquote>
-</section>
-<section class="step" id="step-6">
-<h2>படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல் <em>(கற்பனை)</em></h2>
-<ol><li>6 சீர்கள் கொண்ட கழிநெடிலடி <strong>அறுசீர் விருத்தமாக</strong> வரும்.</li></ol>
-</section>
-<section class="step step-source" id="step-7">
-<h2>படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</h2>
-<ul><li><strong>தொல்காப்பியம் (செய்யுளியல் — பேராசிரியர் உரை):</strong> அடி வகைகளும் எழுத்து எண்ணிக்கை அடிப்படையிலான அடி வரையறைகளும் <em>(நூற்பா எண் &amp; பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</li><li><strong>வீரமாமுனிவர் — தொன்னூல் விளக்கம் (யாப்பதிகாரம்) &amp; சமச்சீர் கல்வி:</strong> 5 அடிகள் &amp; 3 பாவினங்கள் <em>(பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</li><li><strong>நன்னூல்:</strong> யாப்பதிகாரம் இல்லை.</li></ul>
-<h3>சந்தேகத்திற்கு நூல் &amp; உரை ஒப்பீட்டுப் பார்வை</h3>
-<ul><li><strong>தொல்காப்பியம் (பேராசிரியர் உரை):</strong> எழுத்து எண்ணிக்கையாலும் அடி வரையறுக்கப்படுகிறது.</li><li><strong>பிற்கால யாப்பு &amp; சமச்சீர் கல்வி:</strong> சீர்களின் எண்ணிக்கையாலேயே (2, 3, 4, 5, 6+) 5 அடிகளாகக் கற்பிக்கப்படுகிறது.</li></ul>
-</section>
-<section class="step step-practice" id="step-8">
-<h2>படி 8: பயிற்சி, பயன்பாடு, படைப்பு</h2>
-<ul><li><strong>விளையாட்டுகள் &amp; படைப்பு:</strong> 5 அடிகளைப் பொருத்துதல் + 4-சீர் அளவடிப் பாடல் வரி எழுதுதல்.</li><li><strong>பதக்கம்:</strong> <em>'அடி–பாவின அறிஞர்'</em></li></ul>
-</section>
-      </div>
-
-      <nav class="lesson-nav-bar" aria-label="பாட வழிசெலுத்தல்">
-        <a href="70_purapporul_pannirandu_thinaigal.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 70: புறப்பொருள் 12 திணைகள் (தொல்காப்பியம் vs புறப்பொருள் வெண்பாமாலை மரபு)</span></a>
-        <a href="72_ani_thanmai_uyarvu_theevagam_pirithumozhithal.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 72: பிற முக்கிய அணிகள் (தன்மை, உயர்வு நவிற்சி, தீவகம், பிறிது மொழிதல், நிரல்நிறை)</span></a>
-      </nav>
-    </article>
-
-    <aside class="lesson-sidebar" aria-label="பாடத் துணைக் கருவிகள்">
-      <div class="sidebar-card">
-        <h4>இந்தப் பாடத்தின் படிகள்</h4>
-        <ul>
-          <li><a href="#step-1">படி 1: ஆர்வமூட்டும் சூழல்</a></li>
-<li><a href="#step-2">படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல்</a></li>
-<li><a href="#step-3">படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</a></li>
-<li><a href="#step-4">படி 4: வழிகாட்டும் வினாக்கள்</a></li>
-<li><a href="#step-5">படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</a></li>
-<li><a href="#step-6">படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல்</a></li>
-<li><a href="#step-7">படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</a></li>
-<li><a href="#step-8">படி 8: பயிற்சி, பயன்பாடு, படைப்பு</a></li>
-        </ul>
-      </div>
-      <div class="sidebar-card">
-        <h4>விரைவுக் கருவிகள்</h4>
-        <ul>
-          <li><a href="../grammar-checker.html">✍️ இலக்கணப் பிழை திருத்தி</a></li>
-          <li><a href="../ask-doubt.html">❓ சந்தேகத் தீர்ப்பகம்</a></li>
-          <li><a href="../glossary.html">📖 கலைச்சொல் அகராதி</a></li>
-          <li><a href="../sources.html">📚 மூல நூல் ஒப்பீடு</a></li>
-          <li><a href="../tnpsc-tamil.html">📝 TNPSC தேர்வுப் பயிற்சி</a></li>
-        </ul>
-      </div>
-      <div class="sidebar-card">
-        <h4>மூல நூல் ஆதாரங்கள்</h4>
-        <ul style="color:var(--text-muted); font-size:0.86rem;">
-          <li>தொல்காப்பியம் (இளம்பூரணர் / சேனாவரையர் / நச்சினார்க்கினியர் / பேராசிரியர் உரை)</li>
-          <li>நன்னூல் (ஆறுமுக நாவலர் உரை)</li>
-          <li>வீரமாமுனிவர் — தொன்னூல் விளக்கம்</li>
-          <li>தமிழ்நாடு அரசுப் பாடநூல் (சமச்சீர் கல்வி)</li>
-        </ul>
-      </div>
-    </aside>
-  </div>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-        <p>தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல்களின் அடிப்படையில் 80 தமிழ் இலக்கணப் பாடங்கள், பிழை திருத்தி மற்றும் TNPSC பயிற்சித் தளம்.</p>
-      </div>
-      <div class="footer-col">
-        <h4>கற்றல்</h4>
-        <ul>
-          <li><a href="../learn.html">அனைத்துப் பாடங்கள் (80)</a></li>
-          <li><a href="../learn.html?category=ezhuthu">எழுத்திலக்கணம்</a></li>
-          <li><a href="../learn.html?category=sol">சொல்லிலக்கணம்</a></li>
-          <li><a href="../learn.html?category=porul">பொருளிலக்கணம்</a></li>
-          <li><a href="../learn.html?category=yappu-ani">யாப்பும் அணியும்</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>கருவிகள்</h4>
-        <ul>
-          <li><a href="../grammar-checker.html">இலக்கணப் பிழை திருத்தி</a></li>
-          <li><a href="../ask-doubt.html">சந்தேகத் தீர்ப்பகம்</a></li>
-          <li><a href="../glossary.html">கலைச்சொல் அகராதி</a></li>
-          <li><a href="../tnpsc-tamil.html">TNPSC தமிழ் தேர்வுகள்</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>வளங்கள்</h4>
-        <ul>
-          <li><a href="../sources.html">மூல நூல் ஒப்பீடு</a></li>
-          <li><a href="../for-teachers.html">ஆசிரியர்கள் வழிகாட்டி</a></li>
-          <li><a href="../tnpsc/00_tnpsc_years_archive_index.html">TNPSC ஆண்டுத் தொகுப்பு</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம்.</span>
-      <span>கற்றல் தரவுகள் உங்கள் உலாவியில் மட்டுமே சேமிக்கப்படுகின்றன.</span>
-    </div>
-  </div>
-</footer>
-
-<script src="../site-config.js"></script>
-<script src="../app.js"></script>
-</body>
-</html>
+<script src="../site-config.js"></script><script src="../app.js"></script><script src="../lesson-v2.js"></script>
+<script>
+(() => {
+  const ITEMS = [
+    ['2 சீர்கள்','குறளடி'],['3 சீர்கள்','சிந்தடி'],['4 சீர்கள்','அளவடி'],['5 சீர்கள்','நெடிலடி'],['6+ சீர்கள்','கழிநெடிலடி']
+  ];
+  const OPTS=ITEMS.map(x=>x[1]);
+  const done=new Set(), box=document.getElementById('classifier'), sc=document.getElementById('cls-score');
+  ITEMS.forEach(([w,ans],idx)=>{
+    const d=document.createElement('div'); d.className='cls-item'; d.innerHTML=`<strong>${idx+1}. ${w} கொண்ட அடி:</strong>`;
+    const r=document.createElement('div'); r.className='cls-btns'; const fb=document.createElement('p'); fb.className='cls-fb';
+    OPTS.forEach(o=>{
+      const b=document.createElement('button'); b.type='button'; b.className='cls-btn'; b.textContent=o;
+      b.onclick=()=>{
+        [...r.children].forEach(c=>c.classList.remove('ok','bad'));
+        if(o===ans){b.classList.add('ok');d.classList.add('done');fb.textContent=`✅ சரி! ${ans}.`;fb.style.color='var(--success)';done.add(idx);sc.textContent=`சரி: ${done.size} / ${ITEMS.length}`;}
+        else{b.classList.add('bad');fb.textContent='❌ மீண்டும் முயலுங்கள்.';fb.style.color='var(--accent)';}
+      };
+      r.appendChild(b);
+    });
+    d.append(r,fb); box.appendChild(d);
+  });
+})();
+</script>
+</body></html>

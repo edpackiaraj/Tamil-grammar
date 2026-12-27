@@ -1,211 +1,185 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ta">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>பாடம் 19: ஆகுபெயர் | தமிழ் இலக்கணம்</title>
-<meta name="description" content="ஒன்றின் பெயர் தன்னைக் குறிக்காமல், தன்னோடு தொடர்புடைய மற்றொரு பொருளுக்குத் தொன்றுதொட்டு ஆகி வருவது ஆகுபெயர் எனப்படும். — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>பாடம் 19: ஆகுபெயர் (v2) | தமிழ் இலக்கணம்</title>
+<meta name="description" content="பொருள், இடம், காலம், சினை, பண்பு, தொழில் ஆகுபெயர்களும் தொல்காப்பியம் 114 (7 வகை) vs நன்னூல் 290 (16 வகை) ஒப்பீடும் ஊடாடும் விளையாட்டு &amp; வினாடிவினாவுடன்.">
+<meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;700&family=Mukta+Malar:wght@400;600;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
-<!-- SEO & Social Meta -->
-<meta name="robots" content="index, follow">
-<meta name="author" content="Edward Packiaraj S">
-<meta name="keywords" content="தமிழ் இலக்கணம், Tamil grammar, தொல்காப்பியம், நன்னூல், TNPSC தமிழ், இலக்கணப் பிழை திருத்தி, யாப்பு, அணி, புணர்ச்சி, முறை">
-<link rel="canonical" href="https://tamililakkanam.netlify.app/lessons/19_aagupeyar.html">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="ta_IN">
-<meta property="og:site_name" content="தமிழ் இலக்கணம்">
-<meta property="og:title" content="பாடம் 19: ஆகுபெயர் | தமிழ் இலக்கணம்">
-<meta property="og:description" content="ஒன்றின் பெயர் தன்னைக் குறிக்காமல், தன்னோடு தொடர்புடைய மற்றொரு பொருளுக்குத் தொன்றுதொட்டு ஆகி வருவது ஆகுபெயர் எனப்படும். — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
-<meta property="og:url" content="https://tamililakkanam.netlify.app/lessons/19_aagupeyar.html">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="பாடம் 19: ஆகுபெயர் | தமிழ் இலக்கணம்">
-<meta name="twitter:description" content="ஒன்றின் பெயர் தன்னைக் குறிக்காமல், தன்னோடு தொடர்புடைய மற்றொரு பொருளுக்குத் தொன்றுதொட்டு ஆகி வருவது ஆகுபெயர் எனப்படும். — 8-படி எளிய முறையில் தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல் ஆதாரங்களுடன்.">
+<link rel="stylesheet" href="../lesson-v2.css">
+<style>
+  .ag-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:.6rem;margin-top:.75rem}
+  .ag-card{border:1.5px solid var(--border);border-radius:12px;padding:.8rem;background:var(--bg);cursor:pointer;transition:.16s;text-align:left}
+  .ag-card:hover,.ag-card.active{border-color:var(--primary);background:var(--primary-soft,var(--surface))}
+  .ag-card strong{display:block;font-size:.98rem}
+  .ag-card span{font-size:.82rem;color:var(--text-muted)}
+  .ag-det{margin-top:.8rem;padding:1rem;border-radius:12px;border:1.5px solid var(--primary);background:var(--bg);line-height:1.7}
+  .cls-item{border:1px solid var(--border);border-radius:10px;padding:.75rem 1rem;margin-bottom:.55rem;background:var(--bg)}
+  .cls-item.done{border-color:var(--success);background:color-mix(in srgb,var(--success-soft) 40%,var(--bg))}
+  .cls-btns{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.4rem}
+  .cls-btn{font-family:inherit;font-size:.8rem;font-weight:700;padding:.24rem .68rem;border-radius:999px;border:1.5px solid var(--border-strong);background:var(--surface);color:var(--text);cursor:pointer}
+  .cls-btn.ok{background:var(--success-soft);border-color:var(--success);color:var(--success)}
+  .cls-btn.bad{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .cls-fb{font-size:.85rem;font-weight:600;margin:.3rem 0 0;min-height:1.1em}
+  .story-box{background:var(--primary-soft,var(--bg));border-left:4px solid var(--primary);border-radius:10px;padding:.9rem 1.05rem;margin:.75rem 0;line-height:1.75}
+</style>
 </head>
-<body>
+<body data-learner-level="school">
 <a href="#main-content" class="skip-link">முக்கிய உள்ளடக்கத்திற்குச் செல்</a>
+<header class="site-header"><div class="header-inner">
+  <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
+  <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
+  <nav class="main-nav" id="main-nav"><ul>
+    <li><a href="../index.html">முகப்பு</a></li><li><a href="../learn.html" class="active">பாடங்கள்</a></li>
+    <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li><li><a href="../ask-doubt.html">சந்தேகம்</a></li>
+    <li><a href="../tnpsc-tamil.html">TNPSC</a></li><li><a href="../glossary.html">அகராதி</a></li>
+    <li><a href="../sources.html">மூல நூல்கள்</a></li><li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
+  </ul></nav>
+  <div class="header-actions"><button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button></div>
+</div></header>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-    <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
-    <nav class="main-nav" id="main-nav" aria-label="முக்கிய வழிசெலுத்தல்">
-      <ul>
-        <li><a href="../index.html">முகப்பு</a></li>
-        <li><a href="../learn.html" class="active">பாடங்கள்</a></li>
-        <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li>
-        <li><a href="../ask-doubt.html">சந்தேகம்</a></li>
-        <li><a href="../tnpsc-tamil.html">TNPSC</a></li>
-        <li><a href="../glossary.html">அகராதி</a></li>
-        <li><a href="../sources.html">மூல நூல்கள்</a></li>
-        <li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button>
+<main id="main-content" class="container mt-2 mb-2"><div class="v2-wrap">
+  <nav class="breadcrumb"><a href="../index.html">முகப்பு</a> › <a href="../learn.html">பாடங்கள்</a> › <a href="../learn.html?category=school">பள்ளி (வகுப்பு 6–10)</a> › <span>பாடம் 19 (v2)</span></nav>
+
+  <header class="v2-hero">
+    <div class="card-top"><span class="chip num">பாடம் 19 · v2 ஊடாடும் பாடம்</span><span class="chip">வகுப்பு 6–12 &amp; TNPSC</span><span class="chip gold">சுமார் 15 நிமிடம்</span></div>
+    <h1>ஆகுபெயர் — ஒரு பெயர் மற்றொன்றுக்கு ஆகி வருதல்!</h1>
+    <p><strong>இன்று நீங்கள் கற்பவை:</strong> 6 அடிப்படை ஆகுபெயர்கள், கருவி–கருத்தாவாகுபெயர், மற்றும் <strong>தொல்காப்பியம் (7 வகை) vs நன்னூல் (16 வகை)</strong> ஒப்பீடு.</p>
+    <div class="story-box">
+      <strong>புதிர் <em>(கற்பனை)</em>:</strong> <em>“இன்று நம் <strong>ஊர்</strong> மகிழ்ச்சியில் ஆழ்ந்துள்ளது! அம்மா <strong>வெற்றிலை</strong> நட்டு வைத்துள்ளார்கள்! ஆசிரியர் <strong>திருக்குறள்</strong> படித்தார்!”</em> — மண்ணுக்கு மகிழ்ச்சி வருமா? இலையை நட்டால் செடி வளருமா?
     </div>
-  </div>
-</header>
+    <div style="display:flex; gap:.6rem; flex-wrap:wrap;">
+      <button type="button" class="btn btn-outline btn-small" data-complete-lesson="19">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
+      <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
+    </div>
+  </header>
 
-<main id="main-content" class="container mt-2 mb-2">
-  <nav class="breadcrumb" aria-label="வழித்தடம்">
-    <a href="../index.html">முகப்பு</a> ›
-    <a href="../learn.html">பாடங்கள்</a> ›
-    <a href="../learn.html?category=sol">சொல்லிலக்கணம்</a> ›
-    <span>பாடம் 19</span>
+  <div class="level-tabs" role="tablist">
+    <span class="lbl">உங்கள் நிலை:</span>
+    <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
+    <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; மேல்நிலை</button>
+    <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; உரை ஒப்பீடு</button>
+  </div>
+
+  <!-- 1. ஆகுபெயர் ஆய்வகம் -->
+  <section class="v2-card">
+    <h2>1. ஆகுபெயர் ஊடாடும் ஆய்வகம் <span class="chip">கற்பனை எடுத்துக்காட்டுகள்</span></h2>
+    <div class="ag-grid" id="ag-grid"></div>
+    <div class="ag-det" id="ag-det" aria-live="polite"></div>
+  </section>
+
+  <!-- 2. வகைப்பாடு விளையாட்டு -->
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">2. எவ்வகை ஆகுபெயர்? கண்டறியுங்கள்!</h2>
+      <span class="chip success" id="cls-score">சரி: 0 / 8</span>
+    </div>
+    <div id="classifier"></div>
+  </section>
+
+  <!-- 3. நிரப்பும் விதிப் பெட்டிகள் -->
+  <section class="v2-card v2-rule">
+    <h2>3. விதியை நீங்களே நிரப்புங்கள்</h2>
+    <p style="line-height:2.3;">
+      “இந்தியா வென்றது” என்பது <input type="text" class="blank-input" id="b1" placeholder="?" style="min-width:130px">.
+      “வெற்றிலை நட்டான்” என்பது <input type="text" class="blank-input" id="b2" placeholder="?" style="min-width:130px">.
+      தொல்காப்பியம் 114-இன்படி ஆகுபெயர் <input type="text" class="blank-input" id="b3" placeholder="?" style="min-width:65px"> வகைப்படும்.
+      நன்னூல் 290-இன்படி ஆகுபெயர் <input type="text" class="blank-input" id="b4" placeholder="?" style="min-width:65px"> வகைப்படும்.
+    </p>
+    <div style="display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.45rem;">
+      <button type="button" class="btn btn-primary btn-small" id="check-blanks">விடையைச் சரிபார்க்க</button>
+      <button type="button" class="btn btn-ghost btn-small" id="reset-blanks">மீண்டும் முயல்க</button>
+    </div>
+    <p class="blank-fb" id="blank-fb" aria-live="polite"></p>
+    <script type="application/json" id="v2-blanks-data">[{"id":"b1","ans":["இடவாகுபெயர்","இட ஆகுபெயர்"]},{"id":"b2","ans":["சினையாகுபெயர்","சினை ஆகுபெயர்"]},{"id":"b3","ans":["7","ஏழு"]},{"id":"b4","ans":["16","பதினாறு"]}]</script>
+
+    <details class="v2-details">
+      <summary>மூல நூற்பாச் சான்றுகள் (தொல்காப்பியம் 114 &amp; நன்னூல் 290)</summary>
+      <blockquote>“முதலிற் கூறுஞ் சினையறி கிளவியும் / சினையிற் கூறு முதலறி கிளவியும் / பிறந்தவழிக் கூறலும் பண்புகொள் பெயரும் / இயன்றது மொழிதலும் இருபெய ரொட்டும் / வினைமுத லுரைக்குங் கிளவியொடு தொகைஇ / அனைய மர பினவே ஆகுபெயர்க் கிளவி”</blockquote>
+      <p style="margin:.35rem 0 .6rem; font-size:.9rem;">— <strong>தொல்காப்பியம்</strong>, சொல்லதிகாரம், வேற்றுமை மயங்கியல் 114 (சேனாவரையர் உரை — 7 வகைகள்; பக்கம்: சரிபார்க்க வேண்டும்).</p>
+      <blockquote>“பொருள்முதல் ஆறோடு அளவைசொல் தானி / கருவி காரியம் கருத்தன் ஆதியுள் / ஒன்றன் பெயரான் அதற்கியை பிறிதைத் / தொன்முறை உரைப்பன ஆகுபெயரே”</blockquote>
+      <p style="margin:.35rem 0 0; font-size:.9rem;">— <strong>நன்னூல்</strong>, சொல்லதிகாரம், பெயரியல் 290 (ஆறுமுக நாவலர் உரை — 16 வகைகள்; பக்கம்: சரிபார்க்க வேண்டும்).</p>
+    </details>
+  </section>
+
+  <!-- 4. வினாடிவினா -->
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">4. ஊடாடும் பயிற்சி (வினாடிவினா)</h2>
+      <span class="chip success" id="quiz-score">மதிப்பெண்: 0 / 5</span>
+    </div>
+    <div id="quiz"></div>
+    <script type="application/json" id="v2-quiz-data">[
+      {"q":"“வானொலி கேட்டான்” என்பது எவ்வகை ஆகுபெயர்?","opts":["கருவியாகுபெயர்","கருத்தாவாகுபெயர்","காலவாகுபெயர்"],"ans":0,"why":"கருவியின் (வானொலி) பெயர் அதன் ஒலிபரப்புக்கு ஆகி வந்தது."},
+      {"q":"“கம்பர் படித்தார்” என்பது:","opts":["பொருளாகுபெயர்","கருத்தாவாகுபெயர்","தொழிலாகுபெயர்"],"ans":1,"why":"நூலை இயற்றிய கருத்தாவின் (கம்பர்) பெயர் அவர் நூலுக்கு ஆகி வந்தது."},
+      {"q":"“வற்றல் தின்றான்” என்பது எவ்வகை ஆகுபெயர்?","opts":["பண்பாகுபெயர்","தொழிலாகுபெயர்","சினையாகுபெயர்"],"ans":1,"why":"வற்றுதல் என்ற தொழிலின் பெயர் வற்றிய உணவுக்கு ஆகி வந்தது."},
+      {"q":"“திசம்பர் பூத்தது” என்பது:","opts":["இடவாகுபெயர்","காலவாகுபெயர்","பொருளாகுபெயர்"],"ans":1,"why":"மாதம் (காலம்) அப்பருவத்துப் பூவிற்கு ஆகி வந்தது."},
+      {"q":"தொல்காப்பியம் 114 vs நன்னூல் 290 கூறும் ஆகுபெயர் எண்ணிக்கை:","opts":["5 vs 10","7 vs 16","6 vs 12"],"ans":1,"why":"தொல்காப்பியர் அடிப்படை 7 வகையும், நன்னூலார் விரிவான 16 வகையும் கூறுவர்."}
+    ]</script>
+  </section>
+
+  <nav class="lesson-nav-bar">
+    <a href="18_vazhu_vazhuvamaidhi.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 18: வழுவும் வழுவமைதியும்</span></a>
+    <a href="20_ani_tharkuripetram_uruvagam.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 20: தற்குறிப்பேற்றம் &amp; உருவகம்</span></a>
   </nav>
+</div></main>
 
-  <div class="lesson-layout">
-    <article>
-      <header class="lesson-header">
-        <div class="card-top" style="margin-bottom:0.65rem;">
-          <span class="chip num">பாடம் 19</span>
-          <span class="chip">சொல்லிலக்கணம்</span>
-          <span class="chip gold">வகுப்பு 6–10</span>
-        </div>
-        <h1>ஆகுபெயர்</h1>
-        <div class="lesson-meta">
-          <span><strong>கற்றல் நிலை:</strong> நிலை 2 (வகுப்பு 6–10), நிலை 3 (வகுப்பு 11–12 &amp; போட்டித் தேர்வர்) &amp; நிலை 4 (ஆய்வு மாணவர்)</span>
-        </div>
-        <div style="margin-top:1rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-          <button type="button" class="btn btn-outline btn-small" data-complete-lesson="19">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
-          <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
-        </div>
-      </header>
+<footer class="site-footer"><div class="container"><div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+  <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2).</span>
+  <span><a href="../v1-backup/lessons/19_aagupeyar.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
+</div></div></footer>
 
-      <p class="lesson-note">குறிப்பு: கீழே உள்ள கதை மற்றும் எடுத்துக்காட்டுகள் கற்பித்தல் நோக்கத்திற்கான கற்பனை எடுத்துக்காட்டுகள்; இவை இலக்கிய மேற்கோள்கள் அல்ல. விதிகள் மட்டுமே மூல நூல்களின் அடிப்படையில் அமைந்துள்ளன.</p>
+<script src="../site-config.js"></script><script src="../app.js"></script><script src="../lesson-v2.js"></script>
+<script>
+(() => {
+  const AG = [
+    {n:'பொருளாகுபெயர்', ex:'மல்லிகை சூடினாள் · புளி தின்றான்', why:'முதல் பொருளின் (கொடி/மரம்) பெயர் அதன் பகுதிக்கு (பூ/பழம்) ஆகி வந்தது.'},
+    {n:'இடவாகுபெயர்', ex:'இந்தியா வென்றது · ஊர் மகிழ்ந்தது', why:'இடத்தின் பெயர் அவ்விடத்து வாழும் மனிதர்களுக்கு ஆகி வந்தது.'},
+    {n:'காலவாகுபெயர்', ex:'திசம்பர் பூத்தது · கார் அறுத்தான்', why:'காலத்தின் பெயர் அக்காலத்து விளையும் பொருளுக்கு ஆகி வந்தது.'},
+    {n:'சினையாகுபெயர்', ex:'வெற்றிலை நட்டான் · தலைக்கு 100 ரூபாய்', why:'உறுப்பின் (சினை) பெயர் முழுப் பொருளுக்கு (கொடி/மனிதன்) ஆகி வந்தது.'},
+    {n:'பண்பாகுபெயர்', ex:'வெள்ளை அடித்தான் · இனிப்பு தின்றான்', why:'பண்பின் பெயர் அப்பண்பு கொண்ட பொருளுக்கு ஆகி வந்தது.'},
+    {n:'தொழிலாகுபெயர்', ex:'வற்றல் தின்றான் · பொங்கல் உண்டான்', why:'தொழிலின் பெயர் அத்தொழிலால் ஆன உணவுக்கு ஆகி வந்தது.'},
+    {n:'கருவியாகுபெயர்', ex:'வானொலி கேட்டான் · குழல் கேட்டான்', why:'கருவியின் பெயர் அதன் ஒலி/செயலுக்கு ஆகி வந்தது.'},
+    {n:'கருத்தாவாகுபெயர்', ex:'கம்பர் படித்தார் · திருவள்ளுவரைக் கற்றான்', why:'நூலாசிரியரின் பெயர் அவர் இயற்றிய நூலுக்கு ஆகி வந்தது.'}
+  ];
+  const grid=document.getElementById('ag-grid'), det=document.getElementById('ag-det');
+  function show(i){
+    const a=AG[i];
+    document.querySelectorAll('.ag-card').forEach((c,ci)=>c.classList.toggle('active',ci===i));
+    det.innerHTML=`<strong>${a.n}</strong><br><strong>எடுத்துக்காட்டு:</strong> ${a.ex}<br><strong>விளக்கம்:</strong> ${a.why}`;
+  }
+  AG.forEach((a,i)=>{const b=document.createElement('button');b.type='button';b.className='ag-card';b.innerHTML=`<strong>${a.n}</strong><span>${a.ex.split('·')[0]}</span>`;b.onclick=()=>show(i);grid.appendChild(b);});
+  show(0);
 
-      <div class="lesson-content">
-        <section class="step" id="step-1">
-<h2>படி 1: ஆர்வமூட்டும் சூழல் (கதை / புதிர்)</h2>
-<blockquote><em>&quot;இன்று நம் <strong>ஊர்</strong> மகிழ்ச்சியில் ஆழ்ந்துள்ளது! அம்மா <strong>வெற்றிலை</strong> நட்டு வைத்துள்ளார்கள்! ஆசிரியர் <strong>திருக்குறள்</strong> படித்தார்!&quot;</em> — மண்ணுக்கும் கட்டிடத்துக்கும் மகிழ்ச்சி வருமா? இலையை நட்டால் செடி வளருமா?</blockquote>
-</section>
-<section class="step" id="step-2">
-<h2>படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல் <em>(கற்பனை)</em></h2>
-<ol><li><strong>மல்லிகை</strong> சூடினாள் (பொருள் → பூ)</li><li><strong>இந்தியா</strong> வென்றது (இடம் → வீரர்கள்)</li><li><strong>திசம்பர்</strong> பூத்தது (காலம் → பூ)</li><li><strong>வெற்றிலை</strong> நட்டான் (சினை → கொடி)</li><li><strong>வெள்ளை</strong> அடித்தான் (பண்பு → சுண்ணாம்பு)</li><li><strong>வற்றல்</strong> தின்றான் (தொழில் → உணவு)</li></ol>
-</section>
-<section class="step" id="step-3">
-<h2>படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</h2>
-<ul><li>ஒரு சொல் தன் நேரடிப் பொருளைக் குறிக்காமல், அதனோடு தொடர்புடைய மற்றொரு பொருளுக்குப் பெயராக மாறி வந்துள்ளது.</li></ul>
-</section>
-<section class="step" id="step-4">
-<h2>படி 4: வழிகாட்டும் வினாக்கள்</h2>
-<ol><li><em>&quot;புளி தின்றான்&quot;</em> என்பதில் நாம் உண்பது மரத்தையா, பழத்தையா?</li><li><em>&quot;கிலோ என்ன விலை?&quot;</em> போன்ற அளவைப் பெயர்களும் ஆகுபெயராகுமா?</li><li>இது தொன்றுதொட்டு வழங்கி வரும் மரபா?</li></ol>
-</section>
-<section class="step step-rule" id="step-5">
-<h2>படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</h2>
-<blockquote><strong>கருத்தின் சாரம்:</strong> ஒன்றின் பெயர் தன்னைக் குறிக்காமல், தன்னோடு தொடர்புடைய மற்றொரு பொருளுக்குத் தொன்றுதொட்டு ஆகி வருவது <strong>ஆகுபெயர்</strong> எனப்படும்.</blockquote>
-</section>
-<section class="step" id="step-6">
-<h2>படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல் <em>(கற்பனை)</em></h2>
-<ol><li><em>&quot;வானொலி கேட்டான்&quot;</em> (கருவியாகுபெயர்).</li><li><em>&quot;கம்பர் படித்தார்&quot;</em> (கருத்தாவாகுபெயர்).</li><li><em>&quot;பொற்றொடி வந்தாள்&quot;</em> — தொல்காப்பியர் இதை ஆகுபெயராகவும் (இருபெயரொட்டு), நன்னூலார் அன்மொழித்தொகையாகவும் பகுப்பர்.</li></ol>
-</section>
-<section class="step step-source" id="step-7">
-<h2>படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</h2>
-<ul><li>**தொல்காப்பியம் — சொல்லதிகாரம், வேற்றுமை மயங்கியல் 114 <em>(சேனாவரையர் உரை — <code>tamilvu.org</code>)</em>:**  </li></ul>
-<blockquote><em>&quot;முதலிற் கூறுஞ் சினையறி கிளவியும் / சினையிற் கூறு முதலறி கிளவியும் / பிறந்தவழிக் கூறலும் பண்புகொள் பெயரும் / இயன்றது மொழிதலும் இருபெய ரொட்டும் / வினைமுத லுரைக்குங் கிளவியொடு தொகைஇ / அனைய மர பினவே ஆகுபெயர்க் கிளவி&quot;</em></blockquote>
-<p><em>(சேனாவரையர் உரை: &quot;ஒன்றன் பெயர் ஒன்றற்காதல்&quot;; 7 வகைகள். பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</p>
-<ul><li>**நன்னூல் — சொல்லதிகாரம், பெயரியல் 290 <em>(ஆறுமுக நாவலர் உரை — <code>tamilvu.org</code>)</em>:**  </li></ul>
-<blockquote><em>&quot;பொருள்முதல் ஆறோடு அளவைசொல் தானி / கருவி காரியம் கருத்தன் ஆதியுள் / ஒன்றன் பெயரான் அதற்கியை பிறிதைத் / தொன்முறை உரைப்பன ஆகுபெயரே&quot;</em></blockquote>
-<p><em>(16 வகைகள். பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</p>
-<ul><li><strong>வீரமாமுனிவர் நூல்கள் &amp; சமச்சீர் கல்வி:</strong> <strong>சரிபார்க்க வேண்டும்</strong>.</li></ul>
-<h3>சந்தேகத்திற்கு நூல் &amp; உரை ஒப்பீட்டுப் பார்வை</h3>
-<ul><li><strong>தொல்காப்பியம் (114):</strong> அடிப்படை <strong>7</strong> வகை ஆகுபெயர்கள்.</li><li><strong>நன்னூல் (290):</strong> அளவை (4), தானி, கருவி, காரியம், கருத்தன் சேர்த்து <strong>16</strong> வகை ஆகுபெயர்கள்.</li></ul>
-</section>
-<section class="step step-practice" id="step-8">
-<h2>படி 8: பயிற்சி, பயன்பாடு, படைப்பு</h2>
-<ul><li><strong>விளையாட்டுகள் &amp; படைப்பு:</strong> ஆகுபெயர் வகை கண்டறிதல் + அன்றாடம் பேசும் 3 ஆகுபெயர் வாக்கியங்கள் எழுதுதல்.</li><li><strong>பதக்கம்:</strong> <em>'பொருள் நுட்பர்'</em></li><li><strong>அடுத்த பாடப் புதிர்:</strong> <em>&quot;வானவில் என்ற கொடியை வானம் ஏற்றியது — இயற்கையின் மீது கற்பனையை ஏற்றுவது என்ன அணி?&quot;</em></li></ul>
-</section>
-      </div>
-
-      <nav class="lesson-nav-bar" aria-label="பாட வழிசெலுத்தல்">
-        <a href="18_vazhu_vazhuvamaidhi.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 18: வழுவும் வழுவமைதியும்</span></a>
-        <a href="20_ani_tharkuripetram_uruvagam.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 20: அணியிலக்கணம் — தற்குறிப்பேற்றவணியும் உருவகமும்</span></a>
-      </nav>
-    </article>
-
-    <aside class="lesson-sidebar" aria-label="பாடத் துணைக் கருவிகள்">
-      <div class="sidebar-card">
-        <h4>இந்தப் பாடத்தின் படிகள்</h4>
-        <ul>
-          <li><a href="#step-1">படி 1: ஆர்வமூட்டும் சூழல்</a></li>
-<li><a href="#step-2">படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல்</a></li>
-<li><a href="#step-3">படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</a></li>
-<li><a href="#step-4">படி 4: வழிகாட்டும் வினாக்கள்</a></li>
-<li><a href="#step-5">படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</a></li>
-<li><a href="#step-6">படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல்</a></li>
-<li><a href="#step-7">படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</a></li>
-<li><a href="#step-8">படி 8: பயிற்சி, பயன்பாடு, படைப்பு</a></li>
-        </ul>
-      </div>
-      <div class="sidebar-card">
-        <h4>விரைவுக் கருவிகள்</h4>
-        <ul>
-          <li><a href="../grammar-checker.html">✍️ இலக்கணப் பிழை திருத்தி</a></li>
-          <li><a href="../ask-doubt.html">❓ சந்தேகத் தீர்ப்பகம்</a></li>
-          <li><a href="../glossary.html">📖 கலைச்சொல் அகராதி</a></li>
-          <li><a href="../sources.html">📚 மூல நூல் ஒப்பீடு</a></li>
-          <li><a href="../tnpsc-tamil.html">📝 TNPSC தேர்வுப் பயிற்சி</a></li>
-        </ul>
-      </div>
-      <div class="sidebar-card">
-        <h4>மூல நூல் ஆதாரங்கள்</h4>
-        <ul style="color:var(--text-muted); font-size:0.86rem;">
-          <li>தொல்காப்பியம் (இளம்பூரணர் / சேனாவரையர் / நச்சினார்க்கினியர் / பேராசிரியர் உரை)</li>
-          <li>நன்னூல் (ஆறுமுக நாவலர் உரை)</li>
-          <li>வீரமாமுனிவர் — தொன்னூல் விளக்கம்</li>
-          <li>தமிழ்நாடு அரசுப் பாடநூல் (சமச்சீர் கல்வி)</li>
-        </ul>
-      </div>
-    </aside>
-  </div>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-        <p>தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல்களின் அடிப்படையில் 80 தமிழ் இலக்கணப் பாடங்கள், பிழை திருத்தி மற்றும் TNPSC பயிற்சித் தளம்.</p>
-      </div>
-      <div class="footer-col">
-        <h4>கற்றல்</h4>
-        <ul>
-          <li><a href="../learn.html">அனைத்துப் பாடங்கள் (80)</a></li>
-          <li><a href="../learn.html?category=ezhuthu">எழுத்திலக்கணம்</a></li>
-          <li><a href="../learn.html?category=sol">சொல்லிலக்கணம்</a></li>
-          <li><a href="../learn.html?category=porul">பொருளிலக்கணம்</a></li>
-          <li><a href="../learn.html?category=yappu-ani">யாப்பும் அணியும்</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>கருவிகள்</h4>
-        <ul>
-          <li><a href="../grammar-checker.html">இலக்கணப் பிழை திருத்தி</a></li>
-          <li><a href="../ask-doubt.html">சந்தேகத் தீர்ப்பகம்</a></li>
-          <li><a href="../glossary.html">கலைச்சொல் அகராதி</a></li>
-          <li><a href="../tnpsc-tamil.html">TNPSC தமிழ் தேர்வுகள்</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>வளங்கள்</h4>
-        <ul>
-          <li><a href="../sources.html">மூல நூல் ஒப்பீடு</a></li>
-          <li><a href="../for-teachers.html">ஆசிரியர்கள் வழிகாட்டி</a></li>
-          <li><a href="../tnpsc/00_tnpsc_years_archive_index.html">TNPSC ஆண்டுத் தொகுப்பு</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம்.</span>
-      <span>கற்றல் தரவுகள் உங்கள் உலாவியில் மட்டுமே சேமிக்கப்படுகின்றன.</span>
-    </div>
-  </div>
-</footer>
-
-<script src="../site-config.js"></script>
-<script src="../app.js"></script>
-</body>
-</html>
+  const ITEMS = [
+    ['மல்லிகை சூடினாள்','பொருளாகுபெயர்',['பொருளாகுபெயர்','சினையாகுபெயர்','இடவாகுபெயர்']],
+    ['இந்தியா வென்றது','இடவாகுபெயர்',['காலவாகுபெயர்','இடவாகுபெயர்','பண்பாகுபெயர்']],
+    ['திசம்பர் பூத்தது','காலவாகுபெயர்',['காலவாகுபெயர்','தொழிலாகுபெயர்','பொருளாகுபெயர்']],
+    ['வெற்றிலை நட்டான்','சினையாகுபெயர்',['பொருளாகுபெயர்','சினையாகுபெயர்','கருவியாகுபெயர்']],
+    ['வெள்ளை அடித்தான்','பண்பாகுபெயர்',['பண்பாகுபெயர்','தொழிலாகுபெயர்','காலவாகுபெயர்']],
+    ['வற்றல் தின்றான்','தொழிலாகுபெயர்',['இடவாகுபெயர்','தொழிலாகுபெயர்','பொருளாகுபெயர்']],
+    ['வானொலி கேட்டான்','கருவியாகுபெயர்',['கருவியாகுபெயர்','கருத்தாவாகுபெயர்','பண்பாகுபெயர்']],
+    ['கம்பர் படித்தார்','கருத்தாவாகுபெயர்',['கருவியாகுபெயர்','கருத்தாவாகுபெயர்','இடவாகுபெயர்']]
+  ];
+  const done=new Set(), box=document.getElementById('classifier'), sc=document.getElementById('cls-score');
+  ITEMS.forEach(([w,ans,opts],idx)=>{
+    const d=document.createElement('div'); d.className='cls-item'; d.innerHTML=`<strong>${idx+1}. “${w}”</strong>`;
+    const r=document.createElement('div'); r.className='cls-btns'; const fb=document.createElement('p'); fb.className='cls-fb';
+    opts.forEach(o=>{
+      const b=document.createElement('button'); b.type='button'; b.className='cls-btn'; b.textContent=o;
+      b.onclick=()=>{
+        [...r.children].forEach(c=>c.classList.remove('ok','bad'));
+        if(o===ans){b.classList.add('ok');d.classList.add('done');fb.textContent=`✅ சரி! ${ans}.`;fb.style.color='var(--success)';done.add(idx);sc.textContent=`சரி: ${done.size} / ${ITEMS.length}`;}
+        else{b.classList.add('bad');fb.textContent='❌ மீண்டும் முயலுங்கள்.';fb.style.color='var(--accent)';}
+      };
+      r.appendChild(b);
+    });
+    d.append(r,fb); box.appendChild(d);
+  });
+})();
+</script>
+</body></html>
