@@ -3,4 +3,4 @@ Allow: /
 Disallow: /apps-script/
 Disallow: /scratch/
 
-Sitemap: https://edpackiaraj.github.io/Tamil-grammar/sitemap.xml
+Sitemap: https://tamililakkanam.netlify.app/sitemap.xml
