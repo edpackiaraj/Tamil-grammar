@@ -9,7 +9,7 @@ window.SITE_CONFIG = {
 
   // Google Analytics 4 Measurement ID (எ.கா: 'G-XXXXXXXXXX')
   // GA4 கணக்கில் இருந்து கிடைக்கும் ID-ஐ இங்கே ஒட்டினால் அனைத்துப் பக்கங்களிலும் தானாக இயங்கும்.
-  gaMeasurementId: '',
+  gaMeasurementId: 'G-X5YDNFLXLV',
 
   // எ.கா: 'https://script.google.com/macros/s/AKfycb.../exec'
   appsScriptUrl: '',
