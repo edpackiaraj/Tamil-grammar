@@ -3,149 +3,171 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>பாடம் 36: பொருள்கோள் (செய்யுளில் பொருள் கொள்ளும் முறைகள்) (v2) | தமிழ் இலக்கணம்</title>
-<meta name="description" content="பொருள்கோள் (செய்யுளில் பொருள் கொள்ளும் முறைகள்) — 8-படி எளிய கற்றல், நிலைக்கேற்ற விளக்கம், மூல நூல் ஒப்பீடு மற்றும் ஊடாடும் பயிற்சி.">
+<title>பாடம் 36: பொருள்கோள் (எண்வகை) (v2) | தமிழ் இலக்கணம்</title>
+<meta name="description" content="யாற்றுநீர், மொழிமாற்று, நிரல்நிறை, விற்பூட்டு, தாப்பிசை, அளைமறிபாப்பு, கொண்டுகூட்டு, அடிமறி மாற்று — தொல்காப்பியம் 4 vs நன்னூல் 8 &amp; வினாடிவினா.">
 <meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../lesson-v2.css">
+<style>
+  .pk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:.55rem;margin-top:.75rem}
+  .pk-card{border:1.5px solid var(--border);border-radius:10px;padding:.75rem;background:var(--bg);cursor:pointer;transition:.15s;text-align:left}
+  .pk-card:hover,.pk-card.active{border-color:var(--primary);background:var(--primary-soft,var(--surface))}
+  .pk-card strong{display:block;font-size:.95rem}
+  .pk-det{margin-top:.8rem;padding:1rem;border-radius:12px;border:1.5px solid var(--primary);background:var(--bg);line-height:1.7}
+  .cls-item{border:1px solid var(--border);border-radius:10px;padding:.75rem 1rem;margin-bottom:.55rem;background:var(--bg)}
+  .cls-item.done{border-color:var(--success);background:color-mix(in srgb,var(--success-soft) 40%,var(--bg))}
+  .cls-btns{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.4rem}
+  .cls-btn{font-family:inherit;font-size:.8rem;font-weight:700;padding:.24rem .68rem;border-radius:999px;border:1.5px solid var(--border-strong);background:var(--surface);color:var(--text);cursor:pointer}
+  .cls-btn.ok{background:var(--success-soft);border-color:var(--success);color:var(--success)}
+  .cls-btn.bad{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .cls-fb{font-size:.85rem;font-weight:600;margin:.3rem 0 0;min-height:1.1em}
+</style>
 </head>
 <body data-learner-level="school">
 <a href="#main-content" class="skip-link">முக்கிய உள்ளடக்கத்திற்குச் செல்</a>
+<header class="site-header"><div class="header-inner">
+  <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
+  <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
+  <nav class="main-nav" id="main-nav"><ul>
+    <li><a href="../index.html">முகப்பு</a></li><li><a href="../learn.html" class="active">பாடங்கள்</a></li>
+    <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li><li><a href="../ask-doubt.html">சந்தேகம்</a></li>
+    <li><a href="../tnpsc-tamil.html">TNPSC</a></li><li><a href="../glossary.html">அகராதி</a></li>
+    <li><a href="../sources.html">மூல நூல்கள்</a></li><li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
+  </ul></nav>
+  <div class="header-actions"><button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button></div>
+</div></header>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-    <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
-    <nav class="main-nav" id="main-nav" aria-label="முக்கிய வழிசெலுத்தல்">
-      <ul>
-        <li><a href="../index.html">முகப்பு</a></li>
-        <li><a href="../learn.html" class="active">பாடங்கள்</a></li>
-        <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li>
-        <li><a href="../ask-doubt.html">சந்தேகம்</a></li>
-        <li><a href="../tnpsc-tamil.html">TNPSC</a></li>
-        <li><a href="../glossary.html">அகராதி</a></li>
-        <li><a href="../sources.html">மூல நூல்கள்</a></li>
-        <li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button>
+<main id="main-content" class="container mt-2 mb-2"><div class="v2-wrap">
+  <nav class="breadcrumb"><a href="../index.html">முகப்பு</a> › <a href="../learn.html">பாடங்கள்</a> › <a href="../learn.html?category=school">பள்ளி (வகுப்பு 6–10)</a> › <span>பாடம் 36 (v2)</span></nav>
+
+  <header class="v2-hero">
+    <div class="card-top"><span class="chip num">பாடம் 36 · v2 ஊடாடும் பாடம்</span><span class="chip">வகுப்பு 6–12 &amp; TNPSC</span><span class="chip gold">சுமார் 15 நிமிடம்</span></div>
+    <h1>பொருள்கோள் — செய்யுளில் பொருள் கொள்ளும் 8 முறைகள்!</h1>
+    <p><strong>இன்று நீங்கள் கற்பவை:</strong> நன்னூல் 411 கூறும் <strong>8 பொருள்கோள்கள்</strong> மற்றும் தொல்காப்பியம் கூறும் <strong>4 பொருள்கோள்கள்</strong>.</p>
+    <div style="display:flex; gap:.6rem; flex-wrap:wrap;">
+      <button type="button" class="btn btn-outline btn-small" data-complete-lesson="36">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
+      <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
     </div>
+  </header>
+
+  <div class="level-tabs" role="tablist">
+    <span class="lbl">உங்கள் நிலை:</span>
+    <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
+    <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; மேல்நிலை</button>
+    <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; உரை ஒப்பீடு</button>
   </div>
-</header>
 
-<main id="main-content" class="container mt-2 mb-2">
-  <div class="v2-wrap">
-    <nav class="breadcrumb" aria-label="வழித்தடம்">
-      <a href="../index.html">முகப்பு</a> ›
-      <a href="../learn.html">பாடங்கள்</a> ›
-      <a href="../learn.html?category=sol">சொல்லிலக்கணம்</a> ›
-      <span>பாடம் 36 (v2)</span>
-    </nav>
+  <section class="v2-card">
+    <h2>1. எண்வகைப் பொருள்கோள் ஆய்வகம்</h2>
+    <div class="pk-grid" id="pk-grid"></div>
+    <div class="pk-det" id="pk-det" aria-live="polite"></div>
+  </section>
 
-    <header class="v2-hero">
-      <div class="card-top">
-        <span class="chip num">பாடம் 36 · v2</span>
-        <span class="chip">சொல்லிலக்கணம்</span>
-      </div>
-      <h1>பொருள்கோள் (செய்யுளில் பொருள் கொள்ளும் முறைகள்)</h1>
-      <p style="color:var(--text-muted); font-size:0.92rem; margin-bottom:0.5rem;"><strong>கற்றல் நிலை:</strong> நிலை 2 (வகுப்பு 6–10), நிலை 3 (வகுப்பு 11–12 &amp; போட்டித் தேர்வர்) &amp; நிலை 4 (ஆய்வு மாணவர்)</p>
-      <div class="step-check-row"><a href="#step-1" class="step-dot">படி 1</a><a href="#step-2" class="step-dot">படி 2</a><a href="#step-3" class="step-dot">படி 3</a><a href="#step-4" class="step-dot">படி 4</a><a href="#step-5" class="step-dot">படி 5</a><a href="#step-6" class="step-dot">படி 6</a><a href="#step-7" class="step-dot">படி 7</a><a href="#step-8" class="step-dot">படி 8</a></div>
-      <div style="margin-top:1rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-        <button type="button" class="btn btn-outline btn-small" data-complete-lesson="36">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
-        <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
-      </div>
-    </header>
-
-    <div class="level-tabs" role="tablist" aria-label="கற்போர் நிலை">
-      <span class="lbl">உங்கள் நிலை:</span>
-      <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
-      <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; போட்டித் தேர்வு</button>
-      <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; நூல் ஒப்பீடு</button>
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">2. பொருள்கோள் வகைப் பொருத்த விளையாட்டு</h2>
+      <span class="chip success" id="cls-score">சரி: 0 / 8</span>
     </div>
+    <div id="classifier"></div>
+  </section>
 
-    <p class="v2-meta-note">குறிப்பு: கீழே உள்ள கதை மற்றும் எடுத்துக்காட்டுகள் கற்பித்தல் நோக்கத்திற்கான கற்பனை எடுத்துக்காட்டுகள்; இவை இலக்கிய மேற்கோள்கள் அல்ல. விதிகள் மட்டுமே மூல நூல்களின் அடிப்படையில் அமைந்துள்ளன.</p>
-
-    <section class="v2-card v2-puzzle" id="step-1">
-<h2>படி 1: ஆர்வமூட்டும் சூழல் (புதிர்)</h2>
-<blockquote>செய்யுள்களில் எல்லாப் பாடல்களையும் எழுதிய வரிசையிலேயே படித்துப் பொருள் கொள்ள முடியுமா, அல்லது சில பாடல்களில் சொற்களையோ அடிகளையோ வரிசை மாற்றி இணைத்துப் பொருள் கொள்ள வேண்டுமா?</blockquote>
-</section>
-<section class="v2-card" id="step-2">
-<h2>படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல் <em>(கற்பனை மாதிரிகள்)</em></h2>
-<ol><li>மேலிருந்து கீழ் நேராகப் பொருள் தருவது (<strong>யாற்றுநீர்</strong>)</li><li>ஓர் அடியுள் சொற்களை மாற்றிப் பொருத்துவது (<strong>மொழிமாற்று</strong>)</li><li>பெயர்–வினைகளை வரிசையாக நிறுத்தி நேராகவோ எதிராகவோ இணைப்பது (<strong>நிரல்நிறை</strong>)</li><li>கடைசிச் சொல்லையும் முதல் சொல்லையும் இணைப்பது (<strong>விற்பூட்டு</strong>)</li></ol>
-</section>
-<section class="v2-card" id="step-3">
-<h2>படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</h2>
-<ul><li>அனைத்துமே செய்யுளில் குற்றமற்ற பொருளைப் பெறுவதற்கான வழிகள்; சொற்கள் நேராகவோ அடிக்குள் மாறியோ பல அடிகளில் சிதறியோ அமைவதற்கு ஏற்ப 8 வகைப்படும்.</li></ul>
-</section>
-<section class="v2-card" id="step-4">
-<h2>படி 4: வழிகாட்டும் வினாக்கள்</h2>
-<ol><li><em>&quot;அன்பு → பண்பு, அறன் → பயன்&quot;</em> என நேராகப் பொருத்துவது எது? (<strong>முறை நிரல்நிறை</strong>).</li><li>தலைகீழாக இணைத்தால் எது? (<strong>எதிர் நிரல்நிறை</strong>).</li><li>அடிகளை எப்படி மாற்றிப் படித்தாலும் பொருள் கெடாதது எது? (<strong>அடிமறி மாற்று</strong>).</li></ol>
-<details class="v2-details"><summary>சிந்திக்க உதவிக்குறிப்பு</summary><p style="margin:0;">மேலே உள்ள எடுத்துக்காட்டுகளை மீண்டும் ஒப்பிட்டு, உங்கள் சொந்தச் சொற்களில் விதியை அடுத்த படியில் எழுதிச் சரிபார்க்கவும்.</p></details>
-</section>
-<section class="v2-card v2-rule" id="step-5">
-<h2>படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</h2>
-
-          <div style="margin-bottom:0.85rem;">
-            <label for="self-rule-36" style="font-weight:700; font-size:0.93rem;">முதலில் உங்கள் சொந்தச் சொற்களில் விதியை எழுதிப் பாருங்கள்:</label>
-            <textarea id="self-rule-36" class="self-rule-box" rows="2" data-self-rule="36" placeholder="இந்தப் பாடத்தின் முக்கிய விதியை ஒரு வரியில் எழுதுங்கள்…"></textarea>
-            <div style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap; margin-top:0.45rem;">
-              <button type="button" class="btn btn-primary btn-small" data-save-rule="36">என் விதியைச் சேமி</button>
-              <span data-rule-fb="36" style="font-size:0.86rem; font-weight:700;"></span>
-            </div>
-          </div><details class="v2-details" open><summary>மூல விதியைச் சரிபார்க்க</summary><blockquote><strong>கருத்தின் சாரம்:</strong> செய்யுளில் சொற்களைப் பொருளுக்கு ஏற்பப் பொருத்திப் பொருள் கொள்ளும் முறை <strong>பொருள்கோள்</strong>. நன்னூலின்படி இது <strong>யாற்றுநீர், மொழிமாற்று, நிரல்நிறை, விற்பூட்டு, தாப்பிசை, அளைமறிபாப்பு, கொண்டுகூட்டு, அடிமறி மாற்று</strong> என <strong>8 வகைப்படும்</strong>.</blockquote></details>
-</section>
-<section class="v2-card" id="step-6">
-<h2>படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல் <em>(கற்பனை)</em></h2>
-<ol><li><em>&quot;உழவர், நெசவாளர் — ஆடை, நெல்&quot;</em> (<strong>எதிர் நிரல்நிறை</strong>).</li><li>நடுவிலிருந்து முன்னும் பின்னும் பொருந்துவது (<strong>தாப்பிசை</strong>); ஈறு முதலில் வருவது (<strong>அளைமறிபாப்பு</strong>).</li></ol>
-</section>
-<section class="v2-card v2-source" id="step-7">
-<h2>படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</h2>
-<details class="v2-details" open><summary>தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம் &amp; சமச்சீர் கல்வி சான்று</summary><ul><li>**நன்னூல் — சொல்லதிகாரம், பொதுவியல் 411–414 <em>(ஆறுமுக நாவலர் உரை — <code>tamilvu.org</code>)</em>:**  </li></ul>
-<blockquote><em>&quot;யாற்றுநீர் மொழிமாற்று நிரல்நிறை விற்பூண் / தாப்பிசை அளைமறி பாப்பு கொண்டுகூட்டு / அடிமறி மாற்று எனப் பொருள்கோள் எட்டே&quot;</em> (411)</blockquote>
-<p><em>(பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</p>
-<ul><li>**தொல்காப்பியம் — சொல்லதிகாரம், எச்சவியல் <em>(சேனாவரையர் உரை — <code>tamilvu.org</code>)</em>:<strong> பொருள்கோள் </strong>நான்கு** வகை: <em>நிரல்நிறை, சுண்ணம், அடிமறி, மொழிமாற்று</em> <em>(நூற்பா எண் &amp; பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</li><li><strong>வீரமாமுனிவர் நூல்கள் &amp; சமச்சீர் கல்வி:</strong> <strong>சரிபார்க்க வேண்டும்</strong>.</li></ul>
-<h3>சந்தேகத்திற்கு நூல் &amp; உரை ஒப்பீட்டுப் பார்வை</h3>
-<ul><li><strong>தொல்காப்பியம் (எச்சவியல்):</strong> <strong>4 பொருள்கோள்கள்</strong> (<code>சுண்ணம்</code> உட்பட).</li><li><strong>நன்னூல் (411):</strong> <strong>8 பொருள்கோள்கள்</strong>.</li></ul></details>
-</section>
-<section class="v2-card v2-practice" id="step-8">
-<h2>படி 8: பயிற்சி, பயன்பாடு, படைப்பு</h2>
-<ul><li><strong>விளையாட்டுகள் &amp; படைப்பு:</strong> உவமைப் பொருத்தம் + 2-வரி எதிர் நிரல்நிறை அமைத்தல்.</li><li><strong>பதக்கம்:</strong> <em>'செய்யுள் ஆய்வாளர்'</em></li></ul>
-</section>
-
-    
-
-    <div class="v2-card only-tnpsc" style="border-left:4px solid var(--accent);">
-      <h2>TNPSC பயிற்சி இணைப்பு</h2>
-      <p style="margin:0;">இந்தப் பாடக் கருத்துகளை <strong>406 ஊடாடும் TNPSC தமிழ் வினாக்கள் (22 தேர்வுத் தொகுப்புகள்)</strong> பகுதியில் நேரடியாகப் பயிற்சி செய்யுங்கள்: <a href="../tnpsc-tamil.html"><strong>TNPSC தேர்வு மையம் →</strong></a></p>
+  <section class="v2-card v2-rule">
+    <h2>3. விதியை நீங்களே நிரப்புங்கள்</h2>
+    <p style="line-height:2.3;">
+      மேலிருந்து கீழ் நேராகப் பொருள் தருவது <input type="text" class="blank-input" id="b1" placeholder="?" style="min-width:120px"> பொருள்கோள்.
+      தொல்காப்பியர் கூறும் பொருள்கோள் வகைகள்: <input type="text" class="blank-input" id="b2" placeholder="?" style="min-width:60px">.
+      நன்னூல் 411 கூறும் பொருள்கோள் வகைகள்: <input type="text" class="blank-input" id="b3" placeholder="?" style="min-width:60px">.
+      “உழவர், நெசவாளர் — ஆடை, நெல்” என்பது <input type="text" class="blank-input" id="b4" placeholder="?" style="min-width:140px">.
+    </p>
+    <div style="display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.45rem;">
+      <button type="button" class="btn btn-primary btn-small" id="check-blanks">விடையைச் சரிபார்க்க</button>
+      <button type="button" class="btn btn-ghost btn-small" id="reset-blanks">மீண்டும் முயல்க</button>
     </div>
+    <p class="blank-fb" id="blank-fb" aria-live="polite"></p>
+    <script type="application/json" id="v2-blanks-data">[{"id":"b1","ans":["யாற்றுநீர்"]},{"id":"b2","ans":["4","நான்கு"]},{"id":"b3","ans":["8","எட்டு"]},{"id":"b4","ans":["எதிர் நிரல்நிறை","எதிர்நிரல்நிறை"]}]</script>
 
-    <div class="v2-card only-research" style="border-left:4px solid var(--gold);">
-      <h2>ஆய்வு மாணவருக்கான ஒப்பீட்டு வழிகாட்டி</h2>
-      <p style="margin:0;">தொல்காப்பியம், நன்னூல் மற்றும் வீரமாமுனிவரின் தொன்னூல் விளக்கம் நூற்பா வேறுபாடுகளைப் பக்கவாட்டில் காண <a href="../sources.html"><strong>மூல நூல் ஒப்பீட்டுப் பக்கத்தை →</strong></a> பார்க்கவும்.</p>
+    <details class="v2-details">
+      <summary>மூல நூற்பாச் சான்றுகள் (நன்னூல் 411 &amp; தொல்காப்பியம்)</summary>
+      <blockquote>“யாற்றுநீர் மொழிமாற்று நிரல்நிறை விற்பூண் / தாப்பிசை அளைமறி பாப்பு கொண்டுகூட்டு / அடிமறி மாற்று எனப் பொருள்கோள் எட்டே”</blockquote>
+      <p style="margin:.35rem 0 0; font-size:.9rem;">— <strong>நன்னூல்</strong>, சொல்லதிகாரம், பொதுவியல் 411–414 (ஆறுமுக நாவலர் உரை). தொல்காப்பியம் எச்சவியலில் <strong>4 வகைகள்</strong> (நிரல்நிறை, சுண்ணம், அடிமறி, மொழிமாற்று).</p>
+    </details>
+  </section>
+
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">4. ஊடாடும் பயிற்சி (வினாடிவினா)</h2>
+      <span class="chip success" id="quiz-score">மதிப்பெண்: 0 / 5</span>
     </div>
+    <div id="quiz"></div>
+    <script type="application/json" id="v2-quiz-data">[
+      {"q":"அடிகளை எப்படி மாற்றிப் படித்தாலும் பொருள் கெடாத பொருள்கோள்:","opts":["அடிமறி மாற்று","யாற்றுநீர்","விற்பூட்டு"],"ans":0,"why":"எந்த அடியை எங்கு வைத்தாலும் பொருள் மாறாது."},
+      {"q":"நடுவில் நிற்கும் சொல் முன்னும் பின்னும் பொருந்துவது:","opts":["தாப்பிசை","விற்பூட்டு","கொண்டுகூட்டு"],"ans":0,"why":"ஊஞ்சல் போல நடுவிலிருந்து இருபுறமும் பொருந்தும் — தாப்பிசை."},
+      {"q":"“அன்பு → பண்பு, அறன் → பயன்” என நேராகப் பொருத்துவது:","opts":["முறை நிரல்நிறை","எதிர் நிரல்நிறை","மொழிமாற்று"],"ans":0,"why":"வரிசையாக நேருக்கு நேர் பொருந்துவதால் முறை நிரல்நிறை."},
+      {"q":"தொல்காப்பியம் கூறும் பொருள்கோள்களில் ஒன்று:","opts":["சுண்ணம்","தாப்பிசை","விற்பூட்டு"],"ans":0,"why":"தொல்காப்பியர் கூறும் 4: நிரல்நிறை, சுண்ணம், அடிமறி, மொழிமாற்று."},
+      {"q":"கடைசிச் சொல்லையும் முதல் சொல்லையும் இணைத்துப் பொருள் கொள்வது:","opts":["விற்பூட்டு (பூட்டுவில்)","யாற்றுநீர்","அளைமறிபாப்பு"],"ans":0,"why":"வில்லின் இரு முனைகளையும் பூட்டுவது போல இணைப்பது விற்பூட்டு."}
+    ]</script>
+  </section>
 
-    <nav class="lesson-nav-bar" aria-label="பாட வழிசெலுத்தல்">
-      <a href="35_vina_vidai_vagaigal.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 35: வினா–விடை வகைகள் (அறுவகை வினாவும் எண்வகை விடையும்)</span></a>
-      <a href="37_marabiyal_ilamai_peyargal.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 37: மரபியல் (மரபுப் பெயர்களும் இளமைப் பெயர்களும்)</span></a>
-    </nav>
-  </div>
-</main>
+  <nav class="lesson-nav-bar">
+    <a href="35_vina_vidai_vagaigal.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 35: வினா–விடை வகைகள்</span></a>
+    <a href="37_marabiyal_ilamai_peyargal.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 37: மரபியல்</span></a>
+  </nav>
+</div></main>
 
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-bottom" style="margin-top:0; border-top:none; padding-top:0;">
-      <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2 ஊடாடும் பாடப் பதிப்பு).</span>
-      <span><a href="../../lessons/36_porulkol_vagaigal.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
-    </div>
-  </div>
-</footer>
+<footer class="site-footer"><div class="container"><div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+  <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2).</span>
+  <span><a href="../../lessons/36_porulkol_vagaigal.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
+</div></div></footer>
 
-<script src="../site-config.js"></script>
-<script src="../app.js"></script>
-<script src="../lesson-v2.js"></script>
-</body>
-</html>
+<script src="../site-config.js"></script><script src="../app.js"></script><script src="../lesson-v2.js"></script>
+<script>
+(() => {
+  const PK = [
+    ['யாற்றுநீர்','மேலிருந்து கீழ் நேராக ஆற்றுநீர் போலப் பொருள் தருவது.'],
+    ['மொழிமாற்று','ஓர் அடியுள் உள்ள சொற்களைப் பொருளுக்கு ஏற்ப மாற்றிப் பொருத்துவது.'],
+    ['நிரல்நிறை','பெயர்–வினைகளை வரிசையாக நிறுத்தி நேராக (முறை) அல்லது தலைகீழாக (எதிர்) இணைப்பது.'],
+    ['விற்பூட்டு','செய்யுளின் கடைசிச் சொல்லையும் முதல் சொல்லையும் இணைப்பது.'],
+    ['தாப்பிசை','நடுவில் நிற்கும் சொல் முன்னும் பின்னும் (ஊஞ்சல் போல) பொருந்துவது.'],
+    ['அளைமறிபாப்பு','பாம்பு வளைக்குள் நுழைவது போலக் கடைசிப் பகுதி முதலில் வந்து பொருள் தருவது.'],
+    ['கொண்டுகூட்டு','பல அடிகளில் சிதறிக் கிடக்கும் சொற்களைப் பொருளுக்கு ஏற்பக் கூட்டிப் பொருள் கொள்வது.'],
+    ['அடிமறி மாற்று','அடிகளை எப்படி மாற்றிப் படித்தாலும் பொருள் கெடாமல் நிற்பது.']
+  ];
+  const g=document.getElementById('pk-grid'), det=document.getElementById('pk-det');
+  function show(i){
+    document.querySelectorAll('.pk-card').forEach((c,ci)=>c.classList.toggle('active',ci===i));
+    det.innerHTML=`<strong>${i+1}. ${PK[i][0]}ப் பொருள்கோள்</strong><br>${PK[i][1]}`;
+  }
+  PK.forEach(([n],i)=>{const b=document.createElement('button');b.type='button';b.className='pk-card';b.innerHTML=`<strong>${i+1}. ${n}</strong>`;b.onclick=()=>show(i);g.appendChild(b);});
+  show(0);
+
+  const ITEMS = [
+    ['மேலிருந்து கீழ் நேராகப் பொருள்','யாற்றுநீர்',['யாற்றுநீர்','விற்பூட்டு','தாப்பிசை']],
+    ['ஓர் அடியுள் சொற்களை மாற்றுதல்','மொழிமாற்று',['கொண்டுகூட்டு','மொழிமாற்று','அடிமறி மாற்று']],
+    ['பெயர்–வினையை நேர்/எதிர் இணைத்தல்','நிரல்நிறை',['நிரல்நிறை','அளைமறிபாப்பு','யாற்றுநீர்']],
+    ['கடைசிச் சொல்லையும் முதலையும் இணைத்தல்','விற்பூட்டு',['விற்பூட்டு','தாப்பிசை','மொழிமாற்று']],
+    ['நடுச் சொல் முன்னும் பின்னும் பொருந்துதல்','தாப்பிசை',['தாப்பிசை','விற்பூட்டு','கொண்டுகூட்டு']],
+    ['ஈறு முதலில் வருதல் (பாம்பு வளை)','அளைமறிபாப்பு',['அளைமறிபாப்பு','யாற்றுநீர்','நிரல்நிறை']],
+    ['பல அடிகளில் சிதறிய சொற்களை இணைத்தல்','கொண்டுகூட்டு',['கொண்டுகூட்டு','மொழிமாற்று','தாப்பிசை']],
+    ['அடிகளை மாற்றினாலும் பொருள் கெடாமை','அடிமறி மாற்று',['அடிமறி மாற்று','நிரல்நிறை','விற்பூட்டு']]
+  ];
+  const done=new Set(), box=document.getElementById('classifier'), sc=document.getElementById('cls-score');
+  ITEMS.forEach(([w,ans,opts],idx)=>{
+    const d=document.createElement('div'); d.className='cls-item'; d.innerHTML=`<strong>${idx+1}. ${w}:</strong>`;
+    const r=document.createElement('div'); r.className='cls-btns'; const fb=document.createElement('p'); fb.className='cls-fb';
+    opts.forEach(o=>{
+      const b=document.createElement('button'); b.type='button'; b.className='cls-btn'; b.textContent=o;
+      b.onclick=()=>{
+        [...r.children].forEach(c=>c.classList.remove('ok','bad'));
+        if(o===ans){b.classList.add('ok');d.classList.add('done');fb.textContent=`✅ சரி! ${ans}.`;fb.style.color='var(--success)';done.add(idx);sc.textContent=`சரி: ${done.size} / ${ITEMS.length}`;}
+        else{b.classList.add('bad');fb.textContent='❌ மீண்டும் முயலுங்கள்.';fb.style.color='var(--accent)';}
+      };
+      r.appendChild(b);
+    });
+    d.append(r,fb); box.appendChild(d);
+  });
+})();
+</script>
+</body></html>
