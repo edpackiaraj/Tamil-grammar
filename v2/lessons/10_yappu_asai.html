@@ -3,158 +3,206 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>பாடம் 10: யாப்பிலக்கணம் — அசை (நேர், நிரை; நேர்பு, நிரைபு) (v2) | தமிழ் இலக்கணம்</title>
-<meta name="description" content="யாப்பிலக்கணம் — அசை (நேர், நிரை; நேர்பு, நிரைபு) — 8-படி எளிய கற்றல், நிலைக்கேற்ற விளக்கம், மூல நூல் ஒப்பீடு மற்றும் ஊடாடும் பயிற்சி.">
+<title>பாடம் 10: யாப்பிலக்கணம் — அசை (நேர், நிரை) (v2) | தமிழ் இலக்கணம்</title>
+<meta name="description" content="நேரசை, நிரையசை மற்றும் தொல்காப்பிய நேர்பு, நிரைபு அசைகளை நேரடி அசை பிரிப்பான், வகைப்பாடு விளையாட்டு &amp; வினாடிவினா மூலம் பயிலும் ஊடாடும் தமிழ் இலக்கணப் பாடம்.">
 <meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../lesson-v2.css">
+<style>
+  :root{--ner:#1d5fa8;--ner-soft:#e6f0fc;--nirai:#b4235a;--nirai-soft:#fce8f0}
+  [data-theme="dark"]{--ner:#8cc4ff;--ner-soft:#132c47;--nirai:#ff8fb4;--nirai-soft:#3a1929}
+  .asai-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.8rem}
+  .a-tile{border-radius:10px;padding:.6rem .9rem;border:2px solid var(--border);text-align:center;min-width:84px}
+  .a-tile .w{display:block;font-size:1.35rem;font-weight:800;line-height:1.25}
+  .a-tile .t{display:block;font-size:.8rem;font-weight:800;margin-top:.1rem}
+  .a-tile.ner{background:var(--ner-soft);border-color:var(--ner);color:var(--ner)}
+  .a-tile.nirai{background:var(--nirai-soft);border-color:var(--nirai);color:var(--nirai)}
+  .cls-item{border:1px solid var(--border);border-radius:10px;padding:.8rem 1rem;margin-bottom:.6rem;background:var(--bg)}
+  .cls-item.done{border-color:var(--success);background:color-mix(in srgb,var(--success-soft) 40%,var(--bg))}
+  .cls-btns{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
+  .cls-btn{font-family:inherit;font-size:.86rem;font-weight:700;padding:.28rem .85rem;border-radius:999px;border:1.5px solid var(--border-strong);background:var(--surface);color:var(--text);cursor:pointer}
+  .cls-btn.ok{background:var(--success-soft);border-color:var(--success);color:var(--success)}
+  .cls-btn.bad{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .cls-fb{font-size:.86rem;font-weight:600;margin:.3rem 0 0;min-height:1.2em}
+</style>
 </head>
 <body data-learner-level="school">
 <a href="#main-content" class="skip-link">முக்கிய உள்ளடக்கத்திற்குச் செல்</a>
+<header class="site-header"><div class="header-inner">
+  <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
+  <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
+  <nav class="main-nav" id="main-nav"><ul>
+    <li><a href="../index.html">முகப்பு</a></li><li><a href="../learn.html" class="active">பாடங்கள்</a></li>
+    <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li><li><a href="../ask-doubt.html">சந்தேகம்</a></li>
+    <li><a href="../tnpsc-tamil.html">TNPSC</a></li><li><a href="../glossary.html">அகராதி</a></li>
+    <li><a href="../sources.html">மூல நூல்கள்</a></li><li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
+  </ul></nav>
+  <div class="header-actions"><button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button></div>
+</div></header>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-    <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
-    <nav class="main-nav" id="main-nav" aria-label="முக்கிய வழிசெலுத்தல்">
-      <ul>
-        <li><a href="../index.html">முகப்பு</a></li>
-        <li><a href="../learn.html" class="active">பாடங்கள்</a></li>
-        <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li>
-        <li><a href="../ask-doubt.html">சந்தேகம்</a></li>
-        <li><a href="../tnpsc-tamil.html">TNPSC</a></li>
-        <li><a href="../glossary.html">அகராதி</a></li>
-        <li><a href="../sources.html">மூல நூல்கள்</a></li>
-        <li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button>
+<main id="main-content" class="container mt-2 mb-2"><div class="v2-wrap">
+  <nav class="breadcrumb"><a href="../index.html">முகப்பு</a> › <a href="../learn.html">பாடங்கள்</a> › <a href="../learn.html?category=yappu-ani">யாப்பும் அணியும்</a> › <span>பாடம் 10 (v2)</span></nav>
+
+  <header class="v2-hero" style="border-left-color:var(--nirai);">
+    <div class="card-top"><span class="chip num">பாடம் 10 · v2 ஊடாடும் பாடம்</span><span class="chip">யாப்பும் அணியும்</span><span class="chip gold">சுமார் 15 நிமிடம்</span></div>
+    <h1>செய்யுளின் தாளத் துண்டுகள் — நேர் &amp; நிரை அசை!</h1>
+    <p><strong>இன்று நீங்கள் கற்பவை:</strong> <strong>நேரசை</strong> மற்றும் <strong>நிரையசை</strong> ஆகியவற்றின் 4–4 வகைகளை அறிந்து, எந்தவொரு சொல்லையும் அலகிடுதல் (அசை பிரித்தல்).</p>
+    <p style="color:var(--text-muted); margin-bottom:.85rem;"><em>கல்</em> என்பதிலும் 2 எழுத்துகள், <em>கனி</em> என்பதிலும் 2 எழுத்துகள் — ஆனால் ஓசை ஏன் வேறுபடுகிறது?</p>
+    <div style="display:flex; gap:.6rem; flex-wrap:wrap;">
+      <button type="button" class="btn btn-outline btn-small" data-complete-lesson="10">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
+      <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
     </div>
+  </header>
+
+  <div class="level-tabs" role="tablist">
+    <span class="lbl">உங்கள் நிலை:</span>
+    <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
+    <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; மேல்நிலை</button>
+    <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; உரை ஒப்பீடு</button>
   </div>
-</header>
 
-<main id="main-content" class="container mt-2 mb-2">
-  <div class="v2-wrap">
-    <nav class="breadcrumb" aria-label="வழித்தடம்">
-      <a href="../index.html">முகப்பு</a> ›
-      <a href="../learn.html">பாடங்கள்</a> ›
-      <a href="../learn.html?category=yappu-ani">யாப்பும் அணியும்</a> ›
-      <span>பாடம் 10 (v2)</span>
-    </nav>
-
-    <header class="v2-hero">
-      <div class="card-top">
-        <span class="chip num">பாடம் 10 · v2</span>
-        <span class="chip">யாப்பும் அணியும்</span>
-      </div>
-      <h1>யாப்பிலக்கணம் — அசை (நேர், நிரை; நேர்பு, நிரைபு)</h1>
-      <p style="color:var(--text-muted); font-size:0.92rem; margin-bottom:0.5rem;"><strong>கற்றல் நிலை:</strong> நிலை 2 (வகுப்பு 6–10), நிலை 3 (வகுப்பு 11–12 &amp; போட்டித் தேர்வர்) &amp; நிலை 4 (ஆய்வு மாணவர்)</p>
-      <div class="step-check-row"><a href="#step-1" class="step-dot">படி 1</a><a href="#step-2" class="step-dot">படி 2</a><a href="#step-3" class="step-dot">படி 3</a><a href="#step-4" class="step-dot">படி 4</a><a href="#step-5" class="step-dot">படி 5</a><a href="#step-6" class="step-dot">படி 6</a><a href="#step-7" class="step-dot">படி 7</a><a href="#step-8" class="step-dot">படி 8</a></div>
-      <div style="margin-top:1rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-        <button type="button" class="btn btn-outline btn-small" data-complete-lesson="10">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
-        <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
-      </div>
-    </header>
-
-    <div class="level-tabs" role="tablist" aria-label="கற்போர் நிலை">
-      <span class="lbl">உங்கள் நிலை:</span>
-      <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
-      <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; போட்டித் தேர்வு</button>
-      <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; நூல் ஒப்பீடு</button>
+  <!-- 1. LIVE அசை பிரிப்பான் -->
+  <section class="v2-card">
+    <h2>1. நேரடி அசை பிரிப்பான் (சொல்லைப் பிரித்துப் பாருங்கள்)</h2>
+    <p style="margin-bottom:.5rem;">எந்தவொரு தமிழ்ச் சொல்லையும் உள்ளிடுங்கள் — <strong>நேர்</strong> / <strong>நிரை</strong> எனத் தானாகவே பிரித்துக் காட்டும்!</p>
+    <input id="asai-in" type="text" value="பாடல்" placeholder="எ.கா: பாடல், தமிழ், கல், கனி, நிலா, மலர், வள்ளுவர்…">
+    <div class="sample-chips">
+      <button type="button" class="chip" data-w="பாடல்">பாடல்</button>
+      <button type="button" class="chip" data-w="தமிழ்">தமிழ்</button>
+      <button type="button" class="chip" data-w="கல்">கல்</button>
+      <button type="button" class="chip" data-w="கனி">கனி</button>
+      <button type="button" class="chip" data-w="நிலா">நிலா</button>
+      <button type="button" class="chip" data-w="மலர்">மலர்</button>
+      <button type="button" class="chip" data-w="படித்தான்">படித்தான்</button>
     </div>
-
-    <p class="v2-meta-note">குறிப்பு: கீழே உள்ள கதை மற்றும் எடுத்துக்காட்டுகள் கற்பித்தல் நோக்கத்திற்கான கற்பனை எடுத்துக்காட்டுகள்; இவை இலக்கிய மேற்கோள்கள் அல்ல. விதிகள் மட்டுமே மூல நூல்களின் அடிப்படையில் அமைந்துள்ளன.</p>
-
-    <section class="v2-card v2-puzzle" id="step-1">
-<h2>படி 1: ஆர்வமூட்டும் சூழல் (சந்தப் புதிர்)</h2>
-<blockquote><em>பா, கல், தேன், நீ</em> ஆகியவை ஒரே தாளத்தில் நின்றன; <em>மலர், கனி, நிலா, மரம்</em> ஆகியவை அலை போல இழுத்து நின்றன. <code>கல்</code> என்பதிலும் 2 எழுத்துகள், <code>கனி</code> என்பதிலும் 2 எழுத்துகள் — ஆனால் ஓசை ஏன் வேறுபடுகிறது?</blockquote>
-</section>
-<section class="v2-card" id="step-2">
-<h2>படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல் <em>(கற்பனை)</em></h2>
-<ul><li><strong>தொகுப்பு அ:</strong> அ (தனிக்குறில்), ஆ (தனிநெடில்), கல் (குறில்+ஒற்று), பால் (நெடில்+ஒற்று)</li><li><strong>தொகுப்பு ஆ:</strong> கனி (குறிலிணை), மலர் (குறிலிணை+ஒற்று), நிலா (குறில்நெடில்), கலாம் (குறில்நெடில்+ஒற்று)</li></ul>
-<div class="extra-ex-list"><div class="extra-ex-card"><strong>நேரசை</strong><br><span style="color:var(--text-muted);">அ (தனிக்குறில்), ஆ (தனிநெடில்), கல் (குறில்+ஒற்று), பால் (நெடில்+ஒற்று)</span></div><div class="extra-ex-card"><strong>நிரையசை</strong><br><span style="color:var(--text-muted);">கனி (குறிலிணை), மலர் (குறிலிணை+ஒற்று), நிலா (குறில்நெடில்), கலாம் (குறில்நெடில்+ஒற்று)</span></div><div class="extra-ex-card"><strong>உரியசை (தொல்காப்பியம்)</strong><br><span style="color:var(--text-muted);">காசு (நேர்பு), பிறப்பு (நிரைபு)</span></div></div>
-</section>
-<section class="v2-card" id="step-3">
-<h2>படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</h2>
-<ul><li>தொகுப்பு அ ஒரே ஒரு உயிர்/உயிர்மெய்யை அடிப்படையாகக் கொண்டது (நேர்); தொகுப்பு ஆ முதலில் குறிலோடு மற்றொரு குறில்/நெடில் இணைந்து வருவது (நிரை).</li></ul>
-</section>
-<section class="v2-card" id="step-4">
-<h2>படி 4: வழிகாட்டும் வினாக்கள்</h2>
-<ol><li><em>&quot;கல்&quot;</em> என்பதில் எத்தனை உயிர்மெய் எழுத்துகள் உள்ளன?</li><li><em>&quot;பாடல்&quot;</em> என்பதில் முதலில் நெடில் வந்து பின் குறில் வந்தால் அது ஒரே அசையாகுமா?</li><li>மெய்யெழுத்து தனியாக அசையாக நிற்குமா?</li></ol>
-<details class="v2-details"><summary>சிந்திக்க உதவிக்குறிப்பு</summary><p style="margin:0;">மேலே உள்ள எடுத்துக்காட்டுகளை மீண்டும் ஒப்பிட்டு, உங்கள் சொந்தச் சொற்களில் விதியை அடுத்த படியில் எழுதிச் சரிபார்க்கவும்.</p></details>
-</section>
-<section class="v2-card v2-rule" id="step-5">
-<h2>படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</h2>
-
-          <div style="margin-bottom:0.85rem;">
-            <label for="self-rule-10" style="font-weight:700; font-size:0.93rem;">முதலில் உங்கள் சொந்தச் சொற்களில் விதியை எழுதிப் பாருங்கள்:</label>
-            <textarea id="self-rule-10" class="self-rule-box" rows="2" data-self-rule="10" placeholder="இந்தப் பாடத்தின் முக்கிய விதியை ஒரு வரியில் எழுதுங்கள்…"></textarea>
-            <div style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap; margin-top:0.45rem;">
-              <button type="button" class="btn btn-primary btn-small" data-save-rule="10">என் விதியைச் சேமி</button>
-              <span data-rule-fb="10" style="font-size:0.86rem; font-weight:700;"></span>
-            </div>
-          </div><details class="v2-details" open><summary>மூல விதியைச் சரிபார்க்க</summary><blockquote><strong>கருத்தின் சாரம்:</strong> செய்யுளுக்கு இசை தரும் துண்டு <strong>அசை</strong>. தனிக்குறில், தனிநெடில் (+ஒற்று) = <strong>நேரசை</strong>. குறிலிணை, குறில்நெடில் (+ஒற்று) = <strong>நிரையசை</strong>.</blockquote></details>
-</section>
-<section class="v2-card" id="step-6">
-<h2>படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல் <em>(கற்பனை)</em></h2>
-<ol><li><em>&quot;தமிழ்&quot;</em> = நிரையசை.</li><li><em>&quot;பாடல்&quot;</em> = <code>பா</code> (நேர்) + <code>டல்</code> (நேர்).</li><li><em>&quot;காசு&quot;</em>, <em>&quot;பிறப்பு&quot;</em> — குற்றியலுகர ஈற்றில் தொல்காப்பியர் <strong>நேர்பு, நிரைபு</strong> (உரியசை) எனப் பகுக்கிறார்.</li></ol>
-</section>
-<section class="v2-card v2-source" id="step-7">
-<h2>படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</h2>
-<details class="v2-details" open><summary>தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம் &amp; சமச்சீர் கல்வி சான்று</summary><ul><li>**தொல்காப்பியம் — பொருளதிகாரம், செய்யுளியல் 312 / 315 <em>(பேராசிரியர் உரை — <code>tamilvu.org</code>)</em>:**  </li></ul>
-<blockquote><em>&quot;குறிலே நெடிலே குறிலிணை குறினெடி / லொற்றொடு வருதலொடு மெய்ப்பட நாடி / நேரும் நிரையும் என்றிசிற் பெயரே&quot;</em></blockquote>
-<p><em>(மேலும் நேர், நிரை [இயலசை] + நேர்பு, நிரைபு [உரியசை] என 4 அசைகள்; பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</p>
-<ul><li><strong>நன்னூல்:</strong> யாப்பிலக்கணம் இல்லை.</li><li><strong>வீரமாமுனிவர் — தொன்னூல் விளக்கம் (யாப்பதிகாரம்) &amp; சமச்சீர் கல்வி:</strong> நேரசை, நிரையசை என 2 அசைகள் <em>(நூற்பா எண் &amp; பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</li></ul>
-<h3>சந்தேகத்திற்கு நூல் &amp; உரை ஒப்பீட்டுப் பார்வை</h3>
-<ul><li><strong>தொல்காப்பியம் (பேராசிரியர் உரை):</strong> <em>நேர், நிரை, நேர்பு, நிரைபு</em> என <strong>4 அசைகள்</strong>.</li><li><strong>பிற்கால யாப்பிலக்கணம் &amp; சமச்சீர் கல்வி:</strong> <em>நேர், நிரை</em> என <strong>2 அசைகள்</strong> மட்டுமே.</li></ul></details>
-</section>
-<section class="v2-card v2-practice" id="step-8">
-<h2>படி 8: பயிற்சி, பயன்பாடு, படைப்பு</h2>
-<ul><li><strong>விளையாட்டுகள் &amp; படைப்பு:</strong> அசை பிரித்தல் + உங்கள் பெயரையும் ஊரின் பெயரையும் நேர், நிரை எனப் பிரித்தல்.</li><li><strong>பதக்கம்:</strong> <em>'யாப்பு இசைஞர்'</em></li><li><strong>அடுத்த பாடப் புதிர்:</strong> <em>&quot;பேச்சுத் தமிழுக்கும் எழுத்துத் தமிழுக்கும் இடையே பாலம் அமைப்பது எப்படி?&quot;</em></li></ul>
-</section>
-
-    
-    <section class="v2-card" id="interactive-quiz">
-      <div class="flex-between" style="margin-bottom:0.5rem;">
-        <h2 style="margin:0;">ஊடாடும் பயிற்சி (வினாடிவினா)</h2>
-        <span class="chip success" id="quiz-score">மதிப்பெண்: 0 / 3</span>
-      </div>
-      <div id="quiz"></div>
-      <script type="application/json" id="v2-quiz-data">[{"q":"“கல்” என்பது எவ்வகை அசை?","opts":["நேரசை","நிரையசை","நேர்பு"],"ans":0,"why":"தனிக்குறில் + ஒற்று (க + ல்) = நேரசை."},{"q":"“மலர்” என்பது எவ்வகை அசை?","opts":["நேரசை","நிரையசை","நிரைபு"],"ans":1,"why":"குறிலிணை + ஒற்று (மல + ர்) = நிரையசை."},{"q":"தொல்காப்பியர் கூறும் அசைகள் எத்தனை?","opts":["2","4 (நேர், நிரை, நேர்பு, நிரைபு)","6"],"ans":1,"why":"இயலசை 2 + உரியசை 2 = 4 அசைகள்."}]</script>
-    </section>
-
-    <div class="v2-card only-tnpsc" style="border-left:4px solid var(--accent);">
-      <h2>TNPSC பயிற்சி இணைப்பு</h2>
-      <p style="margin:0;">இந்தப் பாடக் கருத்துகளை <strong>406 ஊடாடும் TNPSC தமிழ் வினாக்கள் (22 தேர்வுத் தொகுப்புகள்)</strong> பகுதியில் நேரடியாகப் பயிற்சி செய்யுங்கள்: <a href="../tnpsc-tamil.html"><strong>TNPSC தேர்வு மையம் →</strong></a></p>
+    <div class="asai-row" id="asai-out" aria-live="polite"></div>
+    <div class="only-tnpsc" style="margin-top:.85rem; font-size:.92rem; color:var(--text-muted);">
+      <strong>TNPSC குறிப்பு:</strong> <strong>நேர்</strong> = தனிக்குறில், தனிநெடில் (+ஒற்று) · <strong>நிரை</strong> = குறிலிணை, குறில்நெடில் (+ஒற்று). மெய்யெழுத்து தனியாக அசையாக நிற்காது!
     </div>
+  </section>
 
-    <div class="v2-card only-research" style="border-left:4px solid var(--gold);">
-      <h2>ஆய்வு மாணவருக்கான ஒப்பீட்டு வழிகாட்டி</h2>
-      <p style="margin:0;">தொல்காப்பியம், நன்னூல் மற்றும் வீரமாமுனிவரின் தொன்னூல் விளக்கம் நூற்பா வேறுபாடுகளைப் பக்கவாட்டில் காண <a href="../sources.html"><strong>மூல நூல் ஒப்பீட்டுப் பக்கத்தை →</strong></a> பார்க்கவும்.</p>
+  <!-- 2. வகைப்பாடு விளையாட்டு -->
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">2. நேரா? நிரையா? வகைப்படுத்துங்கள்</h2>
+      <span class="chip success" id="cls-score">சரி: 0 / 8</span>
     </div>
+    <div id="classifier"></div>
+  </section>
 
-    <nav class="lesson-nav-bar" aria-label="பாட வழிசெலுத்தல்">
-      <a href="09_punarchi_iyalbu_vigaaram.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 09: புணரியல் — புணர்ச்சி இலக்கணம் (இயல்பும் விகாரமும்)</span></a>
-      <a href="11_spoken_to_written_present.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 11: பேச்சுத் தமிழும் எழுத்துத் தமிழும் (நிகழ்கால வினைமுற்றுப் பாலம்)</span></a>
-    </nav>
-  </div>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-bottom" style="margin-top:0; border-top:none; padding-top:0;">
-      <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2 ஊடாடும் பாடப் பதிப்பு).</span>
-      <span><a href="../../lessons/10_yappu_asai.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
+  <!-- 3. நிரப்பும் விதிப் பெட்டிகள் -->
+  <section class="v2-card v2-rule">
+    <h2>3. விதியை நீங்களே நிரப்புங்கள்</h2>
+    <p style="line-height:2.3;">
+      தனிக்குறில், தனிநெடில் (+ஒற்று) = <input type="text" class="blank-input" id="b1" placeholder="?"> அசை.
+      குறிலிணை, குறில்நெடில் (+ஒற்று) = <input type="text" class="blank-input" id="b2" placeholder="?"> அசை.
+      தொல்காப்பியர் கூறும் உரியசைகள் (குற்றியலுகர ஈறு): <input type="text" class="blank-input" id="b3" placeholder="?">, <input type="text" class="blank-input" id="b4" placeholder="?">.
+    </p>
+    <div style="display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.45rem;">
+      <button type="button" class="btn btn-primary btn-small" id="check-blanks">விடையைச் சரிபார்க்க</button>
+      <button type="button" class="btn btn-ghost btn-small" id="reset-blanks">மீண்டும் முயல்க</button>
     </div>
-  </div>
-</footer>
+    <p class="blank-fb" id="blank-fb" aria-live="polite"></p>
+    <script type="application/json" id="v2-blanks-data">[{"id":"b1","ans":["நேர்","நேரசை"]},{"id":"b2","ans":["நிரை","நிரையசை"]},{"id":"b3","ans":["நேர்பு"]},{"id":"b4","ans":["நிரைபு"]}]</script>
+    <div class="only-research" style="margin-top:.85rem;">
+      <div class="table-wrap"><table class="data-table">
+        <thead><tr><th>மூல நூல்</th><th>அசை வகைகள்</th></tr></thead>
+        <tbody>
+          <tr><td><strong>தொல்காப்பியம் (செய்யுளியல் 312/315 — பேராசிரியர் உரை)</strong></td><td>நேர், நிரை (இயலசை) + <strong>நேர்பு, நிரைபு</strong> (உரியசை) = <strong>4 அசைகள்</strong>.</td></tr>
+          <tr><td><strong>வீரமாமுனிவர் — தொன்னூல் விளக்கம் &amp; சமச்சீர் கல்வி</strong></td><td>நேரசை, நிரையசை = <strong>2 அசைகள்</strong> மட்டுமே.</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </section>
 
-<script src="../site-config.js"></script>
-<script src="../app.js"></script>
-<script src="../lesson-v2.js"></script>
-</body>
-</html>
+  <!-- 4. வினாடிவினா -->
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">4. ஊடாடும் பயிற்சி (வினாடிவினா)</h2>
+      <span class="chip success" id="quiz-score">மதிப்பெண்: 0 / 5</span>
+    </div>
+    <div id="quiz"></div>
+    <script type="application/json" id="v2-quiz-data">[
+      {"q":"“கல்” என்பது எவ்வகை அசை?","opts":["நேரசை","நிரையசை","நேர்பு"],"ans":0,"why":"தனிக்குறில் + ஒற்று = நேரசை."},
+      {"q":"“தமிழ்” என்பது எவ்வகை அசை?","opts":["நேரசை","நிரையசை","நிரைபு"],"ans":1,"why":"குறிலிணை (தமி) + ஒற்று (ழ்) = நிரையசை."},
+      {"q":"“பாடல்” எவ்வாறு அசை பிரியும்?","opts":["பா (நேர்) + டல் (நேர்)","பாட (நிரை) + ல்","பா (நிரை) + டல் (நேர்)"],"ans":0,"why":"நெடில் முன் குறில் வந்தால் முதலில் நேரசை பிரியும்."},
+      {"q":"“காசு” என்ற குற்றியலுகரச் சொல் தொல்காப்பியர் பார்வையில்:","opts":["நேரசை","நிரையசை","நேர்பு"],"ans":2,"why":"நேர் + குற்றியலுகரம் = நேர்பு (உரியசை)."},
+      {"q":"தொல்காப்பியர் கூறும் மொத்த அசைகள்:","opts":["2","4","6"],"ans":1,"why":"நேர், நிரை, நேர்பு, நிரைபு என 4 அசைகள்."}
+    ]</script>
+  </section>
+
+  <nav class="lesson-nav-bar">
+    <a href="09_punarchi_iyalbu_vigaaram.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 09: புணரியல்</span></a>
+    <a href="11_spoken_to_written_present.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 11: பேச்சு → எழுத்து</span></a>
+  </nav>
+</div></main>
+
+<footer class="site-footer"><div class="container"><div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+  <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2).</span>
+  <span><a href="../../lessons/10_yappu_asai.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
+</div></div></footer>
+
+<script src="../site-config.js"></script><script src="../app.js"></script><script src="../lesson-v2.js"></script>
+<script>
+(() => {
+  const SV=new Set([...'அஇஉஎஒ']), LV=new Set([...'ஆஈஊஏஐஓஔ']), C=new Set([...'கஙசஞடணதநபமயரலவழளறன']);
+  const SS=new Set(['ி','ு','ெ','ொ']), LS=new Set(['ா','ீ','ூ','ே','ை','ோ','ௌ']);
+  function tokenize(word){
+    const s=(word||'').normalize('NFC'), ch=[...s], tok=[];
+    for(let i=0;i<ch.length;i++){
+      const c=ch[i], n=ch[i+1]||'';
+      if(SV.has(c)) tok.push({g:c,k:'Q'});
+      else if(LV.has(c)) tok.push({g:c,k:'N'});
+      else if(c==='ஃ') tok.push({g:c,k:'M'});
+      else if(C.has(c)){
+        if(n==='்'){tok.push({g:c+n,k:'M'});i++;}
+        else if(SS.has(n)){tok.push({g:c+n,k:'Q'});i++;}
+        else if(LS.has(n)){tok.push({g:c+n,k:'N'});i++;}
+        else tok.push({g:c,k:'Q'});
+      }
+    }
+    return tok;
+  }
+  function splitAsai(word){
+    const t=tokenize(word), res=[]; let i=0;
+    while(i<t.length){
+      if(t[i].k==='M'){if(res.length)res[res.length-1].g+=t[i].g;i++;continue;}
+      if(t[i].k==='Q' && i+1<t.length && (t[i+1].k==='Q'||t[i+1].k==='N')){
+        let g=t[i].g+t[i+1].g; i+=2;
+        while(i<t.length && t[i].k==='M'){g+=t[i].g;i++;}
+        res.push({g,type:'நிரை',cls:'nirai'});
+      } else {
+        let g=t[i].g; i++;
+        while(i<t.length && t[i].k==='M'){g+=t[i].g;i++;}
+        res.push({g,type:'நேர்',cls:'ner'});
+      }
+    }
+    return res;
+  }
+  const inp=document.getElementById('asai-in'), out=document.getElementById('asai-out');
+  function update(){
+    const parts=splitAsai(inp.value);
+    out.innerHTML=parts.length?parts.map(p=>`<div class="a-tile ${p.cls}"><span class="w">${p.g}</span><span class="t">${p.type}</span></div>`).join(''):'<span style="color:var(--text-muted);">தமிழ்ச் சொல்லை உள்ளிடவும்…</span>';
+  }
+  inp.addEventListener('input',update);
+  document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{inp.value=b.dataset.w;update();});
+  update();
+
+  const ITEMS=[['கல்','நேர்'],['கனி','நிரை'],['பால்','நேர்'],['மலர்','நிரை'],['நிலா','நிரை'],['ஆ','நேர்'],['கலாம்','நிரை'],['தமிழ்','நிரை']];
+  const done=new Set(), box=document.getElementById('classifier'), sc=document.getElementById('cls-score');
+  ITEMS.forEach(([w,ans],idx)=>{
+    const d=document.createElement('div'); d.className='cls-item'; d.innerHTML=`<strong>${idx+1}. “${w}”</strong>`;
+    const r=document.createElement('div'); r.className='cls-btns'; const fb=document.createElement('p'); fb.className='cls-fb';
+    ['நேர்','நிரை'].forEach(o=>{const b=document.createElement('button');b.type='button';b.className='cls-btn';b.textContent=o;
+      b.onclick=()=>{[...r.children].forEach(c=>c.classList.remove('ok','bad'));
+        if(o===ans){b.classList.add('ok');d.classList.add('done');fb.textContent=`✅ சரி! ${ans} அசை.`;fb.style.color='var(--success)';done.add(idx);sc.textContent=`சரி: ${done.size} / ${ITEMS.length}`;}
+        else{b.classList.add('bad');fb.textContent='❌ மீண்டும் முயலுங்கள்.';fb.style.color='var(--accent)';}
+      };r.appendChild(b);});
+    d.append(r,fb); box.appendChild(d);
+  });
+})();
+</script>
+</body></html>

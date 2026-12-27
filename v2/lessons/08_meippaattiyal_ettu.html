@@ -4,157 +4,184 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>பாடம் 08: மெய்ப்பாட்டியல் — எண்வகை மெய்ப்பாடுகள் (v2) | தமிழ் இலக்கணம்</title>
-<meta name="description" content="மெய்ப்பாட்டியல் — எண்வகை மெய்ப்பாடுகள் — 8-படி எளிய கற்றல், நிலைக்கேற்ற விளக்கம், மூல நூல் ஒப்பீடு மற்றும் ஊடாடும் பயிற்சி.">
+<meta name="description" content="நகை, அழுகை, இளிவரல், மருட்கை, அச்சம், பெருமிதம், வெகுளி, உவகை ஆகிய எண்வகை மெய்ப்பாடுகள் — ஊடாடும் அட்டைகள், வகைப்பாடு விளையாட்டு &amp; வினாடிவினா.">
 <meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../lesson-v2.css">
+<style>
+  .emo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.6rem}
+  .emo-btn{font-family:inherit;border:2px solid var(--border);border-radius:11px;padding:.75rem .5rem;background:var(--bg);color:var(--text);cursor:pointer;text-align:center;font-weight:700;transition:all .15s}
+  .emo-btn .ic{display:block;font-size:1.7rem;line-height:1.3}
+  .emo-btn small{display:block;font-weight:400;font-size:.78rem;color:var(--text-muted)}
+  .emo-btn[aria-pressed="true"]{background:var(--primary-soft);border-color:var(--primary);color:var(--primary)}
+  .emo-panel{margin-top:.85rem;padding:1rem 1.15rem;border-radius:12px;border:2px solid var(--border);background:var(--surface-muted)}
+  .cls-item{border:1px solid var(--border);border-radius:10px;padding:.8rem 1rem;margin-bottom:.6rem;background:var(--bg)}
+  .cls-item.done{border-color:var(--success);background:color-mix(in srgb,var(--success-soft) 40%,var(--bg))}
+  .cls-btns{display:flex;flex-wrap:wrap;gap:.38rem;margin-top:.4rem}
+  .cls-btn{font-family:inherit;font-size:.83rem;font-weight:700;padding:.26rem .65rem;border-radius:999px;border:1.5px solid var(--border-strong);background:var(--surface);color:var(--text);cursor:pointer}
+  .cls-btn.ok{background:var(--success-soft);border-color:var(--success);color:var(--success)}
+  .cls-btn.bad{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .cls-fb{font-size:.86rem;font-weight:600;margin:.3rem 0 0;min-height:1.2em}
+</style>
 </head>
 <body data-learner-level="school">
 <a href="#main-content" class="skip-link">முக்கிய உள்ளடக்கத்திற்குச் செல்</a>
+<header class="site-header"><div class="header-inner">
+  <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
+  <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
+  <nav class="main-nav" id="main-nav"><ul>
+    <li><a href="../index.html">முகப்பு</a></li><li><a href="../learn.html" class="active">பாடங்கள்</a></li>
+    <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li><li><a href="../ask-doubt.html">சந்தேகம்</a></li>
+    <li><a href="../tnpsc-tamil.html">TNPSC</a></li><li><a href="../glossary.html">அகராதி</a></li>
+    <li><a href="../sources.html">மூல நூல்கள்</a></li><li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
+  </ul></nav>
+  <div class="header-actions"><button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button></div>
+</div></header>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a href="../index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
-    <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
-    <nav class="main-nav" id="main-nav" aria-label="முக்கிய வழிசெலுத்தல்">
-      <ul>
-        <li><a href="../index.html">முகப்பு</a></li>
-        <li><a href="../learn.html" class="active">பாடங்கள்</a></li>
-        <li><a href="../grammar-checker.html">பிழை திருத்தி</a></li>
-        <li><a href="../ask-doubt.html">சந்தேகம்</a></li>
-        <li><a href="../tnpsc-tamil.html">TNPSC</a></li>
-        <li><a href="../glossary.html">அகராதி</a></li>
-        <li><a href="../sources.html">மூல நூல்கள்</a></li>
-        <li><a href="../for-teachers.html">ஆசிரியர்கள்</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button>
+<main id="main-content" class="container mt-2 mb-2"><div class="v2-wrap">
+  <nav class="breadcrumb"><a href="../index.html">முகப்பு</a> › <a href="../learn.html">பாடங்கள்</a> › <a href="../learn.html?category=porul">பொருளிலக்கணம்</a> › <span>பாடம் 08 (v2)</span></nav>
+
+  <header class="v2-hero" style="border-left-color:var(--accent);">
+    <div class="card-top"><span class="chip num">பாடம் 08 · v2 ஊடாடும் பாடம்</span><span class="chip">பொருளிலக்கணம்</span><span class="chip gold">சுமார் 15 நிமிடம்</span></div>
+    <h1>சொற்களின்றி உடலில் பேசும் 8 உணர்வுகள்!</h1>
+    <p><strong>இன்று நீங்கள் கற்பவை:</strong> மெய்ப்பாடு என்றால் என்ன, தொல்காப்பியர் கூறும் <strong>எட்டு மெய்ப்பாடுகளையும்</strong> அடையாளம் காணுதல்.</p>
+    <p style="color:var(--text-muted); margin-bottom:.85rem;">மௌன நாடகத்தில் (Mime) ஒரு மாணவன் பேசாமலேயே முகமும் உடலும் அசைத்த விதத்தைப் பார்த்துப் பார்வையாளர்கள் சிரித்தார்கள், திடுக்கிட்டார்கள், கைதட்டினார்கள்!</p>
+    <div style="display:flex; gap:.6rem; flex-wrap:wrap;">
+      <button type="button" class="btn btn-outline btn-small" data-complete-lesson="8">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
+      <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
     </div>
+  </header>
+
+  <div class="level-tabs" role="tablist">
+    <span class="lbl">உங்கள் நிலை:</span>
+    <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
+    <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; மேல்நிலை</button>
+    <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; உரை ஒப்பீடு</button>
   </div>
-</header>
 
-<main id="main-content" class="container mt-2 mb-2">
-  <div class="v2-wrap">
-    <nav class="breadcrumb" aria-label="வழித்தடம்">
-      <a href="../index.html">முகப்பு</a> ›
-      <a href="../learn.html">பாடங்கள்</a> ›
-      <a href="../learn.html?category=porul">பொருளிலக்கணம்</a> ›
-      <span>பாடம் 08 (v2)</span>
-    </nav>
-
-    <header class="v2-hero">
-      <div class="card-top">
-        <span class="chip num">பாடம் 08 · v2</span>
-        <span class="chip">பொருளிலக்கணம்</span>
-      </div>
-      <h1>மெய்ப்பாட்டியல் — எண்வகை மெய்ப்பாடுகள்</h1>
-      <p style="color:var(--text-muted); font-size:0.92rem; margin-bottom:0.5rem;"><strong>கற்றல் நிலை:</strong> நிலை 3 (வகுப்பு 11–12 &amp; போட்டித் தேர்வர்) &amp; நிலை 4 (பட்ட மற்றும் ஆய்வு மாணவர்)</p>
-      <div class="step-check-row"><a href="#step-1" class="step-dot">படி 1</a><a href="#step-2" class="step-dot">படி 2</a><a href="#step-3" class="step-dot">படி 3</a><a href="#step-4" class="step-dot">படி 4</a><a href="#step-5" class="step-dot">படி 5</a><a href="#step-6" class="step-dot">படி 6</a><a href="#step-7" class="step-dot">படி 7</a><a href="#step-8" class="step-dot">படி 8</a></div>
-      <div style="margin-top:1rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-        <button type="button" class="btn btn-outline btn-small" data-complete-lesson="8">☐ பாடத்தை முடித்ததாகக் குறிக்கவும்</button>
-        <button type="button" class="btn btn-ghost btn-small" onclick="window.print()">🖨️ அச்சிடுக</button>
-      </div>
-    </header>
-
-    <div class="level-tabs" role="tablist" aria-label="கற்போர் நிலை">
-      <span class="lbl">உங்கள் நிலை:</span>
-      <button type="button" class="level-tab active" data-set-level="school" role="tab" aria-selected="true">பள்ளி &amp; அடிப்படை</button>
-      <button type="button" class="level-tab" data-set-level="tnpsc" role="tab" aria-selected="false">TNPSC &amp; போட்டித் தேர்வு</button>
-      <button type="button" class="level-tab" data-set-level="research" role="tab" aria-selected="false">ஆய்வு &amp; நூல் ஒப்பீடு</button>
+  <section class="v2-card">
+    <h2>1. எண்வகை மெய்ப்பாடுகளைத் தொட்டுப் பாருங்கள்</h2>
+    <div class="emo-grid" id="emo-grid"></div>
+    <div class="emo-panel" id="emo-panel" aria-live="polite"></div>
+    <div class="only-tnpsc" style="margin-top:.8rem; font-size:.92rem; color:var(--text-muted);">
+      <strong>TNPSC குறிப்பு:</strong> <strong>இளிவரல்</strong> (அருவருப்பு/இழிவு), <strong>மருட்கை</strong> (வியப்பு), <strong>வெகுளி</strong> (சினம்/கோபம்), <strong>உவகை</strong> (மகிழ்ச்சி) ஆகிய 4 சொற்களின் பொருளை அடிக்கடி தேர்வில் கேட்பார்கள்!
     </div>
+  </section>
 
-    <p class="v2-meta-note">குறிப்பு: கீழே உள்ள கதை மற்றும் எடுத்துக்காட்டுகள் கற்பித்தல் நோக்கத்திற்கான கற்பனை எடுத்துக்காட்டுகள்; இவை இலக்கிய மேற்கோள்கள் அல்ல. விதிகள் மட்டுமே மூல நூல்களின் அடிப்படையில் அமைந்துள்ளன.</p>
-
-    <section class="v2-card v2-puzzle" id="step-1">
-<h2>படி 1: ஆர்வமூட்டும் சூழல் (கதை / புதிர்)</h2>
-<blockquote>மௌன நாடகத்தில் (Mime) ஒரு மாணவன் பேசாமலேயே முகமும் உடலும் அசைத்த விதத்தைப் பார்த்துப் பார்வையாளர்கள் சிரித்தார்கள், திடுக்கிட்டார்கள், கைதட்டினார்கள்! வார்த்தைகள் இன்றியே உடலில் வெளிப்படும் முதன்மையான உணர்வு நிலைகள் எத்தனை?</blockquote>
-</section>
-<section class="v2-card" id="step-2">
-<h2>படி 2: பல எடுத்துக்காட்டுகளைக் காணுதல் <em>(கற்பனை)</em></h2>
-<ol><li>நகைச்சுவை → முறுவல் / சிரிப்பு (<strong>நகை</strong>)</li><li>பிரிவு/துயர் → கண்ணீர் (<strong>அழுகை</strong>)</li><li>அழுகிய பழம் → முகம் சுளித்தல் (<strong>இளிவரல்</strong>)</li><li>வானவில் அருகில் → கண் விரிதல் (<strong>மருட்கை</strong>)</li><li>புலி உறுமல் → நடுக்கம் (<strong>அச்சம்</strong>)</li><li>நேர்மை வெற்றி → நெஞ்சு நிமிர்தல் (<strong>பெருமிதம்</strong>)</li><li>அநியாயம் கண்டு → புருவம் சுருங்குதல் (<strong>வெகுளி</strong>)</li><li>தாயைக் கண்ட குழந்தை → மலர்ந்த முகம் (<strong>உவகை</strong>)</li></ol>
-<div class="extra-ex-list"><div class="extra-ex-card"><strong>நகை</strong><br><span style="color:var(--text-muted);">சிரிப்பு / எள்ளல், இளமை, பேதைமை, மடன்</span></div><div class="extra-ex-card"><strong>அழுகை</strong><br><span style="color:var(--text-muted);">துயரம் / இழிவு, இழவு, அசைவு, வறுமை</span></div><div class="extra-ex-card"><strong>பெருமிதம்</strong><br><span style="color:var(--text-muted);">வீரம், கல்வி, தறுகண், இசைமை, கொடை</span></div><div class="extra-ex-card"><strong>உவகை</strong><br><span style="color:var(--text-muted);">மகிழ்ச்சி / செல்வம், புலன், புணர்வு, விளையாட்டு</span></div></div>
-</section>
-<section class="v2-card" id="step-3">
-<h2>படி 3: ஒப்பிட்டு ஒற்றுமை, வேற்றுமை கண்டறிதல்</h2>
-<ul><li><strong>ஒற்றுமை:</strong> உள்ளத்து உணர்வுகள் உடல் (மெய்) வழியாகப் புறத்தே வெளிப்படுகின்றன.</li><li><strong>வேற்றுமை:</strong> வெவ்வேறு காரணங்களால் 8 தனித்தனி உணர்ச்சி வெளிப்பாடுகள் தோன்றுகின்றன.</li></ul>
-</section>
-<section class="v2-card" id="step-4">
-<h2>படி 4: வழிகாட்டும் வினாக்கள்</h2>
-<ol><li><em>மருட்கை</em> (வியப்பு) என்பதும் <em>உவகை</em> (மகிழ்ச்சி) என்பதும் ஒன்றா?</li><li><em>அச்சம்</em> என்பதற்கும் <em>இளிவரல்</em> என்பதற்கும் முகபாவனையில் என்ன வேறுபாடு?</li><li>கேட்டார்க்குக் கண்முன்னே காட்சி தோன்றக் காரணம் என்ன?</li></ol>
-<details class="v2-details"><summary>சிந்திக்க உதவிக்குறிப்பு</summary><p style="margin:0;">மேலே உள்ள எடுத்துக்காட்டுகளை மீண்டும் ஒப்பிட்டு, உங்கள் சொந்தச் சொற்களில் விதியை அடுத்த படியில் எழுதிச் சரிபார்க்கவும்.</p></details>
-</section>
-<section class="v2-card v2-rule" id="step-5">
-<h2>படி 5: மாணவர் தம் சொற்களில் விதியை உருவாக்குதல்</h2>
-
-          <div style="margin-bottom:0.85rem;">
-            <label for="self-rule-8" style="font-weight:700; font-size:0.93rem;">முதலில் உங்கள் சொந்தச் சொற்களில் விதியை எழுதிப் பாருங்கள்:</label>
-            <textarea id="self-rule-8" class="self-rule-box" rows="2" data-self-rule="8" placeholder="இந்தப் பாடத்தின் முக்கிய விதியை ஒரு வரியில் எழுதுங்கள்…"></textarea>
-            <div style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap; margin-top:0.45rem;">
-              <button type="button" class="btn btn-primary btn-small" data-save-rule="8">என் விதியைச் சேமி</button>
-              <span data-rule-fb="8" style="font-size:0.86rem; font-weight:700;"></span>
-            </div>
-          </div><details class="v2-details" open><summary>மூல விதியைச் சரிபார்க்க</summary><blockquote><strong>கருத்தின் சாரம்:</strong> உள்ளத்து உணர்வுகள் உடல் வழியாக வெளிப்படுவதே <strong>மெய்ப்பாடு</strong>. அவை <strong>நகை, அழுகை, இளிவரல், மருட்கை, அச்சம், பெருமிதம், வெகுளி, உவகை</strong> என <strong>எட்டு</strong> வகைப்படும்.</blockquote></details>
-</section>
-<section class="v2-card" id="step-6">
-<h2>படி 6: புதிய எடுத்துக்காட்டுகளிலும் விதிவிலக்குகளிலும் சோதித்தல் <em>(கற்பனை)</em></h2>
-<ol><li><em>&quot;ராக்கெட்டைப் பார்த்து வாய் பிளந்தான்&quot;</em> (மருட்கை).</li><li><em>&quot;நகை&quot;</em> என்பது மகிழ்ச்சி சிரிப்பு மட்டுமல்ல, இகழ்ச்சிச் சிரிப்பையும் உள்ளடக்கும் (பேராசிரியர் உரை).</li></ol>
-</section>
-<section class="v2-card v2-source" id="step-7">
-<h2>படி 7: மூல நூற்பாவுடன் ஒப்பிட்டு உறுதி செய்தல்</h2>
-<details class="v2-details" open><summary>தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம் &amp; சமச்சீர் கல்வி சான்று</summary><ul><li>**தொல்காப்பியம் — பொருளதிகாரம், மெய்ப்பாட்டியல் 3 <em>(பேராசிரியர் உரை — <code>tamilvu.org</code>)</em>:**  </li></ul>
-<blockquote><em>&quot;நகையே அழுகை இளிவரல் மருட்கை / அச்சம் பெருமிதம் வெகுளி உவகையென்று / அப்பால் எட்டே மெய்ப்பாடு என்ப&quot;</em></blockquote>
-<p><em>(பேராசிரியர் உரை: &quot;சொற்கேட்டார்க்குப் பொருள் கண் கூடாதல் மெய்ப்பாடு&quot;. தொடர் நூற்பா எண் &amp; பக்கம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</p>
-<ul><li><strong>நன்னூல்:</strong> பொருளதிகாரம் இல்லை.</li><li><strong>வீரமாமுனிவர் — தொன்னூல் விளக்கம் &amp; சமச்சீர் கல்வி:</strong> <strong>சரிபார்க்க வேண்டும்</strong>.</li></ul>
-<h3>சந்தேகத்திற்கு நூல் &amp; உரை ஒப்பீட்டுப் பார்வை</h3>
-<ul><li><strong>தொல்காப்பியம் (பேராசிரியர் உரை):</strong> எட்டு மெய்ப்பாடுகள் மட்டுமே.</li><li><strong>பிற்கால சுவை மரபு:</strong> 'சாந்தம்' சேர்த்து ஒன்பது சுவைகள் (நவரசம்) எனக் கூறும் மரபு உருவானது <em>(ஆதாரம்: <strong>சரிபார்க்க வேண்டும்</strong>)</em>.</li></ul></details>
-</section>
-<section class="v2-card v2-practice" id="step-8">
-<h2>படி 8: பயிற்சி, பயன்பாடு, படைப்பு</h2>
-<ul><li><strong>விளையாட்டுகள் &amp; படைப்பு:</strong> உணர்வு–மெய்ப்பாடு பொருத்துதல் + ஒரு நிகழ்வில் வெளிப்பட்ட 3 மெய்ப்பாடுகளைக் காரணத்தோடு எழுதுதல்.</li><li><strong>பதக்கம்:</strong> <em>'மெய்ப்பாட்டு அறிஞர்'</em></li><li><strong>அடுத்த பாடப் புதிர்:</strong> <em>&quot;'கல் + சிலை = கற்சிலை' என 'ல்' ஏன் 'ற்'-ஆக மாறியது?&quot;</em></li></ul>
-</section>
-
-    
-    <section class="v2-card" id="interactive-quiz">
-      <div class="flex-between" style="margin-bottom:0.5rem;">
-        <h2 style="margin:0;">ஊடாடும் பயிற்சி (வினாடிவினா)</h2>
-        <span class="chip success" id="quiz-score">மதிப்பெண்: 0 / 3</span>
-      </div>
-      <div id="quiz"></div>
-      <script type="application/json" id="v2-quiz-data">[{"q":"தொல்காப்பிய மெய்ப்பாடுகள் எத்தனை?","opts":["ஆறு","எட்டு","பத்து"],"ans":1,"why":"நகை, அழுகை, இளிவரல், மருட்கை, அச்சம், பெருமிதம், வெகுளி, உவகை."},{"q":"“மருட்கை” என்பதன் பொருள் என்ன?","opts":["கோபம்","வியப்பு","பயம்"],"ans":1,"why":"புதுமை, பெருமை, சிறுமை, ஆக்கம் ஆகியவற்றால் தோன்றும் வியப்பு."},{"q":"“வெகுளி” என்றால் என்ன?","opts":["மகிழ்ச்சி","சினம் (கோபம்)","இரக்கம்"],"ans":1,"why":"வெகுளி என்பது கோபம் / சினம்."}]</script>
-    </section>
-
-    <div class="v2-card only-tnpsc" style="border-left:4px solid var(--accent);">
-      <h2>TNPSC பயிற்சி இணைப்பு</h2>
-      <p style="margin:0;">இந்தப் பாடக் கருத்துகளை <strong>406 ஊடாடும் TNPSC தமிழ் வினாக்கள் (22 தேர்வுத் தொகுப்புகள்)</strong> பகுதியில் நேரடியாகப் பயிற்சி செய்யுங்கள்: <a href="../tnpsc-tamil.html"><strong>TNPSC தேர்வு மையம் →</strong></a></p>
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">2. காட்சி → மெய்ப்பாடு பொருத்துங்கள்</h2>
+      <span class="chip success" id="cls-score">சரி: 0 / 8</span>
     </div>
+    <div id="classifier"></div>
+  </section>
 
-    <div class="v2-card only-research" style="border-left:4px solid var(--gold);">
-      <h2>ஆய்வு மாணவருக்கான ஒப்பீட்டு வழிகாட்டி</h2>
-      <p style="margin:0;">தொல்காப்பியம், நன்னூல் மற்றும் வீரமாமுனிவரின் தொன்னூல் விளக்கம் நூற்பா வேறுபாடுகளைப் பக்கவாட்டில் காண <a href="../sources.html"><strong>மூல நூல் ஒப்பீட்டுப் பக்கத்தை →</strong></a> பார்க்கவும்.</p>
+  <section class="v2-card v2-rule">
+    <h2>3. விதியை நீங்களே நிரப்புங்கள்</h2>
+    <p style="line-height:2.3;">
+      உள்ளத்து உணர்வுகள் <input type="text" class="blank-input" id="b1" placeholder="?"> வழியாக வெளிப்படுவதே <strong>மெய்ப்பாடு</strong>.
+      தொல்காப்பியர் கூறும் மெய்ப்பாடுகள் மொத்தம் <input type="text" class="blank-input" id="b2" inputmode="numeric" placeholder="?"> ஆகும்.
+      வியப்பைக் குறிப்பது <input type="text" class="blank-input" id="b3" placeholder="?">; சினத்தைக் குறிப்பது <input type="text" class="blank-input" id="b4" placeholder="?">.
+    </p>
+    <div style="display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.45rem;">
+      <button type="button" class="btn btn-primary btn-small" id="check-blanks">விடையைச் சரிபார்க்க</button>
+      <button type="button" class="btn btn-ghost btn-small" id="reset-blanks">மீண்டும் முயல்க</button>
     </div>
-
-    <nav class="lesson-nav-bar" aria-label="பாட வழிசெலுத்தல்">
-      <a href="07_agathinai_mutharporul.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 07: அகத்திணையியல் — முதற்பொருள் (நிலமும் பொழுதும்)</span></a>
-      <a href="09_punarchi_iyalbu_vigaaram.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 09: புணரியல் — புணர்ச்சி இலக்கணம் (இயல்பும் விகாரமும்)</span></a>
-    </nav>
-  </div>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-bottom" style="margin-top:0; border-top:none; padding-top:0;">
-      <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2 ஊடாடும் பாடப் பதிப்பு).</span>
-      <span><a href="../../lessons/08_meippaattiyal_ettu.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
+    <p class="blank-fb" id="blank-fb" aria-live="polite"></p>
+    <script type="application/json" id="v2-blanks-data">[{"id":"b1","ans":["உடல்","மெய்","உடம்பு"]},{"id":"b2","ans":["8","எட்டு"]},{"id":"b3","ans":["மருட்கை"]},{"id":"b4","ans":["வெகுளி"]}]</script>
+    <details class="v2-details">
+      <summary>மூல நூற்பாவைப் பார்க்க</summary>
+      <blockquote>“நகையே அழுகை இளிவரல் மருட்கை / அச்சம் பெருமிதம் வெகுளி உவகையென்று / அப்பால் எட்டே மெய்ப்பாடு என்ப”</blockquote>
+      <p style="margin:0; font-size:.9rem;">— தொல்காப்பியம், மெய்ப்பாட்டியல் 3 (பேராசிரியர் உரை).</p>
+    </details>
+    <div class="only-research" style="margin-top:.85rem;">
+      <div class="table-wrap"><table class="data-table">
+        <thead><tr><th>மரபு</th><th>எண்ணிக்கை</th><th>விளக்கம்</th></tr></thead>
+        <tbody>
+          <tr><td><strong>தொல்காப்பியம் (பேராசிரியர் உரை)</strong></td><td>8 மெய்ப்பாடுகள்</td><td>நகை என்பது மகிழ்ச்சிச் சிரிப்பு மட்டுமல்ல, இகழ்ச்சிச் சிரிப்பையும் உள்ளடக்கும்.</td></tr>
+          <tr><td><strong>பிற்கால சுவை மரபு</strong></td><td>9 சுவைகள் (நவரசம்)</td><td>‘சாந்தம்’ என்பதையும் சேர்த்து ஒன்பதாகக் கூறும் மரபு உருவானது.</td></tr>
+        </tbody>
+      </table></div>
     </div>
-  </div>
-</footer>
+  </section>
 
-<script src="../site-config.js"></script>
-<script src="../app.js"></script>
-<script src="../lesson-v2.js"></script>
-</body>
-</html>
+  <section class="v2-card">
+    <div class="flex-between" style="margin-bottom:.5rem;">
+      <h2 style="margin:0;">4. ஊடாடும் பயிற்சி (வினாடிவினா)</h2>
+      <span class="chip success" id="quiz-score">மதிப்பெண்: 0 / 4</span>
+    </div>
+    <div id="quiz"></div>
+    <script type="application/json" id="v2-quiz-data">[
+      {"q":"“ராக்கெட்டைப் பார்த்து வாய் பிளந்தான்” — இது எம்மெய்ப்பாடு?","opts":["அச்சம்","மருட்கை","வெகுளி"],"ans":1,"why":"புதுமை/பெருமையால் ஏற்படும் வியப்பு மருட்கை."},
+      {"q":"“இளிவரல்” என்ற சொல்லின் பொருள்:","opts":["இழிவு / அருவருப்பு","மகிழ்ச்சி","பெருமை"],"ans":0,"why":"இளிவரல் = இழிவு, வறுமை, அருவருப்பு."},
+      {"q":"வீரம், கல்வி, கொடை ஆகியவற்றால் தோன்றும் மெய்ப்பாடு:","opts":["பெருமிதம்","நகை","அழுகை"],"ans":0,"why":"தன்னம்பிக்கையும் உயர்வும் தோற்றுவிக்கும் உணர்வு பெருமிதம்."},
+      {"q":"தொல்காப்பிய மெய்ப்பாட்டியலில் கூறப்படும் எண்வகை உணர்வுகளுள் இல்லாதது எது?","opts":["உவகை","சாந்தம்","வெகுளி"],"ans":1,"why":"சாந்தம் பிற்கால நவரச மரபில் சேர்க்கப்பட்டது."}
+    ]</script>
+  </section>
+
+  <nav class="lesson-nav-bar">
+    <a href="07_agathinai_mutharporul.html" class="lesson-nav-link prev"><span class="dir">← முந்தைய பாடம்</span><span class="lbl">பாடம் 07: அகத்திணையியல்</span></a>
+    <a href="09_punarchi_iyalbu_vigaaram.html" class="lesson-nav-link next"><span class="dir">அடுத்த பாடம் →</span><span class="lbl">பாடம் 09: புணரியல்</span></a>
+  </nav>
+</div></main>
+
+<footer class="site-footer"><div class="container"><div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+  <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம் (v2).</span>
+  <span><a href="../../lessons/08_meippaattiyal_ettu.html">முந்தைய பதிப்பைப் பார்க்க</a></span>
+</div></div></footer>
+
+<script src="../site-config.js"></script><script src="../app.js"></script><script src="../lesson-v2.js"></script>
+<script>
+(() => {
+  const EMOS = [
+    ['நகை','😄','சிரிப்பு / எள்ளல்','நகைச்சுவை கேட்டு முறுவலித்தல்','எள்ளல், இளமை, பேதைமை, மடன்'],
+    ['அழுகை','😢','துயரம் / கண்ணீர்','பிரிவு, இழப்பு நேரும்போது கண்ணீர்','இழிவு, இழவு, அசைவு, வறுமை'],
+    ['இளிவரல்','😖','இழிவு / அருவருப்பு','அழுகிய பழத்தைக் கண்டு முகம் சுளித்தல்','மூப்பு, பிணி, வருத்தம், மென்மை'],
+    ['மருட்கை','😲','வியப்பு','வானவில் அல்லது ராக்கெட்டைக் கண்டு கண் விரிதல்','புதுமை, பெருமை, சிறுமை, ஆக்கம்'],
+    ['அச்சம்','😨','பயம் / நடுக்கம்','புலி உறுமலைக் கேட்டு நடுங்குதல்','அணங்கு, விலங்கு, கள்வர், இறை'],
+    ['பெருமிதம்','🦁','உயர்வு / வீரம்','நேர்மை வெற்றியால் நெஞ்சு நிமிர்தல்','கல்வி, தறுகண், இசைமை, கொடை'],
+    ['வெகுளி','😠','சினம் / கோபம்','அநியாயம் கண்டு புருவம் சுருங்குதல்','உறுப்பறை, குடிகோள், அலை, கொலை'],
+    ['உவகை','🥰','மகிழ்ச்சி','தாயைக் கண்ட குழந்தையின் மலர்ந்த முகம்','செல்வம், புலன், புணர்வு, விளையாட்டு']
+  ];
+  const grid = document.getElementById('emo-grid');
+  const panel = document.getElementById('emo-panel');
+  function show(i){
+    const [n,ic,sub,ex,src]=EMOS[i];
+    panel.innerHTML = `<h3 style="margin:0 0 .35rem;color:var(--primary);">${ic} ${n} (${sub})</h3><p style="margin:0 0 .3rem;"><strong>உடல் வெளிப்பாடு:</strong> ${ex}</p><p style="margin:0;font-size:.88rem;color:var(--text-muted);"><strong>தொல்காப்பியக் காரணங்கள்:</strong> ${src}</p>`;
+  }
+  EMOS.forEach(([n,ic,sub],i)=>{
+    const b=document.createElement('button'); b.type='button'; b.className='emo-btn'; b.setAttribute('aria-pressed',i===0?'true':'false');
+    b.innerHTML=`<span class="ic">${ic}</span>${n}<small>${sub}</small>`;
+    b.onclick=()=>{[...grid.children].forEach(c=>c.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');show(i);};
+    grid.appendChild(b);
+  });
+  show(0);
+
+  const ITEMS = [
+    ['நகைச்சுவை → முறுவல் / சிரிப்பு','நகை'],
+    ['பிரிவு/துயர் → கண்ணீர்','அழுகை'],
+    ['அழுகிய பழம் → முகம் சுளித்தல்','இளிவரல்'],
+    ['வானவில் அருகில் → கண் விரிதல்','மருட்கை'],
+    ['புலி உறுமல் → நடுக்கம்','அச்சம்'],
+    ['நேர்மை வெற்றி → நெஞ்சு நிமிர்தல்','பெருமிதம்'],
+    ['அநியாயம் கண்டு → புருவம் சுருங்குதல்','வெகுளி'],
+    ['தாயைக் கண்ட குழந்தை → மலர்ந்த முகம்','உவகை']
+  ];
+  const NAMES = EMOS.map(e=>e[0]);
+  const done = new Set(); const box = document.getElementById('classifier'); const sc = document.getElementById('cls-score');
+  ITEMS.forEach(([txt,ans],idx)=>{
+    const d=document.createElement('div'); d.className='cls-item'; d.innerHTML=`<strong>${idx+1}. ${txt}</strong>`;
+    const r=document.createElement('div'); r.className='cls-btns'; const fb=document.createElement('p'); fb.className='cls-fb';
+    NAMES.forEach(o=>{const b=document.createElement('button'); b.type='button'; b.className='cls-btn'; b.textContent=o;
+      b.onclick=()=>{[...r.children].forEach(c=>c.classList.remove('ok','bad'));
+        if(o===ans){b.classList.add('ok');d.classList.add('done');fb.textContent=`✅ சரி! ${ans}.`;fb.style.color='var(--success)';done.add(idx);sc.textContent=`சரி: ${done.size} / ${ITEMS.length}`;}
+        else{b.classList.add('bad');fb.textContent='❌ மீண்டும் முயலுங்கள்.';fb.style.color='var(--accent)';}
+      }; r.appendChild(b);});
+    d.append(r,fb); box.appendChild(d);
+  });
+})();
+</script>
+</body></html>
