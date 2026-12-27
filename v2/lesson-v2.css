@@ -1,0 +1,215 @@
+/* தமிழ் இலக்கணம் v2 — Interactive Lesson Design System */
+.v2-wrap {
+  max-width: 50rem;
+  margin: 0 auto;
+  font-family: 'Catamaran', 'Noto Sans Tamil', sans-serif;
+}
+.v2-hero {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+.v2-hero h1 {
+  font-family: 'Catamaran', 'Noto Serif Tamil', serif;
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  font-weight: 800;
+  margin: 0.45rem 0 0.65rem;
+  line-height: 1.38;
+}
+.v2-meta-note {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  font-style: italic;
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.6rem 0.95rem;
+  margin-bottom: 1.15rem;
+}
+
+/* Level tabs */
+.level-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+  align-items: center;
+  box-shadow: var(--shadow-sm);
+}
+.level-tabs span.lbl {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-right: 0.25rem;
+}
+.level-tab {
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface-muted);
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.level-tab:hover { border-color: var(--primary); }
+.level-tab.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+[data-theme="dark"] .level-tab.active { color: #0c1420; }
+
+/* Interactive step cards */
+.v2-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.35rem 1.45rem;
+  margin-bottom: 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+.v2-card.v2-puzzle { border-left: 4px solid var(--accent); background: color-mix(in srgb, var(--accent-soft) 24%, var(--surface)); }
+.v2-card.v2-rule { border-left: 4px solid var(--success); background: color-mix(in srgb, var(--success-soft) 32%, var(--surface)); }
+.v2-card.v2-source { border-left: 4px solid var(--gold); }
+.v2-card.v2-practice { border-left: 4px solid var(--primary); background: color-mix(in srgb, var(--primary-soft) 26%, var(--surface)); }
+.v2-card h2 {
+  font-family: 'Catamaran', 'Noto Serif Tamil', serif;
+  font-size: 1.22rem;
+  font-weight: 800;
+  margin: 0 0 0.75rem;
+  color: var(--primary);
+}
+.v2-card.v2-rule h2 { color: var(--success); }
+.v2-card.v2-source h2 { color: var(--gold); }
+.v2-card.v2-puzzle h2 { color: var(--accent); }
+.v2-card blockquote {
+  margin: 0.6rem 0;
+  padding: 0.85rem 1.1rem;
+  border-left: 3px solid var(--primary);
+  background: var(--primary-soft);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-family: var(--font-serif);
+  color: var(--text);
+}
+.v2-card ul, .v2-card ol { margin: 0.45rem 0 0.7rem; padding-left: 1.35rem; }
+.v2-card li { margin-bottom: 0.42rem; }
+
+/* Collapsible details */
+.v2-details {
+  margin-top: 0.75rem;
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.7rem 1rem;
+}
+.v2-details summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--primary);
+}
+.v2-details[open] summary { margin-bottom: 0.45rem; }
+
+/* Fillable inputs */
+.blank-input {
+  display: inline-block;
+  width: 6.5rem !important;
+  padding: 0.2rem 0.45rem !important;
+  margin: 0 0.15rem;
+  text-align: center;
+  font-weight: 800;
+  font-size: 0.98rem;
+  border: 2px solid var(--border-strong);
+  border-radius: 7px;
+  background: var(--bg);
+  color: var(--text);
+}
+.blank-input.ok { border-color: var(--success); background: var(--success-soft); color: var(--success); }
+.blank-input.bad { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.blank-fb { margin: 0.6rem 0 0; font-weight: 700; min-height: 1.4em; font-size: 0.94rem; }
+
+.self-rule-box {
+  width: 100%;
+  margin-top: 0.5rem;
+  font-family: inherit;
+  font-size: 0.98rem;
+  padding: 0.65rem 0.85rem;
+  border: 2px solid var(--border-strong);
+  border-radius: 9px;
+  background: var(--bg);
+  color: var(--text);
+}
+.self-rule-box:focus { outline: none; border-color: var(--success); }
+
+/* Quiz */
+.quiz-item { border-top: 1px dashed var(--border); padding-top: 0.9rem; margin-top: 0.9rem; }
+.quiz-item:first-child { border-top: none; padding-top: 0; margin-top: 0; }
+.quiz-opts { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.4rem; }
+.quiz-opt {
+  font-family: inherit;
+  font-size: 0.96rem;
+  font-weight: 700;
+  padding: 0.45rem 0.95rem;
+  border-radius: 8px;
+  border: 2px solid var(--border-strong);
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.quiz-opt:hover { border-color: var(--primary); }
+.quiz-opt.correct { background: var(--success-soft); border-color: var(--success); color: var(--success); }
+.quiz-opt.wrong { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+.quiz-fb { font-size: 0.92rem; margin: 0.45rem 0 0; min-height: 1.4em; font-weight: 600; }
+
+/* Extra example chips */
+.extra-ex-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.65rem;
+  margin-top: 0.7rem;
+}
+.extra-ex-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.93rem;
+}
+.extra-ex-card strong { color: var(--primary); }
+
+/* Level visibility helpers */
+.only-school, .only-tnpsc, .only-research { display: none; }
+body[data-learner-level="school"] .only-school { display: block; }
+body[data-learner-level="tnpsc"] .only-tnpsc { display: block; }
+body[data-learner-level="research"] .only-research { display: block; }
+
+/* Step progress dots */
+.step-check-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.85rem;
+  align-items: center;
+}
+.step-dot {
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  text-decoration: none;
+}
+.step-dot:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
