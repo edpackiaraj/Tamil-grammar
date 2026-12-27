@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>செய்யறிவுத் தமிழ் உதவியாளர் (AI) | தமிழ் இலக்கணம்</title>
+<meta name="description" content="பாதுகாப்பான Google Apps Script பின்னணியுடன் இயங்கும் செய்யறிவுத் தமிழ் இலக்கண உதவியாளர் — சந்தேகத் தீர்வு, பிழை திருத்தம், பயிற்சி வினா உருவாக்கம்.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;700&family=Mukta+Malar:wght@400;600;700&family=Noto+Serif+Tamil:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- SEO & Social Meta -->
+<meta name="robots" content="index, follow">
+<meta name="author" content="Edward Packiaraj S">
+<meta name="keywords" content="தமிழ் இலக்கணம், Tamil grammar, தொல்காப்பியம், நன்னூல், TNPSC தமிழ், இலக்கணப் பிழை திருத்தி, யாப்பு, அணி, புணர்ச்சி, முறை">
+<link rel="canonical" href="https://tamililakkanam.netlify.app/ai-assistant.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ta_IN">
+<meta property="og:site_name" content="தமிழ் இலக்கணம்">
+<meta property="og:title" content="செய்யறிவுத் தமிழ் உதவியாளர் (AI) | தமிழ் இலக்கணம்">
+<meta property="og:description" content="பாதுகாப்பான Google Apps Script பின்னணியுடன் இயங்கும் செய்யறிவுத் தமிழ் இலக்கண உதவியாளர் — சந்தேகத் தீர்வு, பிழை திருத்தம், பயிற்சி வினா உருவாக்கம்.">
+<meta property="og:url" content="https://tamililakkanam.netlify.app/ai-assistant.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://tamililakkanam.netlify.app/og-thumbnail.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="தமிழ் இலக்கணம் — ஓலைச்சுவடி, எழுத்தாணி, குத்துவிளக்கு மற்றும் த சின்னம்">
+<meta name="twitter:image" content="https://tamililakkanam.netlify.app/og-thumbnail.jpg">
+<meta name="twitter:title" content="செய்யறிவுத் தமிழ் உதவியாளர் (AI) | தமிழ் இலக்கணம்">
+<meta name="twitter:description" content="பாதுகாப்பான Google Apps Script பின்னணியுடன் இயங்கும் செய்யறிவுத் தமிழ் இலக்கண உதவியாளர் — சந்தேகத் தீர்வு, பிழை திருத்தம், பயிற்சி வினா உருவாக்கம்.">
+</head>
+<body>
+<a href="#main-content" class="skip-link">முக்கிய உள்ளடக்கத்திற்குச் செல்</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
+    <button class="nav-toggle" type="button" aria-label="மெனு திறக்கவும்">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="முக்கிய வழிசெலுத்தல்">
+      <ul>
+        <li><a href="index.html">முகப்பு</a></li>
+        <li><a href="learn.html">பாடங்கள்</a></li>
+        <li><a href="grammar-checker.html">பிழை திருத்தி</a></li>
+        <li><a href="ai-assistant.html" class="active">செய்யறிவு</a></li>
+        <li><a href="tnpsc-tamil.html">TNPSC</a></li>
+        <li><a href="glossary.html">அகராதி</a></li>
+        <li><a href="about.html">நோக்கங்கள்</a></li>
+        <li><a href="donate.html">ஆதரவு</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="இருள் பயன்முறைக்கு மாற்று">🌙</button>
+    </div>
+  </div>
+</header>
+
+<main id="main-content" class="container mt-2 mb-2">
+  <nav class="breadcrumb" aria-label="வழித்தடம்">
+    <a href="index.html">முகப்பு</a> › <span>செய்யறிவு உதவியாளர்</span>
+  </nav>
+
+  <div class="page-hero">
+    <span class="eyebrow">செய்யறிவு (AI) · Google Apps Script பாதுகாப்பு</span>
+    <h1>செய்யறிவுத் தமிழ் இலக்கண உதவியாளர்</h1>
+    <p>தமிழ் இலக்கணச் சந்தேகங்களைக் கேளுங்கள், வாக்கியங்களைத் திருத்துங்கள் அல்லது உடனடிப் பயிற்சி வினாக்களை உருவாக்குங்கள். Apps Script இணைக்கப்படாதபோது, தளத்தின் <strong>உள்ளூர் தரவுத்தொகுப்பு (Offline KB)</strong> மூலம் உடனடிப் பதில்கள் வழங்கப்படும்.</p>
+  </div>
+
+  <div class="checker-card">
+    <div class="flex-between mb-1">
+      <div class="filter-row" id="ai-mode-group" style="margin:0;">
+        <span class="filter-label">பயன்முறை:</span>
+        <button type="button" class="chip active" data-mode="explain">சந்தேக விளக்கம்</button>
+        <button type="button" class="chip" data-mode="correct">வாக்கியம் திருத்து</button>
+        <button type="button" class="chip" data-mode="quiz">பயிற்சி வினா உருவாக்கு</button>
+      </div>
+      <span id="ai-status-badge" class="chip gold">உள்ளூர் தரவு பயன்முறை</span>
+    </div>
+
+    <label for="ai-prompt" style="display:block; font-weight:700; margin-bottom:0.4rem;">உங்கள் கேள்வி அல்லது தமிழ் உரையை உள்ளிடவும்:</label>
+    <textarea id="ai-prompt" rows="4" placeholder="உதாரணம்: 'ஓடாக் குதிரை' என்பதில் வல்லினம் ஏன் மிகுகிறது? தொல்காப்பியம் vs நன்னூல் அடிப்படையில் விளக்குக."></textarea>
+
+    <div class="sample-chips">
+      <button type="button" class="chip" data-mode="explain" data-prompt="ஆகுபெயர் 7-ஆ அல்லது 16-ஆ? மூல நூல் அடிப்படையில் விளக்குக.">ஆகுபெயர் ஒப்பீடு</button>
+      <button type="button" class="chip" data-mode="correct" data-prompt="அவர்கள் வந்தது. வந்தப் பையன் ஒரு அரசன் கதையை படிக்க சென்றான்.">வாக்கியப் பிழை திருத்து</button>
+      <button type="button" class="chip" data-mode="quiz" data-prompt="வல்லினம் மிகுதல் மற்றும் ஈறுகெட்ட எதிர்மறைப் பெயரெச்சத்தில் 3 TNPSC வினாக்கள் உருவாக்குக.">TNPSC வினா உருவாக்கு</button>
+    </div>
+
+    <div style="display:flex; gap:0.75rem; flex-wrap:wrap; margin-top:0.85rem;">
+      <button type="button" class="btn btn-primary btn-large" id="ai-submit">செய்யறிவிடம் கேட்கவும்</button>
+      <button type="button" class="btn btn-ghost" id="ai-clear">அழிக்க</button>
+    </div>
+
+    <div id="ai-output" style="margin-top:1.5rem;"></div>
+
+    <div class="verify-note">
+      <strong>பாதுகாப்புக் குறிப்பு:</strong> API Key ஒருபோதும் இந்த இணையப் பக்கத்தில் சேமிக்கப்படுவதில்லை. Google Apps Script Web App URL-ஐ <code>site-config.js</code> கோப்பில் இணைக்கும்போது, அனைத்துச் செய்யறிவுக் கோரிக்கைகளும் பாதுகாப்பாக Google Apps Script வழியாகவே செல்லும்.
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true">த</span>தமிழ் இலக்கணம்</a>
+        <p>தொல்காப்பியம், நன்னூல், வீரமாமுனிவரின் தொன்னூல் விளக்கம், செந்தமிழ் இலக்கணம், கொடுந்தமிழ் இலக்கணம் ஆகிய நூல்களின் அடிப்படையில் இலவசத் தமிழ் இலக்கணக் கற்றல் தளம்.</p>
+      </div>
+      <div class="footer-col">
+        <h4>கற்றல்</h4>
+        <ul>
+          <li><a href="learn.html">அனைத்துப் பாடங்கள் (80)</a></li>
+          <li><a href="sources.html">மூல நூல் ஒப்பீடு</a></li>
+          <li><a href="for-teachers.html">ஆசிரியர்கள் வழிகாட்டி</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>கருவிகள்</h4>
+        <ul>
+          <li><a href="grammar-checker.html">இலக்கணப் பிழை திருத்தி</a></li>
+          <li><a href="ask-doubt.html">சந்தேகத் தீர்ப்பகம்</a></li>
+          <li><a href="ai-assistant.html">செய்யறிவு உதவியாளர்</a></li>
+          <li><a href="glossary.html">கலைச்சொல் அகராதி</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>தளம் பற்றி</h4>
+        <ul>
+          <li><a href="about.html">நோக்கங்கள் &amp; வழிகாட்டி</a></li>
+          <li><a href="donate.html">ஆதரவு &amp; நன்கொடை</a></li>
+          <li><a href="tnpsc-tamil.html">TNPSC தமிழ் தேர்வுகள்</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 தமிழ் இலக்கணக் கற்றல் தளம்.</span>
+      <span>பாதுகாப்பான Apps Script AI கட்டமைப்பு.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="site-config.js"></script>
+<script src="app.js"></script>
+<script src="grammar-rules.js"></script>
+<script src="doubts-data.js"></script>
+<script src="lessons-data.js"></script>
+<script>
+(() => {
+  const promptEl = document.getElementById('ai-prompt');
+  const submitBtn = document.getElementById('ai-submit');
+  const clearBtn = document.getElementById('ai-clear');
+  const outputEl = document.getElementById('ai-output');
+  const statusBadge = document.getElementById('ai-status-badge');
+  const modeBtns = document.querySelectorAll('#ai-mode-group .chip');
+
+  const endpoint = ((window.SITE_CONFIG && window.SITE_CONFIG.appsScriptUrl) || '').trim();
+  let mode = 'explain';
+
+  if (endpoint) {
+    statusBadge.textContent = '● Apps Script AI இணைக்கப்பட்டுள்ளது';
+    statusBadge.className = 'chip success';
+  }
+
+  modeBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      modeBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      mode = btn.dataset.mode;
+    });
+  });
+
+  document.querySelectorAll('[data-prompt]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      mode = btn.dataset.mode || 'explain';
+      modeBtns.forEach(b => b.classList.toggle('active', b.dataset.mode === mode));
+      promptEl.value = btn.dataset.prompt;
+      runAssistant();
+    });
+  });
+
+  function escapeHtml(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+
+  function localFallback(text) {
+    const q = text.toLowerCase();
+
+    if (mode === 'correct') {
+      const rules = (window.GRAMMAR_RULES || []).filter(r => text.includes(r.find));
+      if (rules.length > 0) {
+        let fixed = text;
+        rules.forEach(r => { fixed = fixed.split(r.find).join(r.fix); });
+        return `
+          <div class="doubt-answer">
+            <span class="chip small gold">உள்ளூர் பிழை திருத்தி பதில்</span>
+            <h3 style="margin-top:0.5rem;">திருத்தப்பட்ட வாக்கியம்</h3>
+            <p class="fix-mark" style="display:inline-block; padding:0.4rem 0.7rem;">${escapeHtml(fixed)}</p>
+            <ul style="margin-top:0.65rem; padding-left:1.3rem;">
+              ${rules.map(r => `<li><strong>${escapeHtml(r.find)} → ${escapeHtml(r.fix)}:</strong> ${escapeHtml(r.why)} <a href="${r.lessonUrl}">(${r.lesson})</a></li>`).join('')}
+            </ul>
+          </div>`;
+      }
+      return `<div class="doubt-answer"><p>நேரடி விதிப் பிழைகள் ஏதும் கிடைக்கவில்லை. மேலும் ஆழமான ஆய்வுக்கு Google Apps Script AI இணைப்பைச் செயல்படுத்தலாம்.</p></div>`;
+    }
+
+    if (mode === 'quiz') {
+      return `
+        <div class="doubt-answer">
+          <span class="chip small gold">உள்ளூர் மாதிரி வினாக்கள்</span>
+          <h3 style="margin-top:0.5rem;">பயிற்சிக்குத் தயார்!</h3>
+          <p>புதிய TNPSC/TET வினாக்களைத் தானாக உருவாக்க Google Apps Script AI இணைப்பைச் சேர்க்கவும். அதுவரை, எமது <strong>129 சரிபார்க்கப்பட்ட TNPSC வினாக்களை</strong> நேரடியாக எழுதிப் பயிற்சி செய்யலாம்:</p>
+          <a href="tnpsc-tamil.html" class="btn btn-primary btn-small">TNPSC தேர்வு மையத்திற்குச் செல் →</a>
+        </div>`;
+    }
+
+    const kb = window.DOUBTS_KB || [];
+    const hit = kb.find(item => item.keywords.some(k => q.includes(k.toLowerCase())));
+    if (hit) {
+      return `
+        <div class="doubt-answer">
+          <span class="chip small gold">உள்ளூர் ஆதாரத் தரவு பதில்</span>
+          <h3 style="margin-top:0.5rem;">${escapeHtml(hit.q)}</h3>
+          <p>${escapeHtml(hit.answer)}</p>
+          <p><strong>எடுத்துக்காட்டு:</strong> ${escapeHtml(hit.example)}</p>
+          <p style="font-size:0.88rem; color:var(--text-muted);"><strong>மூல நூல்:</strong> ${escapeHtml(hit.source)} · <a href="${hit.lessonUrl}"><strong>${hit.lesson} →</strong></a></p>
+        </div>`;
+    }
+
+    const lessons = (window.TAMIL_LESSONS || []).filter(l => `${l.title} ${l.desc}`.toLowerCase().includes(q)).slice(0, 3);
+    if (lessons.length > 0) {
+      return `
+        <div class="doubt-answer">
+          <span class="chip small gold">தொடர்புடைய பாடங்கள்</span>
+          <h3 style="margin-top:0.5rem;">உங்கள் கேள்விக்குரிய பாடங்கள்</h3>
+          <ul>${lessons.map(l => `<li><a href="${l.url}"><strong>பாடம் ${String(l.number).padStart(2, '0')}: ${escapeHtml(l.title)}</strong></a></li>`).join('')}</ul>
+        </div>`;
+    }
+
+    return `
+      <div class="doubt-answer">
+        <span class="chip small gold">உள்ளூர் பயன்முறை</span>
+        <h3 style="margin-top:0.5rem;">Apps Script AI இணைக்கப்படவில்லை</h3>
+        <p>தற்போது நேரடிச் செய்யறிவு (Gemini AI) சேவை இணைக்கப்படாததால் உள்ளூர் தரவுத்தொகுப்பு மட்டும் தேடப்பட்டது. முழு AI திறனுக்கு <code>apps-script/Code.gs</code> கோப்பைப் பதிவேற்றி, அதன் Web App URL-ஐ <code>site-config.js</code>-இல் சேர்க்கவும்.</p>
+      </div>`;
+  }
+
+  async function runAssistant() {
+    const text = promptEl.value.trim();
+    if (!text) return;
+
+    if (!endpoint) {
+      outputEl.innerHTML = localFallback(text);
+      return;
+    }
+
+    submitBtn.disabled = true;
+    outputEl.innerHTML = '<div class="doubt-answer"><p>செய்யறிவு பதில் உருவாக்கப்படுகிறது…</p></div>';
+
+    try {
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({ mode, prompt: text })
+      });
+      const data = await res.json();
+      if (data && data.ok && data.answer) {
+        outputEl.innerHTML = `
+          <div class="doubt-answer">
+            <span class="chip small success">செய்யறிவு (AI) பதில்</span>
+            <div style="white-space:pre-wrap; margin-top:0.65rem;">${escapeHtml(data.answer)}</div>
+            <p class="verify-note" style="margin-top:0.9rem;">செய்யறிவுப் பதில்களைத் தொல்காப்பியம் / நன்னூல் / சமச்சீர் கல்விப் பாடநூல்களுடன் சரிபார்த்துப் பயன்படுத்தவும்.</p>
+          </div>`;
+      } else {
+        outputEl.innerHTML = `<div class="doubt-answer"><p>பிழை: ${escapeHtml((data && data.error) || 'பதில் பெற இயலவில்லை.')}</p></div>` + localFallback(text);
+      }
+    } catch (_) {
+      outputEl.innerHTML = localFallback(text);
+    } finally {
+      submitBtn.disabled = false;
+    }
+  }
+
+  submitBtn.addEventListener('click', runAssistant);
+  clearBtn.addEventListener('click', () => {
+    promptEl.value = '';
+    outputEl.innerHTML = '';
+    promptEl.focus();
+  });
+})();
+</script>
+</body>
+</html>

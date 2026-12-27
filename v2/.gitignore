@@ -1,0 +1,14 @@
+# Temporary & scratch files
+scratch/
+__pycache__/
+*.pyc
+*.pyo
+
+# Large raw PDFs (not needed for GitHub Pages)
+tnpsc/raw_pdfs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
