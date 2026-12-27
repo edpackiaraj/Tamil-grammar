@@ -146,4 +146,21 @@
     if (homeProgText) homeProgText.textContent = `${count} / 80 பாடங்கள் (${pct}%) முடித்துள்ளீர்கள்`;
     if (homeProgFill) homeProgFill.style.width = `${pct}%`;
   }
+
+  // ---------- Privacy-friendly Google Analytics 4 Loader ----------
+  // Activates automatically once site-config.js has a real gaMeasurementId (G-XXXXXXXXXX)
+  const gaId = window.SITE_CONFIG && typeof window.SITE_CONFIG.gaMeasurementId === 'string'
+    ? window.SITE_CONFIG.gaMeasurementId.trim()
+    : '';
+  if (/^G-[A-Z0-9]+$/i.test(gaId) && gaId !== 'G-XXXXXXXXXX') {
+    const gtagScript = document.createElement('script');
+    gtagScript.async = true;
+    gtagScript.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(gaId)}`;
+    document.head.appendChild(gtagScript);
+
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function gtag() { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', gaId, { anonymize_ip: true });
+  }
 })();

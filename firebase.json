@@ -1,0 +1,21 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      ".gitignore",
+      ".nojekyll",
+      "**/.*",
+      "**/node_modules/**",
+      "scratch/**",
+      "apps-script/**",
+      "tnpsc/raw_pdfs/**",
+      "**/*.md",
+      "**/*.py",
+      "tnpsc/*.txt"
+    ],
+    "cleanUrls": false,
+    "trailingSlash": false
+  }
+}

@@ -1,0 +1,32 @@
+# Google Analytics, Search Console & SEO இணைப்பு வழிகாட்டி
+
+அனைத்து **92 HTML பக்கங்களிலும்** (`11` முதன்மைப் பக்கங்கள் + `81` பாடப் பக்கங்கள்) SEO meta tags, Open Graph, Twitter Card, Canonical URL, `sitemap.xml`, `robots.txt` மற்றும் **JSON-LD (Schema.org)** கட்டமைப்பு சேர்க்கப்பட்டு விட்டன.
+
+---
+
+## 1. Google Analytics 4 (GA4) இணைப்பது (2 நிமிடங்கள்)
+1. [https://analytics.google.com](https://analytics.google.com) சென்று புதிய **Property** உருவாக்கி, **Web Data Stream**-இல் உங்கள் இணையதள முகவரியை (`https://edpackiaraj.github.io/Tamil-grammar/`) சேர்க்கவும்.
+2. கிடைக்கும் **Measurement ID** (`G-XXXXXXXXXX`) என்பதை நகலெடுக்கவும்.
+3. **`site-config.js`** கோப்பில்:
+   ```js
+   gaMeasurementId: 'G-XXXXXXXXXX',
+   ```
+   என ஒட்டிச் சேமித்து GitHub / Firebase-க்கு push செய்யவும்.  
+   *(உடனே அனைத்து 92 பக்கங்களிலும் தனியுரிமைப் பாதுகாப்புடன் (`anonymize_ip: true`) GA4 தானாக இயங்கும்!)*
+
+---
+
+## 2. Google Search Console இணைப்பது (2 நிமிடங்கள்)
+1. [https://search.google.com/search-console](https://search.google.com/search-console) திறந்து **URL prefix** பகுதியில் உங்கள் தள முகவரியை உள்ளிடவும்.
+2. **HTML tag** சரிபார்ப்பு முறையைத் தேர்ந்தெடுத்து, கிடைக்கும் `content="..."` குறியீட்டை மட்டும் நகலெடுக்கவும்.
+3. **`index.html`** கோப்பில் உள்ள:
+   ```html
+   <meta name="google-site-verification" content="GOOGLE_SEARCH_CONSOLE_CODE">
+   ```
+   என்ற இடத்தில் உங்கள் குறியீட்டை மாற்றி push செய்யவும்.
+4. Search Console-இல் **Verify** கிளிக் செய்தவுடன், இடது மெனுவில் **Sitemaps** சென்று **`sitemap.xml`** என்பதைச் சமர்ப்பிக்கவும்!
+
+---
+
+## 3. Firebase அல்லது தனிப்பயன் Domain-க்கு மாறும்போது
+- `site-config.js`, `sitemap.xml`, `robots.txt` மற்றும் `<link rel="canonical">` ஆகியவற்றில் உள்ள `https://edpackiaraj.github.io/Tamil-grammar` முகவரியை உங்கள் புதிய முகவரிக்கு மாற்றினால் போதும்.
