@@ -204,6 +204,24 @@
   body[data-learner-level="primary"] .only-primary { display: block; }
   body[data-learner-level="school"] .only-school { display: block; }
   body[data-learner-level="research"] .only-research { display: block; }
+
+  .blank-input {
+    display: inline-block;
+    width: 6.5rem !important;
+    padding: 0.2rem 0.45rem !important;
+    margin: 0 0.15rem;
+    text-align: center;
+    font-weight: 800;
+    font-size: 1rem;
+    border: 2px solid var(--border-strong);
+    border-radius: 7px;
+    background: var(--bg);
+    color: var(--text);
+  }
+  .blank-input.sm { width: 4rem !important; }
+  .blank-input.ok { border-color: var(--success); background: var(--success-soft); color: var(--success); }
+  .blank-input.bad { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+  .blank-fb { margin: 0.6rem 0 0; font-weight: 700; min-height: 1.4em; font-size: 0.94rem; }
 </style>
 </head>
 <body data-learner-level="primary">
@@ -312,11 +330,21 @@
 
     <!-- 3. விதியை நீங்களே உருவாக்குங்கள் -->
     <section class="v2-card">
-      <h2>3. விதியை நீங்களே சொல்லுங்கள்</h2>
-      <p>எழுத்துகள் ஒலிக்கும் கால அளவு <strong>________</strong>. இயல்பாகக் கண் இமைக்கும் அல்லது கைநொடிக்கும் நேரம் <strong>__</strong> மாத்திரை.<br>
-      குறில்: <strong>__</strong> · நெடில்: <strong>__</strong> · மெய் &amp; ஆய்தம்: <strong>__</strong></p>
+      <h2>3. விதியை நீங்களே நிரப்புங்கள்</h2>
+      <p style="line-height:2.3;">
+        எழுத்துகள் ஒலிக்கும் கால அளவு <input type="text" class="blank-input" id="b-term" aria-label="ஒலிக்கும் கால அளவு பெயர்" placeholder="சொல்">.
+        இயல்பாகக் கண் இமைக்கும் அல்லது கைநொடிக்கும் நேரம் <input type="text" class="blank-input sm" id="b-blink" inputmode="numeric" aria-label="கண் இமைக்கும் நேரம்" placeholder="?"> மாத்திரை.<br>
+        குறில்: <input type="text" class="blank-input sm" id="b-kuril" inputmode="numeric" aria-label="குறில் மாத்திரை" placeholder="?"> ·
+        நெடில்: <input type="text" class="blank-input sm" id="b-nedil" inputmode="numeric" aria-label="நெடில் மாத்திரை" placeholder="?"> ·
+        மெய் &amp; ஆய்தம்: <input type="text" class="blank-input sm" id="b-mei" aria-label="மெய் மற்றும் ஆய்த மாத்திரை" placeholder="½">
+      </p>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-top:0.5rem;">
+        <button type="button" class="btn btn-primary btn-small" id="check-blanks">விடையைச் சரிபார்க்க</button>
+        <button type="button" class="btn btn-ghost btn-small" id="reset-blanks">மீண்டும் முயல்க</button>
+      </div>
+      <p class="blank-fb" id="blank-fb" aria-live="polite"></p>
       <details class="v2-details">
-        <summary>சரிபார்க்க</summary>
+        <summary>விளக்கத்தைப் பார்க்க</summary>
         <p style="margin:0;">ஒலிக்கும் கால அளவு <strong>மாத்திரை</strong>. கண் இமை / கைநொடி = <strong>1 மாத்திரை</strong>.<br>
         <strong>குறில் = 1</strong> · <strong>நெடில் = 2</strong> · <strong>மெய் &amp; ஆய்தம் = ½ மாத்திரை.</strong></p>
       </details>
@@ -501,6 +529,41 @@
     });
   });
   updateCalc();
+
+  // --- Interactive Fill-in-the-Blanks (Section 3) ---
+  const blanks05 = [
+    { id: 'b-term', ans: ['மாத்திரை', 'மாத்திரை அளவு'] },
+    { id: 'b-blink', ans: ['1', 'ஒன்று'] },
+    { id: 'b-kuril', ans: ['1', 'ஒன்று'] },
+    { id: 'b-nedil', ans: ['2', 'இரண்டு'] },
+    { id: 'b-mei', ans: ['½', '0.5', '1/2', 'அரை'] }
+  ];
+  const fb05 = document.getElementById('blank-fb');
+  document.getElementById('check-blanks').addEventListener('click', () => {
+    let okCount = 0;
+    blanks05.forEach(b => {
+      const el = document.getElementById(b.id);
+      const val = el.value.trim().toLowerCase();
+      el.classList.remove('ok', 'bad');
+      if (b.ans.includes(val)) { el.classList.add('ok'); okCount++; }
+      else { el.classList.add('bad'); }
+    });
+    if (okCount === blanks05.length) {
+      fb05.textContent = '✅ அருமை! அனைத்து விதிகளையும் சரியாக நிரப்பிவிட்டீர்கள்.';
+      fb05.style.color = 'var(--success)';
+    } else {
+      fb05.textContent = `❌ ${okCount} / ${blanks05.length} சரியாக உள்ளது. சிவப்புப் பெட்டிகளை மீண்டும் நிரப்பி முயலுங்கள் (அரை = ½ அல்லது 0.5).`;
+      fb05.style.color = 'var(--accent)';
+    }
+  });
+  document.getElementById('reset-blanks').addEventListener('click', () => {
+    blanks05.forEach(b => {
+      const el = document.getElementById(b.id);
+      el.value = '';
+      el.classList.remove('ok', 'bad');
+    });
+    fb05.textContent = '';
+  });
 
   // --- Interactive Quiz ---
   const QUESTIONS = [

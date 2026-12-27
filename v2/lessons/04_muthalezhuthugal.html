@@ -180,6 +180,23 @@
   body[data-learner-level="primary"] .only-primary { display: block; }
   body[data-learner-level="school"] .only-school { display: block; }
   body[data-learner-level="research"] .only-research { display: block; }
+
+  .blank-input {
+    display: inline-block;
+    width: 4.2rem !important;
+    padding: 0.2rem 0.45rem !important;
+    margin: 0 0.15rem;
+    text-align: center;
+    font-weight: 800;
+    font-size: 1.05rem;
+    border: 2px solid var(--border-strong);
+    border-radius: 7px;
+    background: var(--bg);
+    color: var(--text);
+  }
+  .blank-input.ok { border-color: var(--success); background: var(--success-soft); color: var(--success); }
+  .blank-input.bad { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+  .blank-fb { margin: 0.6rem 0 0; font-weight: 700; min-height: 1.4em; font-size: 0.94rem; }
 </style>
 </head>
 <body data-learner-level="primary">
@@ -275,10 +292,19 @@
 
     <!-- 3. விதியை நீங்களே சொல்லுங்கள் -->
     <section class="v2-card">
-      <h2>3. விதியை நீங்களே சொல்லுங்கள்</h2>
-      <p>உயிர் <strong>__</strong> , மெய் <strong>__</strong> . இவை இரண்டும் சேர்ந்த <strong>__</strong> எழுத்துகளே <em>முதலெழுத்துகள்</em>.</p>
+      <h2>3. விதியை நீங்களே நிரப்புங்கள்</h2>
+      <p style="line-height:2.2;">
+        உயிர் <input type="text" class="blank-input" id="b-uyir" inputmode="numeric" aria-label="உயிர் எழுத்துகள் எண்ணிக்கை" placeholder="?"> ,
+        மெய் <input type="text" class="blank-input" id="b-mei" inputmode="numeric" aria-label="மெய் எழுத்துகள் எண்ணிக்கை" placeholder="?"> .
+        இவை இரண்டும் சேர்ந்த <input type="text" class="blank-input" id="b-total" inputmode="numeric" aria-label="முதலெழுத்துகள் எண்ணிக்கை" placeholder="?"> எழுத்துகளே <em>முதலெழுத்துகள்</em>.
+      </p>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-top:0.5rem;">
+        <button type="button" class="btn btn-primary btn-small" id="check-blanks">விடையைச் சரிபார்க்க</button>
+        <button type="button" class="btn btn-ghost btn-small" id="reset-blanks">மீண்டும் முயல்க</button>
+      </div>
+      <p class="blank-fb" id="blank-fb" aria-live="polite"></p>
       <details class="v2-details">
-        <summary>சரிபார்க்க</summary>
+        <summary>விளக்கம் &amp; 247 கணக்கைப் பார்க்க</summary>
         <p style="margin:0;"><strong>12 + 18 = 30.</strong> மற்ற எழுத்துகள் தோன்ற இவையே அடிப்படை.<br>
         <strong>247 =</strong> உயிர் 12 + மெய் 18 + உயிர்மெய் 216 (12 × 18) + ஆய்தம் 1.</p>
       </details>
@@ -438,6 +464,39 @@
     });
     item.append(row, fb);
     quizBox.appendChild(item);
+  });
+
+  // --- Interactive Fill-in-the-Blanks (Section 3) ---
+  const blanks04 = [
+    { id: 'b-uyir', ans: ['12'] },
+    { id: 'b-mei', ans: ['18'] },
+    { id: 'b-total', ans: ['30'] }
+  ];
+  const fb04 = document.getElementById('blank-fb');
+  document.getElementById('check-blanks').addEventListener('click', () => {
+    let okCount = 0;
+    blanks04.forEach(b => {
+      const el = document.getElementById(b.id);
+      const val = el.value.trim();
+      el.classList.remove('ok', 'bad');
+      if (b.ans.includes(val)) { el.classList.add('ok'); okCount++; }
+      else { el.classList.add('bad'); }
+    });
+    if (okCount === blanks04.length) {
+      fb04.textContent = '✅ அருமை! உயிர் 12 + மெய் 18 = முதலெழுத்துகள் 30.';
+      fb04.style.color = 'var(--success)';
+    } else {
+      fb04.textContent = `❌ ${okCount} / ${blanks04.length} சரியாக உள்ளது. சிவப்புப் பெட்டிகளை மீண்டும் நிரப்பி முயலுங்கள்.`;
+      fb04.style.color = 'var(--accent)';
+    }
+  });
+  document.getElementById('reset-blanks').addEventListener('click', () => {
+    blanks04.forEach(b => {
+      const el = document.getElementById(b.id);
+      el.value = '';
+      el.classList.remove('ok', 'bad');
+    });
+    fb04.textContent = '';
   });
 
   // --- Interactive Tamil Name Splitter ---
