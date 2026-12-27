@@ -149,10 +149,12 @@
 
   // ---------- Privacy-friendly Google Analytics 4 Loader ----------
   // Activates automatically once site-config.js has a real gaMeasurementId (G-XXXXXXXXXX)
+  // Skips if gtag.js is already included statically in <head> (e.g. index.html).
   const gaId = window.SITE_CONFIG && typeof window.SITE_CONFIG.gaMeasurementId === 'string'
     ? window.SITE_CONFIG.gaMeasurementId.trim()
     : '';
-  if (/^G-[A-Z0-9]+$/i.test(gaId) && gaId !== 'G-XXXXXXXXXX') {
+  const hasStaticGtag = Boolean(document.querySelector('script[src*="googletagmanager.com/gtag/js"]'));
+  if (!hasStaticGtag && /^G-[A-Z0-9]+$/i.test(gaId) && gaId !== 'G-XXXXXXXXXX') {
     const gtagScript = document.createElement('script');
     gtagScript.async = true;
     gtagScript.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(gaId)}`;
