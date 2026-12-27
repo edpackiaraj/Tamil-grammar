@@ -42,5 +42,17 @@
 
 ---
 
-## 5. Firebase அல்லது தனிப்பயன் Domain-க்கு மாறும்போது
+## 5. IndexNow இணைப்பு (Bing / Yandex / Seznam உடனடி Indexing)
+1. **Key கோப்பு:** `1aa839eb323b3e79d4a6594773300e96.txt` (root மற்றும் `netlify-deploy/` ஆகிய இரண்டிலும் சேர்க்கப்பட்டுள்ளது).
+2. முதலில் உங்கள் தளத்தை Netlify-இல் deploy செய்து, `https://tamililakkanam.netlify.app/1aa839eb323b3e79d4a6594773300e96.txt` என்ற முகவரி திறக்கிறதா என்று உறுதி செய்யவும்.
+3. அதன் பிறகு `sitemap.xml`-இல் உள்ள அனைத்து URL-களையும் IndexNow-க்கு அனுப்ப PowerShell-இல் இயக்கவும்:
+   ```powershell
+   .\submit-indexnow.ps1
+   ```
+   *(சோதனைக்கு மட்டும்: `.\submit-indexnow.ps1 -DryRun`)*
+   *(குறிப்பிட்ட பக்கங்களை மட்டும் அனுப்ப: `.\submit-indexnow.ps1 -Urls "https://tamililakkanam.netlify.app/index.html"`)*
+
+---
+
+## 6. Firebase அல்லது தனிப்பயன் Domain-க்கு மாறும்போது
 - `site-config.js`, `sitemap.xml`, `robots.txt` மற்றும் `<link rel="canonical">` ஆகியவற்றில் உள்ள `https://edpackiaraj.github.io/Tamil-grammar` முகவரியை உங்கள் புதிய முகவரிக்கு மாற்றினால் போதும்.
